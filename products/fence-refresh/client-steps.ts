@@ -1,0 +1,151 @@
+// Fence Refresh (Aaron King): the client steps this product adds to Scale's
+// Google journey, and the wording it changes. Every word here is Claude's draft
+// (5 Dec 2026), listed in draftCopy in ./index.ts until Jesse approves it.
+// No prices or contract terms in portal wording: they live in the agreement.
+
+import type { ClientStep, StageId } from "../types";
+
+/** The address Aaron invites as a manager (Business Profile). Same as Tiny ROR's. */
+export const INVITE = "jesse@allconvos.ai";
+
+/**
+ * Jesse's Google Calendar booking page on jesse@allconvos.ai (made 2026-10-25 for AT Network), in place of
+ * Scale's RT Digital link (go.rt-d.com/jesse30). Jesse to confirm it suits Aaron, or make a Fence Refresh one.
+ */
+export const BOOKING = "https://calendar.google.com/calendar/appointments/schedules/AcZssZ1zFdYaXgf5lDqGZ8rLV9KPdB1nNec8ZbfcHcmXT7Bj51LstiAWeQvjG-26D1PxlPcvQ9-lxgdP";
+
+const FILES = { choose: "Click to choose your photos", chooseMore: "+ Add more photos", stayOpen: true } as const;
+
+/** Steps added to the Scale Google journey, in portal order within each stage. */
+export const fenceRefreshAddedSteps: { stage: StageId; after?: string; step: ClientStep }[] = [
+  // ── Onboarding ──
+  {
+    // The signed acceptance (./agreement.ts, through portal.agreement), as for AT Network. Send the signing
+    // link before the portal link, so this arrives done. A custom product can't add a step before
+    // Scale's first step, so it sits after the voice interview.
+    stage: "onboarding",
+    after: "ob-0",
+    step: {
+      id: "frf-agreement",
+      title: "Your signed agreement",
+      detail: "Our agreement with you, kept here to read any time. If you haven't accepted it yet, read all of it and accept it below. Your acceptance is your signature.",
+    },
+  },
+  {
+    stage: "onboarding",
+    after: "ob-7",
+    step: {
+      id: "frf-gbp",
+      title: "Add us as a manager on your Google Business Profile",
+      detail: `We tidy your Business Profile (photos, services, service area, review link) and link it to your ads, so your stars and suburb show under every ad. You stay the owner.`,
+      steps: [
+        "Search \"Fence Refresh\" on Google while signed in to the Google account that owns your profile.",
+        "Click the three dots next to your profile, then Business Profile settings, then Managers.",
+        `Click Add, type ${INVITE}, choose Manager, and click Invite.`,
+      ],
+      notePrompt: "Anything we should know about your profile? (optional)",
+    },
+  },
+  {
+    stage: "onboarding",
+    after: "frf-gbp",
+    step: {
+      id: "frf-photos",
+      title: "Upload your before-and-after photos",
+      detail: "About 20 of your best jobs, before and after if you have them. They go on your new website, your landing page and your ads. Phone photos are fine.",
+      hasUpload: true,
+      uploadOptions: { accept: ".jpg,.jpeg,.png,.heic,.webp", title: "Upload your photos", hint: "Up to 25MB each. Add the suburb in the note if you know it.", ...FILES },
+      notePrompt: "Anything about these jobs we should say? (optional)",
+    },
+  },
+  // ── Build ──
+  {
+    stage: "build",
+    after: "bd-g2",
+    step: {
+      id: "frf-site",
+      title: "Review & approve your new website",
+      detail: "We're rebuilding fencerefresh.au in a new look: home, your service pages, projects, about and contact. Open the preview below, click through every page, then approve or tell us what to change.",
+      hasEditableContent: true,
+      notePrompt: "Anything you'd like changed on the website?",
+    },
+  },
+  // ── Testing ──
+  {
+    stage: "testing",
+    after: "ts-1",
+    step: {
+      id: "frf-test",
+      title: "Send us a test enquiry",
+      detail: "Fill in the quote form on your new page, then call the number on it and let it ring out. We check each one lands in your CRM, sends the right text and email, gets answered by your AI receptionist, and counts in Google Ads.",
+      steps: [
+        "Open your new fence page and fill in the quote form. Put TEST in the name.",
+        "Call the number on the page and don't answer your own phone: talk to your AI receptionist for a minute.",
+        "Tell us below when you've done both.",
+      ],
+      notePrompt: "When did you send them?",
+    },
+  },
+  {
+    stage: "testing",
+    after: "frf-test",
+    step: {
+      id: "frf-go",
+      title: "Check your ads and say go",
+      detail: "Your ads are built and waiting. Read them below. When you're happy, tick this and we switch them on.",
+      hasEditableContent: true,
+      notePrompt: "Anything to change before they go live?",
+      doneLabel: "Go",
+    },
+  },
+  // ── Post-launch ──
+  {
+    stage: "post-launch",
+    after: "pl-2",
+    step: {
+      id: "frf-leads",
+      title: "Mark your leads every Monday",
+      detail: "Open your CRM once a week. For each new enquiry, mark three things: a new customer or not, won or not, and the job value. About a minute. It keeps your weekly report true.",
+      notePrompt: "Anything that didn't fit? (optional)",
+    },
+  },
+  {
+    stage: "post-launch",
+    after: "frf-leads",
+    step: {
+      id: "frf-review",
+      title: "Your day 90 review",
+      detail: "A short call with the numbers: what the ads cost, the calls and forms they brought, and the jobs you won. Then we decide together what's next.",
+      bookingUrl: BOOKING,
+    },
+  },
+];
+
+/** Inherited Scale steps whose wording changes for Aaron (all Claude's draft). */
+export const fenceRefreshChangedSteps: Record<string, Partial<Omit<ClientStep, "id">>> = {
+  "ob-2": { bookingUrl: BOOKING },
+  "ts-3": { bookingUrl: BOOKING },
+  "pl-1": { bookingUrl: BOOKING },
+  "pl-2": { bookingUrl: BOOKING },
+  "ob-5": {
+    title: "Review your texts and emails",
+    detail: "We've drafted the texts and emails your CRM sends for you: the instant reply to a new enquiry, what your AI receptionist says when you can't pick up, quote reminders and follow-ups, and the review request after a job. Read them below and approve, or leave a note with anything you'd say differently.",
+  },
+  "ob-crm": {
+    important: "Forgot your password? Click \"Forgot password\" on the login page to reset it. Still stuck? Message us right here.",
+  },
+  "ob-6": {
+    detail: "Connect your calendar so quote visits book straight into it, around the jobs you already have. Follow the step-by-step guide below.",
+  },
+  "ob-7": {
+    title: "Upload your past customers (CSV)",
+    detail: "A list of your past customers and old quotes from the last 12 months: name, phone or email, and the date if you have it. Your CRM uses it to tell a brand-new enquiry from someone you already know.",
+  },
+  "bd-g3": {
+    detail: "These are the searches we'll put you in front of: the exact phrases people type when they're ready to get a fence painted. Tell us anything to add or cut, and any suburbs you won't drive to.",
+  },
+  "ts-1": {
+    title: "Confirm your app & calendar are connected",
+    detail: "A quick check that your CRM app and calendar are linked before we test.",
+  },
+};

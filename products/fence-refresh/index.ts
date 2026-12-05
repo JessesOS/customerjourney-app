@@ -1,0 +1,121 @@
+// Fence Refresh (Aaron King): a Google Ads trial built from Scale's Google
+// journey (landing page, website, CRM, texts and emails). DRAFT, 5 Dec 2026.
+//
+// Jesse: "It'll be like the Google Ads Scale product ... full Google landing
+// page, maybe website, CRM. Need to map out the automations, emails, texting."
+// Terms: ./spec.md. Texts and emails: ./automations.md.
+//
+// Jesse, 5 Dec 2026: GoHighLevel like Scale (if the 50% off offer holds, else
+// we build our own CRM), our own automations, an AI receptionist, the agreement
+// on the signing page, 14 days to go-live.
+//
+// Differences from Scale Google: 14 days, no social accounts, no fees or
+// 9-month exit terms (an unpaid 90-day trial), Jesse alone on every task, plus
+// the agreement, the Business Profile, photos, the new website, a test enquiry,
+// Aaron's "go", the Monday lead check and the day 90 review.
+//
+// Still unknown (do not guess): Jesse's own GoHighLevel login link (ob-crm still
+// points at Scale's), the portal look, the two agreement lines Jesse confirms.
+
+import { defineCustomProduct } from "../custom";
+import { parseDueDays } from "../helpers";
+import { scale } from "../scale";
+import type { StageId } from "../types";
+import { fenceRefreshAgreement } from "./agreement";
+import { fenceRefreshAddedSteps, fenceRefreshChangedSteps } from "./client-steps";
+import { addedTasks, changedTasks, removedTasks, ROLE } from "./team-tasks";
+
+const removedSteps = ["ob-6b"];
+
+/** 14 days to go-live (Jesse, 5 Dec 2026), matching the agreement's timeline. */
+const DAYS: Partial<Record<StageId, [number, number]>> = {
+  onboarding: [1, 3], build: [3, 12], testing: [13, 13], "go-live": [14, 14], "post-launch": [15, 15], support: [15, 15],
+};
+
+/** An inherited task whose due window falls outside its stage's new days gets the stage's days. */
+function redate(stage: StageId, due: string): string | undefined {
+  const days = parseDueDays(due);
+  const range = DAYS[stage];
+  if (!days || !range || (days.start >= range[0] && days.end <= range[1])) return undefined;
+  return range[0] === range[1] ? `Day ${range[0]}` : `Days ${range[0]}-${range[1]}`;
+}
+
+// Every inherited Google task becomes Jesse's (tasks behind a removed step go with it).
+const keptTasks = scale.teamTasks.filter(
+  (task) =>
+    (!task.channels || task.channels.includes("google")) &&
+    !removedTasks.includes(task.id) &&
+    !(task.step && removedSteps.includes(task.step)),
+);
+const taskChanges = Object.fromEntries(
+  keptTasks.map((task) => {
+    const due = redate(task.stage, task.due);
+    return [task.id, { ...changedTasks[task.id], role: ROLE, ...(due ? { due } : {}) }];
+  }),
+);
+
+export const fenceRefresh = defineCustomProduct({
+  id: "fence-refresh",
+  name: "Fence Refresh (Aaron King)",
+  version: "2026-12-05.3",
+  status: "draft",
+  clientType: "fence-refresh",
+  label: "Fence Refresh",
+  spec: "products/fence-refresh/spec.md",
+  base: { product: scale, version: "2026-10-17.1", variant: "google" },
+  idPrefix: "frf-",
+  totalDays: 14,
+  stages: {
+    onboarding: {
+      dayStart: 1, dayEnd: 3,
+      statusNotes: ["Your timeline: days 3-12 we build, day 13 we test together, day 14 your ads go live."],
+    },
+    build: {
+      dayStart: 3, dayEnd: 12,
+      blurb: "We're building your ads, your new website, your CRM and your AI receptionist. A few approvals needed along the way.",
+      statusNotes: [
+        "Your new website and landing page are being built. No action needed from you yet.",
+        "Your AI receptionist is being configured. No action needed from you yet.",
+        "Your CRM is being set up. You'll get a login once it's ready.",
+      ],
+    },
+    testing: {
+      dayStart: 13, dayEnd: 13,
+      blurb: "A live test of your AI receptionist and a real test enquiry before your ads go live.",
+      statusNotes: ["We fine-tune everything the test turns up. No action needed from you."],
+    },
+    "go-live": {
+      dayStart: 14, dayEnd: 14,
+      statusNotes: ["Your ads are live."],
+    },
+    support: { dayStart: 15, dayEnd: 15 },
+    "post-launch": {
+      dayStart: 15, dayEnd: 15,
+      blurb: "Your ads are running. A report every Monday.",
+      statusNotes: ["We check your ads every week and send you a short report each Monday."],
+    },
+  },
+  steps: {
+    remove: removedSteps,
+    change: fenceRefreshChangedSteps,
+    add: fenceRefreshAddedSteps,
+  },
+  roles: [ROLE],
+  teamTasks: {
+    remove: removedTasks,
+    change: taskChanges,
+    add: addedTasks.map((task) => ({ task })),
+  },
+  portal: {
+    brandName: "Fence Refresh",
+    agreement: fenceRefreshAgreement,
+    taskNotes: {
+      "bd-g1": "Make the account with your own Google login and put your own card on it. Google bills you directly; we never hold your ad money.",
+    },
+  },
+  // All of Claude's wording (5 Dec 2026), until Jesse approves it.
+  draftCopy: [
+    "frf-agreement", "ob-5", "ob-crm", "ob-6", "ob-7", "bd-g1", "bd-g3", "ts-1",
+    "frf-gbp", "frf-photos", "frf-site", "frf-test", "frf-go", "frf-leads", "frf-review",
+  ],
+});

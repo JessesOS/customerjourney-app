@@ -1,0 +1,102 @@
+# Fence Refresh (Aaron King): spec
+
+No handover file yet. This spec is Jesse's words, word for word, then the trial terms as they stood on 5 Dec 2026,
+copied word for word from `~/Master/Side_Projects/Clients/fencerefresh/scope-draft.md` (draft 2, 3 Dec 2026, rate
+updated 4 Dec). The Google Ads plan behind the team tasks is `~/Master/Side_Projects/Clients/fencerefresh/ads-plan.md`.
+Aaron has not said yes yet (5 Dec 2026).
+
+## Jesse's words (5 Dec 2026, to the Master session and then here)
+
+> you could start prepping a Google Ads client portal for Aaron King. It'll be like the Google Ads Scale product.
+
+> Yeah, just build that out. Remember, it was one of our original products that we done with full Google landing
+> page, maybe website, CRM. Need to map out the automations, emails, texting, etc.
+
+## Trial terms (scope-draft.md, word for word)
+
+# Fence Refresh: Google Ads trial, scope draft
+
+Draft 2, 3 Dec 2026. **Jesse agreed the terms on 3 Dec:** A$250 + GST per job (rate set 4 Dec, was A$100), A$20/day on Aaron's card, 90 days,
+landing page + website overhaul + Business Profile tidy + on-site film day in the trial, an email "yes" is enough. Not yet agreed by Aaron.
+
+## The deal in one line
+Jesse sets up and runs Google Ads for Fence Refresh for a fixed trial, free. Aaron pays Google directly for the ad
+clicks. For every brand-new job the ads bring in, Aaron pays Jesse a small thank-you per job.
+
+## 1. The per-job incentive
+- **Agreed (Jesse):** A$250 + GST per job (4 Dec; three jobs in a month = A$750 + GST). All Convos AI invoices.
+- **What counts as a "new job from the ads":** all four must be true.
+  1. The customer first reached Aaron through the ads: they called the number shown in the ad or on the new landing
+     page, or sent the quote form on the landing page.
+  2. They are brand new: not a past customer, not already quoted in the last 12 months, not a referral who happened
+     to click an ad.
+  3. The job is booked and done (quote accepted and paid). A quote alone doesn't count.
+  4. It's a job Aaron wanted (any service: fences, garage doors, sheds, houses).
+- **How it's tracked:** a CRM. Every ad call and form lands in it with the date and the source. Aaron marks
+  "new customer?" and "won?" and adds the job value. Takes him a minute a week.
+- **How long:** every job from a lead that came in during the trial, even if it is booked up to 60 days after.
+- **How it's paid:** one invoice a month, straight from the CRM, paid in 14 days.
+- **No cap**, but if it goes really well it becomes the paid conversation (see 6).
+
+## 2. The ad budget
+- **Proposed:** Aaron's own card sits in his own Google Ads account. Google bills him directly. Jesse never holds or
+  pays ad money.
+- **Agreed (Jesse):** A$20 a day, about A$600 a month. Google can spend up to twice the daily amount on a busy day but
+  never more than about 30.4 days' worth in a month. Aaron can pause it any time.
+- Google sometimes offers new accounts a promo credit (spend X, get Y). If it's on offer when we open the account,
+  we use it.
+
+## 3. Trial length
+- **Agreed (Jesse):** 90 days from the day the ads go live. Google needs 2 to 4 weeks to learn, so 30 days is too short to
+  judge. A check-in at day 30 and day 60 where either side can stop.
+
+## 4. Who owns what
+- **Aaron owns** his Google Ads account, his Google Business Profile, his domain (fencerefresh.au), his phone
+  number, every ad, keyword and result, and the leads.
+- **Jesse gets access**, not ownership: Aaron adds Jesse's agency manager account to his Google Ads, and Jesse as a
+  manager on the Business Profile. Aaron can remove access any time.
+- **The landing page:** Jesse builds and hosts it during the trial on Aaron's domain (e.g. a quote page).
+  Proposed: if Aaron goes on to a paid plan, it's his. If the trial ends and he doesn't, it stays up until the trial
+  ends, then he can buy it outright or it comes down. (Contract lesson from Bitcoin Success School: never hand over
+  the bulk of the work for free. Jesse to confirm this line.)
+- **Jesse can show the work** as a case study (results, before and after, any video), with Aaron's OK on anything
+  showing his customers' homes.
+
+## 5. What's in the trial, and what's later
+**In the trial (free):**
+- Google Ads Search campaign: setup, keywords, ads, daily care, call and form tracking.
+- One new landing page for fence painting (new look, not the current site's).
+- **Website overhaul (Jesse, 3 Dec):** his whole site rebuilt in the same new look: home, the five service pages,
+  projects, about, contact. Fixes the leftovers on the current site (an "Enquire Online" button that goes to a theme
+  demo, a project page named "kitchen-plumbing", reviews repeated three times, "Ready Refresh" in the footer).
+- Google Business Profile tidy-up and linked to the ads.
+- Weekly one-screen report (spend, calls, forms, jobs won, cost per job).
+- **Agreed (Jesse):** one on-site film session, Jesse filming a fence job (before and after), cut into 2 or 3
+  short clips for the landing page and his socials. Storyboard first.
+
+**Later, and paid:**
+- Running the ads after the trial (monthly fee).
+- Meta (Facebook and Instagram) ads, more video, review-getting system.
+
+## 6. After the trial
+- Day 90: one short call with the numbers. Three choices for Aaron: stop (he keeps the ad account and data), keep
+  going on a monthly fee, or add the site uplift.
+
+## 7. How we agree and start
+1. **Agree:** Jesse emails the one-page summary; Aaron replies "yes" (agreed by Jesse: email is enough).
+2. **Access:** Aaron gives Jesse (a) Google Ads access (or Jesse opens the account with Aaron on a call and Aaron
+   adds his card), (b) manager access to his Google Business Profile, (c) DNS or website access for the
+   landing page and tracking tag, (d) 20 good before-and-after photos.
+3. **Build:** Jesse builds the landing page and tracking. About one week.
+4. **Launch:** Aaron checks the page and the ads, says go. Ads switch on.
+5. **Weekly:** a Monday report. Aaron updates his leads in the CRM.
+6. **Monthly:** the per-job invoice, straight from the CRM.
+
+## Still open (small)
+- **Website overhaul handover (flag, contract lesson):** the overhaul is the biggest piece and it is free. Proposed:
+  it goes live on his domain during the trial; at day 90 it stays his if he moves to a paid plan, otherwise he pays a
+  one-off handover fee (Jesse sets it) or it reverts. Jesse to confirm before sending.
+- Landing page if Aaron doesn't go paid after 90 days: proposed "his if he goes paid, otherwise it comes down or he buys
+  it". Written into the summary that way; Jesse can change it before sending.
+- Budget note: the research suggests A$35 to A$50 a day for a big city. The Sunshine Coast is smaller, so A$20 a day
+  is a fair start; review at day 30.

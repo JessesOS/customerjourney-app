@@ -23,6 +23,10 @@
     "version": "2026-10-18.17",
     "sha256": "db572e4ac750705069a45a2d5e40a22151b0bbcf955b5487796fdefce4869741"
   },
+  "fence-refresh": {
+    "version": "2026-12-05.3",
+    "sha256": "d86e5c8b256f8ad7f3598a8078fb25e6cc395e47390f39e294ba89c0efe5c833"
+  },
   "tiny-ror": {
     "version": "2026-11-24.1",
     "sha256": "f1c4919507d24f78b3a123d5af95c828bceaae1b73e3f2b2c54612f7a7c75851"

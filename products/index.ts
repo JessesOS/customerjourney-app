@@ -4,16 +4,17 @@
 import { atNetwork } from "./at-network";
 import { bss } from "./bss";
 import { bssCustom } from "./bss-custom";
+import { fenceRefresh } from "./fence-refresh";
 import { respond } from "./respond";
 import { scale } from "./scale";
 import { tinyRor } from "./tiny-ror";
 import { website } from "./website";
 import type { ClientTypeOf, Product } from "./types";
 
-export { atNetwork, bss, bssCustom, respond, scale, tinyRor, website };
+export { atNetwork, bss, bssCustom, fenceRefresh, respond, scale, tinyRor, website };
 
 /** Every product, in sheet order. */
-export const productList = [scale, respond, bss, website, atNetwork, bssCustom, tinyRor] as const satisfies readonly Product[];
+export const productList = [scale, respond, bss, website, atNetwork, bssCustom, fenceRefresh, tinyRor] as const satisfies readonly Product[];
 
 /** Every client type a product file defines (live, paused or draft). */
 export type ClientType = ClientTypeOf<(typeof productList)[number]>;
