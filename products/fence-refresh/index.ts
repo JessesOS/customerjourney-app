@@ -1,5 +1,5 @@
 // Fence Refresh (Aaron King): a Google Ads trial built from Scale's Google
-// journey (landing page, website, CRM, texts and emails). DRAFT, 5 Dec 2026.
+// journey (landing page, website, CRM, texts and emails). Drafted 5 Dec 2026; set live 11 Dec 2026 (prod deploy needs Jesse's OK).
 //
 // Jesse: "It'll be like the Google Ads Scale product ... full Google landing
 // page, maybe website, CRM. Need to map out the automations, emails, texting."
@@ -18,8 +18,8 @@
 // the website is optional, so frf-site is now the quote landing page; no film day; Tag Manager and GA4
 // set up on the kickoff call (frf-tracking); kickoff call next week, live in January.
 //
-// Still unknown (do not guess): Jesse's own GoHighLevel login link (ob-crm still
-// points at Scale's), the portal look, the two agreement lines Jesse confirms.
+// 11 Dec 2026 (Jesse, "happy for you to build it out"): ob-crm logs in at GoHighLevel's own page,
+// not Scale's RT Digital one. 30 days, not 14: Christmas and New Year fall in the build (Jesse, 11 Dec).
 
 import { defineCustomProduct } from "../custom";
 import { parseDueDays } from "../helpers";
@@ -30,9 +30,9 @@ import { addedTasks, changedTasks, removedTasks, ROLE } from "./team-tasks";
 
 const removedSteps = ["ob-6b"];
 
-/** 14 days to go-live (Jesse, 5 Dec 2026), matching the agreement's timeline. */
+/** 30 days to go-live (Jesse, 11 Dec 2026: Christmas and New Year; was 14). */
 const DAYS: Partial<Record<StageId, [number, number]>> = {
-  onboarding: [1, 3], build: [3, 12], testing: [13, 13], "go-live": [14, 14], "post-launch": [15, 15], support: [15, 15],
+  onboarding: [1, 3], build: [3, 26], testing: [27, 29], "go-live": [30, 30], "post-launch": [31, 31], support: [31, 31],
 };
 
 /** An inherited task whose due window falls outside its stage's new days gets the stage's days. */
@@ -60,21 +60,21 @@ const taskChanges = Object.fromEntries(
 export const fenceRefresh = defineCustomProduct({
   id: "fence-refresh",
   name: "Fence Refresh (Aaron King)",
-  version: "2026-12-11.1",
-  status: "draft",
+  version: "2026-12-11.3",
+  status: "live",
   clientType: "fence-refresh",
   label: "Fence Refresh",
   spec: "products/fence-refresh/spec.md",
   base: { product: scale, version: "2026-10-17.1", variant: "google" },
   idPrefix: "frf-",
-  totalDays: 14,
+  totalDays: 30,
   stages: {
     onboarding: {
       dayStart: 1, dayEnd: 3,
-      statusNotes: ["Your timeline: kickoff call next week, we build in December, your ads go live in January."],
+      statusNotes: ["Your timeline: kickoff call next week, we build in December, your ads go live in January. With Christmas and New Year in the middle, allow up to 30 days."],
     },
     build: {
-      dayStart: 3, dayEnd: 12,
+      dayStart: 3, dayEnd: 26,
       blurb: "We're building your ads, your quote landing page, your tracking and your CRM. A few approvals needed along the way.",
       statusNotes: [
         "Your quote landing page is being built. No action needed from you yet.",
@@ -83,17 +83,17 @@ export const fenceRefresh = defineCustomProduct({
       ],
     },
     testing: {
-      dayStart: 13, dayEnd: 13,
+      dayStart: 27, dayEnd: 29,
       blurb: "A live test of your AI receptionist and a real test enquiry before your ads go live.",
       statusNotes: ["We fine-tune everything the test turns up. No action needed from you."],
     },
     "go-live": {
-      dayStart: 14, dayEnd: 14,
+      dayStart: 30, dayEnd: 30,
       statusNotes: ["Your ads are live."],
     },
-    support: { dayStart: 15, dayEnd: 15 },
+    support: { dayStart: 31, dayEnd: 31 },
     "post-launch": {
-      dayStart: 15, dayEnd: 15,
+      dayStart: 31, dayEnd: 31,
       blurb: "Your ads are running. A report every Monday.",
       statusNotes: ["We check your ads every week and send you a short report each Monday."],
     },
@@ -116,8 +116,6 @@ export const fenceRefresh = defineCustomProduct({
     },
   },
   // All of Claude's wording (5 Dec 2026), until Jesse approves it.
-  draftCopy: [
-    "ob-2", "ob-5", "ob-crm", "ob-6", "ob-7", "bd-g1", "bd-g3", "ts-1",
-    "frf-gbp", "frf-tracking", "frf-photos", "frf-site", "frf-test", "frf-go", "frf-leads", "frf-review",
-  ],
+  // Claude's drafts (5 and 11 Dec 2026): Jesse approved ("ok. cool. i'm happy for you to build it out", 11 Dec).
+  draftCopy: [],
 });

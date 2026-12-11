@@ -28,7 +28,7 @@ export const changedTasks: Record<string, Partial<Omit<TeamTask, "id">>> = {
   "scl-047": { step: "frf-gbp", title: "Chase Aaron to add you as a manager on his Google Business Profile" },
   "scl-048": { title: "Chase Aaron for domain (fencerefresh.au) access, for the quote page address" },
   "scl-211": { title: "Weekly update to Aaron during the build (here in the portal, or a call)" },
-  "scl-231": { title: "Schedule the Go-Live Call for day 14 (or 3 days later if big changes are needed)" },
+  "scl-231": { title: "Schedule the Go-Live Call for day 30 (or 3 days later if big changes are needed)" },
   "scl-232": { title: "Pre-call: switch on the automations (A1 to A12) and check the ad budget" },
   "scl-258": { title: "Set Aaron's usage standards: answer new leads fast, Monday lead check" },
   "scl-271": { title: "Monday report to Aaron: spend, clicks, calls, forms, jobs won, cost per job" },
@@ -93,9 +93,9 @@ export const addedTasks: TeamTask[] = [
     `${AUTOMATIONS}. Promotional: consent and "Reply STOP" needed (Spam Act).`, ["frf-t41"]),
   t("frf-a12", "Build A12: Monday lead check text to Aaron", "build", "Automations", undefined, "Days 8-12", AUTOMATIONS, ["frf-t40"]),
   // ── Testing ──
-  t("frf-t32", "Check Aaron's test form and call: in the CRM with the source, the right texts sent, counted in Google Ads", "testing", "Tracking", "frf-test", "Day 13",
+  t("frf-t32", "Check Aaron's test form and call: in the CRM with the source, the right texts sent, counted in Google Ads", "testing", "Tracking", "frf-test", "Days 27-29",
     "Then delete the TEST contact so it doesn't count.", ["frf-t31", "frf-t43", "frf-a01", "frf-a02", "frf-a03"]),
-  t("frf-t33", "Paste the ads into Aaron's step; switch them on when he says go", "testing", "Google Ads", "frf-go", "Day 13",
+  t("frf-t33", "Paste the ads into Aaron's step; switch them on when he says go", "testing", "Google Ads", "frf-go", "Days 27-29",
     "Day 1 of the 90-day trial is the day the ads go live. Note the date in fencerefresh/STATUS.md.", ["frf-t23", "frf-t24", "frf-t32"]),
   // ── After launch ──
   t("frf-t60", "Monday: search terms report, add negatives, check spend, calls and forms", "post-launch", "Google Ads", undefined, "Post Go-Live / Weekly"),

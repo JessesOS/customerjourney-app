@@ -4,6 +4,7 @@
     "bss",
     "bss-custom",
     "bss-meta",
+    "fence-refresh",
     "google",
     "meta",
     "meta-google",
@@ -76,6 +77,10 @@
     {
       "label": "BSS custom",
       "value": "bss-custom"
+    },
+    {
+      "label": "Fence Refresh",
+      "value": "fence-refresh"
     },
     {
       "label": "Tiny ROR",

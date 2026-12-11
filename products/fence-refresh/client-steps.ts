@@ -140,6 +140,14 @@ export const fenceRefreshChangedSteps: Record<string, Partial<Omit<ClientStep, "
     detail: "We've drafted the texts and emails your CRM sends for you: the instant reply to a new enquiry, what your AI receptionist says when you can't pick up, quote reminders and follow-ups, and the review request after a job. Read them below and approve, or leave a note with anything you'd say differently.",
   },
   "ob-crm": {
+    // GoHighLevel's own login page in place of Scale's RT Digital one (crm.rtdigital.agency). Jesse's
+    // own GoHighLevel agency account; swap in a branded login address if he sets one up.
+    guideUrl: "https://app.gohighlevel.com/",
+    steps: [
+      "Check your inbox for the welcome email from GoHighLevel with your login. We'll message you here when it's sent.",
+      "Open the login page with the button above.",
+      "Sign in with your email address and set your password.",
+    ],
     important: "Forgot your password? Click \"Forgot password\" on the login page to reset it. Still stuck? Message us right here.",
   },
   "ob-6": {

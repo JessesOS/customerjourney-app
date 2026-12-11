@@ -24,8 +24,8 @@
     "sha256": "db572e4ac750705069a45a2d5e40a22151b0bbcf955b5487796fdefce4869741"
   },
   "fence-refresh": {
-    "version": "2026-12-11.1",
-    "sha256": "c8756379ec89663b8591ab536580ccd7a487bbb0b9fc2425a9eb1055499d04ff"
+    "version": "2026-12-11.3",
+    "sha256": "cb8cfcc7d6c03bbfe338a4c3d5fb56da64170e6a6a27355a4ede35bd076ca474"
   },
   "tiny-ror": {
     "version": "2026-11-24.1",

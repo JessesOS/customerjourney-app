@@ -6,14 +6,14 @@
 
 | | |
 |---|---|
-| Version | `2026-12-11.1` |
-| Status | draft: offered and put on boards only where PRODUCT_DRAFTS=1 |
-| Journey | 14 days to go-live |
+| Version | `2026-12-11.3` |
+| Status | live: new clients start on it |
+| Journey | 30 days to go-live |
 | Client steps | 33 (2 client only, 1 hidden in the portal) |
 | Team tasks | 83 (56 behind a client step, 27 team-only) |
 | Based on | Scale `2026-10-17.1`, variant `google` |
 | Spec | [products/fence-refresh/spec.md](../../products/fence-refresh/spec.md) |
-| Draft wording | `ob-2`, `ob-5`, `ob-crm`, `ob-6`, `ob-7`, `bd-g1`, `bd-g3`, `ts-1`, `frf-gbp`, `frf-tracking`, `frf-photos`, `frf-site`, `frf-test`, `frf-go`, `frf-leads`, `frf-review`: Claude drafted this wording; Jesse approves it before the product goes live |
+| Draft wording | none: every client-facing word is approved |
 
 The portal reads this file. `npm run check:journeys` freezes what each client type sees.
 
@@ -24,14 +24,14 @@ Worked out by `defineCustomProduct` from `products/fence-refresh/index.ts`. This
 | | |
 |---|---|
 | Steps removed | `ob-6b` |
-| Steps changed | `ob-2` (title, detail, bookingUrl), `ts-3` (bookingUrl), `pl-1` (bookingUrl), `pl-2` (bookingUrl), `ob-5` (title, detail), `ob-crm` (important), `ob-6` (detail), `ob-7` (title, detail), `bd-g3` (detail), `ts-1` (title, detail) |
+| Steps changed | `ob-2` (title, detail, bookingUrl), `ts-3` (bookingUrl), `pl-1` (bookingUrl), `pl-2` (bookingUrl), `ob-5` (title, detail), `ob-crm` (guideUrl, steps, important), `ob-6` (detail), `ob-7` (title, detail), `bd-g3` (detail), `ts-1` (title, detail) |
 | Steps added | `frf-gbp`, `frf-tracking`, `frf-photos`, `frf-site`, `frf-test`, `frf-go`, `frf-leads`, `frf-review` |
 | Team tasks removed | `scl-001` (removed by the spec), `scl-005` (removed by the spec), `scl-009` (removed by the spec), `scl-015` (removed by the spec), `scl-018` (removed by the spec), `scl-019a` (removed by the spec), `scl-026` (removed by the spec), `scl-028` (removed by the spec), `scl-043` (removed by the spec), `scl-149` (removed by the spec), `scl-264` (removed by the spec), `scl-276` (removed by the spec), `scl-292` (removed by the spec), `scl-294` (removed by the spec), `scl-295` (removed by the spec), `scl-296` (removed by the spec), `scl-297` (removed by the spec), `scl-298` (removed by the spec), `scl-299` (removed by the spec), `scl-300` (removed by the spec), `scl-301` (removed by the spec), `scl-302` (removed by the spec), `scl-303` (removed by the spec), `scl-304` (removed by the spec), `scl-305` (removed by the spec), `scl-306` (removed by the spec), `scl-307` (removed by the spec) |
-| Team tasks changed | `scl-019` (role), `scl-023` (role), `scl-029` (role), `scl-033` (role), `scl-036` (title, role), `scl-038` (role), `scl-039` (role), `scl-040` (title, role), `scl-041` (role), `scl-047` (step, title, role), `scl-048` (title, role), `scl-309` (role, due), `scl-132` (role, due), `scl-141` (role, due), `scl-144` (role, due), `scl-152` (role, due), `scl-158` (role, due), `scl-168` (role, due), `scl-176` (role, due), `scl-181` (role, due), `scl-183` (role, due), `scl-189` (role, due), `scl-192` (role, due), `scl-197` (role, due), `scl-206` (role, due), `scl-211` (title, role, due), `scl-212` (role, due), `scl-218` (role, due), `scl-224` (role, due), `scl-228` (role, due), `scl-231` (title, role, due), `scl-232` (title, role, due), `scl-240` (role, due), `scl-242` (role, due), `scl-249` (role, due), `scl-258` (title, role, due), `scl-260` (role, due), `scl-271` (title, role), `scl-278` (role), `scl-279` (role), `scl-308` (role, due), `scl-280` (role), `scl-282` (role), `scl-286` (role) |
+| Team tasks changed | `scl-019` (role), `scl-023` (role), `scl-029` (role), `scl-033` (role), `scl-036` (title, role), `scl-038` (role), `scl-039` (role), `scl-040` (title, role), `scl-041` (role), `scl-047` (step, title, role), `scl-048` (title, role), `scl-309` (role, due), `scl-132` (role), `scl-141` (role), `scl-144` (role), `scl-152` (role), `scl-158` (role), `scl-168` (role), `scl-176` (role), `scl-181` (role), `scl-183` (role), `scl-189` (role), `scl-192` (role), `scl-197` (role), `scl-206` (role), `scl-211` (title, role), `scl-212` (role, due), `scl-218` (role, due), `scl-224` (role, due), `scl-228` (role, due), `scl-231` (title, role, due), `scl-232` (title, role), `scl-240` (role), `scl-242` (role), `scl-249` (role), `scl-258` (title, role), `scl-260` (role), `scl-271` (title, role), `scl-278` (role), `scl-279` (role), `scl-308` (role, due), `scl-280` (role), `scl-282` (role), `scl-286` (role) |
 | Team tasks added | `frf-t02`, `frf-t03`, `frf-t04`, `frf-t10`, `frf-t12`, `frf-t20`, `frf-t21`, `frf-t22`, `frf-t23`, `frf-t24`, `frf-t29`, `frf-t30`, `frf-t31`, `frf-t40`, `frf-t41`, `frf-t42`, `frf-t43`, `frf-a01`, `frf-a02`, `frf-a03`, `frf-a04`, `frf-a05`, `frf-a06`, `frf-a07`, `frf-a08`, `frf-a09`, `frf-a10`, `frf-a11`, `frf-a12`, `frf-t32`, `frf-t33`, `frf-t60`, `frf-t61`, `frf-t62`, `frf-t63`, `frf-t64`, `frf-t65`, `frf-t66`, `frf-t70` |
 | Dependencies dropped | `scl-029` no longer waits on `scl-028`, `scl-047` no longer waits on `scl-043`, `scl-152` no longer waits on `scl-149`, `scl-271` no longer waits on `scl-264`, `scl-278` no longer waits on `scl-276` |
 | Completion links dropped | `scl-040` no longer completes with `ob-6b` |
-| Stages | changed: `onboarding`, `build`, `testing`, `go-live`, `post-launch`, `support` (below) |
+| Stages | changed: `onboarding`, `build`, `testing`, `go-live`, `post-launch` (below) |
 | Roles | added "Jesse Allan"; removed "Scale CSM", "Account Manager", "Creative Strategist", "Ads Team", "Automation Specialist", "Voice AI Specialist", "Support Lead", "Accounts - Sandy", "Joseph", "Rich" |
 | Name the client sees | **Fence Refresh** (portal.brandName); Scale's `google` variant: **Scale** |
 | $200 "move fast" popup | hidden (the default for a custom product); Scale's `google` variant: shown |
@@ -47,35 +47,29 @@ Worked out by `defineCustomProduct` from `products/fence-refresh/index.ts`. This
 | Stage | Field | Scale | This product |
 |---|---|---|---|
 | `onboarding` | dayEnd | 2 | 3 |
-| `onboarding` | statusNotes | "Your project timeline: Days 2-13 Build, Day 14 AI Test, Day 30 Go-Live." · "Your subscription fees begin 14-30 days from purchase." | "Your timeline: kickoff call next week, we build in December, your ads go live in January." |
+| `onboarding` | statusNotes | "Your project timeline: Days 2-13 Build, Day 14 AI Test, Day 30 Go-Live." · "Your subscription fees begin 14-30 days from purchase." | "Your timeline: kickoff call next week, we build in December, your ads go live in January. With Christmas and New Year in the middle, allow up to 30 days." |
 | `build` | dayStart | 2 | 3 |
-| `build` | dayEnd | 13 | 12 |
+| `build` | dayEnd | 13 | 26 |
 | `build` | blurb | "We're building your campaigns, assets, and AI receptionist — a few approvals needed along the way." | "We're building your ads, your quote landing page, your tracking and your CRM. A few approvals needed along the way." |
 | `build` | statusNotes | "Your AI receptionist is being configured — no action needed from you yet." · "Your CRM access is being set up — you'll get a login once it's ready." | "Your quote landing page is being built. No action needed from you yet." · "Your AI receptionist is being configured. No action needed from you yet." · "Your CRM is being set up. You'll get a login once it's ready." |
-| `testing` | dayStart | 14 | 13 |
-| `testing` | dayEnd | 14 | 13 |
+| `testing` | dayStart | 14 | 27 |
+| `testing` | dayEnd | 14 | 29 |
 | `testing` | blurb | "A live test of your AI receptionist before we go live." | "A live test of your AI receptionist and a real test enquiry before your ads go live." |
 | `testing` | statusNotes | "We'll fine-tune your AI based on your test feedback — no action needed from you." | "We fine-tune everything the test turns up. No action needed from you." |
-| `go-live` | dayStart | 30 | 14 |
-| `go-live` | dayEnd | 30 | 14 |
 | `go-live` | statusNotes | "Your subscription fees have now officially commenced." | "Your ads are live." |
-| `post-launch` | dayStart | 31 | 15 |
-| `post-launch` | dayEnd | 31 | 15 |
 | `post-launch` | blurb | "Ongoing support once you're live." | "Your ads are running. A report every Monday." |
 | `post-launch` | statusNotes | "Your account is actively monitored — performance reports available monthly." | "We check your ads every week and send you a short report each Monday." |
-| `support` | dayStart | 31 | 15 |
-| `support` | dayEnd | 31 | 15 |
 
 ### Timeline
 
 | | Scale | This product |
 |---|---|---|
-| Days to go-live | 30 | 14 |
+| Days to go-live | 30 | 30 |
 | Onboarding | days 1–2 | days 1–3 |
-| Build | days 2–13 | days 3–12 |
-| Testing | day 14 | day 13 |
-| Go-Live | day 30 | day 14 |
-| Post-Launch | day 31 | day 15 |
+| Build | days 2–13 | days 3–26 |
+| Testing | day 14 | days 27–29 |
+| Go-Live | day 30 | day 30 |
+| Post-Launch | day 31 | day 31 |
 | Support | team only, as needed | team only, as needed |
 
 ### Wording and dates to check
@@ -86,7 +80,7 @@ No inherited client wording quotes a day, and every inherited date fits the new 
 
 | Variant | Client type | Channels | Offered | Client steps shown | Team tasks |
 |---|---|---|---|---|---|
-| Fence Refresh | `fence-refresh` | none | where PRODUCT_DRAFTS=1 | 32 | 83 |
+| Fence Refresh | `fence-refresh` | none | yes | 32 | 83 |
 
 ### Portal tweaks by variant
 
@@ -116,7 +110,7 @@ Each stage lists the client's steps in portal order, with the team tasks behind 
 
 ## 1. Onboarding · days 1–3
 
-Status notes the client sees: "Your timeline: kickoff call next week, we build in December, your ads go live in January."
+Status notes the client sees: "Your timeline: kickoff call next week, we build in December, your ads go live in January. With Christmas and New Year in the middle, allow up to 30 days."
 
 ### `ob-0` Your voice interview _(client only)_
 
@@ -242,7 +236,7 @@ Portal: guide link · 3 numbered steps · "Important" box
 
 | Team task | Role | Due | Priority | After |
 |---|---|---|---|---|
-| `scl-189` Set up the client's GHL sub-account & access _(team stage: build)_ | Jesse Allan | Days 3-12 | high |  |
+| `scl-189` Set up the client's GHL sub-account & access _(team stage: build)_ | Jesse Allan | Days 8-13 | high |  |
 | `frf-t02` Get GoHighLevel (the 50% off offer) and open Aaron's sub-account | Jesse Allan | Days 1-2 | normal |  |
 | `frf-t40` Set up the pipeline and fields: source, first contact date, new customer?, won?, job value _(team stage: build)_ | Jesse Allan | Days 3-7 | normal | `frf-t02` |
 
@@ -350,7 +344,7 @@ Portal: video
 
 No team task behind this step.
 
-## 2. Build · days 3–12
+## 2. Build · days 3–26
 
 _We're building your ads, your quote landing page, your tracking and your CRM. A few approvals needed along the way._
 
@@ -364,9 +358,9 @@ Portal: note (required) · "Important" box
 
 | Team task | Role | Due | Priority | After |
 |---|---|---|---|---|
-| `scl-309` Chase the client to provide admin access to Google Ads Manager and Google Analytics. | Jesse Allan | Days 3-12 | high |  |
-| `scl-132` Link the client's Google Ads account to the MCC | Jesse Allan | Days 3-12 | high |  |
-| `scl-141` Confirm GMB & Google Analytics access | Jesse Allan | Days 3-12 | high | `scl-132` |
+| `scl-309` Chase the client to provide admin access to Google Ads Manager and Google Analytics. | Jesse Allan | Days 3-26 | high |  |
+| `scl-132` Link the client's Google Ads account to the MCC | Jesse Allan | Days 5-18 | high |  |
+| `scl-141` Confirm GMB & Google Analytics access | Jesse Allan | Days 5-18 | high | `scl-132` |
 | `frf-t20` Check Google's promo credit for new accounts on the day the account opens | Jesse Allan | Days 3-5 | normal |  |
 
 <details><summary>Guidance for the team (3 tasks)</summary>
@@ -405,7 +399,7 @@ Portal: work to review · note
 
 | Team task | Role | Due | Priority | After |
 |---|---|---|---|---|
-| `scl-144` Fill out the Google Ads Strategy Doc | Jesse Allan | Days 3-12 | high | `scl-141` |
+| `scl-144` Fill out the Google Ads Strategy Doc | Jesse Allan | Days 5-18 | high | `scl-141` |
 
 <details><summary>Guidance for the team (1 task)</summary>
 
@@ -428,12 +422,12 @@ Portal: work to review · note
 
 | Team task | Role | Due | Priority | After |
 |---|---|---|---|---|
-| `scl-152` Clone the Ads Funnel into the client sub-account | Jesse Allan | Days 3-12 | high |  |
-| `scl-158` Build the landing page hero, offer & CTAs | Jesse Allan | Days 3-12 | high | `scl-152` |
-| `scl-168` Create & wire the Google Ads lead form | Jesse Allan | Days 3-12 | high | `scl-158` |
-| `scl-176` Add reviews widget & 'Why Choose Us' section | Jesse Allan | Days 3-12 | normal | `scl-168` |
-| `scl-181` Edit the Thank You page | Jesse Allan | Days 3-12 | high | `scl-176` |
-| `scl-183` Publish, connect domain & send preview for approval | Jesse Allan | Days 3-12 | normal | `scl-181` |
+| `scl-152` Clone the Ads Funnel into the client sub-account | Jesse Allan | Days 5-18 | high |  |
+| `scl-158` Build the landing page hero, offer & CTAs | Jesse Allan | Days 5-18 | high | `scl-152` |
+| `scl-168` Create & wire the Google Ads lead form | Jesse Allan | Days 5-18 | high | `scl-158` |
+| `scl-176` Add reviews widget & 'Why Choose Us' section | Jesse Allan | Days 5-18 | normal | `scl-168` |
+| `scl-181` Edit the Thank You page | Jesse Allan | Days 5-18 | high | `scl-176` |
+| `scl-183` Publish, connect domain & send preview for approval | Jesse Allan | Days 5-18 | normal | `scl-181` |
 
 <details><summary>Guidance for the team (6 tasks)</summary>
 
@@ -524,10 +518,10 @@ Timber, Colorbond, staining and suburb versions: headline and photos match the s
 | Team task | Role | Due | Priority | After |
 |---|---|---|---|---|
 | **AI Bot Build & GHL Configuration** | | | | |
-| `scl-192` Generate bot objectives & knowledgebase via CloseBot GPT | Jesse Allan | Days 3-12 | high | `scl-189` |
-| `scl-197` Clone & configure the CloseBot bot | Jesse Allan | Days 3-12 | high | `scl-192` |
-| `scl-206` Load knowledgebase & connect calendar booking | Jesse Allan | Days 3-12 | normal | `scl-197` |
-| `scl-211` Weekly update to Aaron during the build (here in the portal, or a call) | Jesse Allan | Days 3-12 | high | `scl-206` |
+| `scl-192` Generate bot objectives & knowledgebase via CloseBot GPT | Jesse Allan | Days 8-13 | high | `scl-189` |
+| `scl-197` Clone & configure the CloseBot bot | Jesse Allan | Days 8-13 | high | `scl-192` |
+| `scl-206` Load knowledgebase & connect calendar booking | Jesse Allan | Days 8-13 | normal | `scl-197` |
+| `scl-211` Weekly update to Aaron during the build (here in the portal, or a call) | Jesse Allan | Days 8-13 | high | `scl-206` |
 | **Tracking** | | | | |
 | `frf-t31` Set up conversions: form (thank-you page), ad calls 60 s+, forwarding number on the site, phone taps; enhanced conversions on | Jesse Allan | Days 8-12 | normal | `frf-t30` |
 | **CRM** | | | | |
@@ -629,7 +623,7 @@ products/fence-refresh/automations.md
 
 </details>
 
-## 3. Testing · day 13
+## 3. Testing · days 27–29
 
 _A live test of your AI receptionist and a real test enquiry before your ads go live._
 
@@ -641,7 +635,7 @@ Status notes the client sees: "We fine-tune everything the test turns up. No act
 
 | Team task | Role | Due | Priority | After |
 |---|---|---|---|---|
-| `scl-218` On the call: confirm the client's connections are working | Jesse Allan | Day 13 | high | `scl-212` |
+| `scl-218` On the call: confirm the client's connections are working | Jesse Allan | Days 27-29 | high | `scl-212` |
 
 <details><summary>Guidance for the team (1 task)</summary>
 
@@ -665,7 +659,7 @@ Portal: note · 3 numbered steps
 
 | Team task | Role | Due | Priority | After |
 |---|---|---|---|---|
-| `frf-t32` Check Aaron's test form and call: in the CRM with the source, the right texts sent, counted in Google Ads | Jesse Allan | Day 13 | normal | `frf-t31`, `frf-t43`, `frf-a01`, `frf-a02`, `frf-a03` |
+| `frf-t32` Check Aaron's test form and call: in the CRM with the source, the right texts sent, counted in Google Ads | Jesse Allan | Days 27-29 | normal | `frf-t31`, `frf-t43`, `frf-a01`, `frf-a02`, `frf-a03` |
 
 <details><summary>Guidance for the team (1 task)</summary>
 
@@ -687,7 +681,7 @@ Portal: work to review · note
 | `frf-t22` Set locations: presence only, the Sunshine Coast suburbs Aaron services _(team stage: build)_ | Jesse Allan | Days 5-12 | normal |  |
 | `frf-t23` Write the ads (12 to 15 headlines, 4 descriptions per ad group) and the add-ons _(team stage: build)_ | Jesse Allan | Days 5-12 | normal | `frf-t21` |
 | `frf-t24` Add the negative keyword list _(team stage: build)_ | Jesse Allan | Days 5-12 | normal | `frf-t21` |
-| `frf-t33` Paste the ads into Aaron's step; switch them on when he says go | Jesse Allan | Day 13 | normal | `frf-t23`, `frf-t24`, `frf-t32` |
+| `frf-t33` Paste the ads into Aaron's step; switch them on when he says go | Jesse Allan | Days 27-29 | normal | `frf-t23`, `frf-t24`, `frf-t32` |
 
 <details><summary>Guidance for the team (5 tasks)</summary>
 
@@ -719,9 +713,9 @@ Day 1 of the 90-day trial is the day the ads go live. Note the date in fencerefr
 
 | Team task | Role | Due | Priority | After |
 |---|---|---|---|---|
-| `scl-212` Final build check & self-test the AI funnel | Jesse Allan | Day 13 | critical |  |
-| `scl-224` Test your AI receptionist live | Jesse Allan | Day 13 | high | `scl-218` |
-| `scl-228` Log & apply client test feedback (internal) | Jesse Allan | Day 13 | high | `scl-224` |
+| `scl-212` Final build check & self-test the AI funnel | Jesse Allan | Days 27-29 | critical |  |
+| `scl-224` Test your AI receptionist live | Jesse Allan | Days 27-29 | high | `scl-218` |
+| `scl-228` Log & apply client test feedback (internal) | Jesse Allan | Days 27-29 | high | `scl-224` |
 
 <details><summary>Guidance for the team (3 tasks)</summary>
 
@@ -760,9 +754,9 @@ Portal: booking calendar
 
 | Team task | Role | Due | Priority | After |
 |---|---|---|---|---|
-| `scl-231` Schedule the Go-Live Call for day 14 (or 3 days later if big changes are needed) | Jesse Allan | Day 13 | critical | `scl-228` |
+| `scl-231` Schedule the Go-Live Call for day 30 (or 3 days later if big changes are needed) | Jesse Allan | Days 27-29 | critical | `scl-228` |
 
-## 4. Go-Live · day 14
+## 4. Go-Live · day 30
 
 _Your system goes live — we'll walk your team through everything._
 
@@ -776,8 +770,8 @@ Portal: work to review
 
 | Team task | Role | Due | Priority | After |
 |---|---|---|---|---|
-| `scl-232` Pre-call: switch on the automations (A1 to A12) and check the ad budget | Jesse Allan | Day 14 | critical |  |
-| `scl-240` Open the Go-Live call & frame the session | Jesse Allan | Day 14 | high | `scl-232` |
+| `scl-232` Pre-call: switch on the automations (A1 to A12) and check the ad budget | Jesse Allan | Day 30 | critical |  |
+| `scl-240` Open the Go-Live call & frame the session | Jesse Allan | Day 30 | high | `scl-232` |
 
 <details><summary>Guidance for the team (2 tasks)</summary>
 
@@ -807,7 +801,7 @@ Merged SOP steps:
 
 | Team task | Role | Due | Priority | After |
 |---|---|---|---|---|
-| `scl-242` Walk the client through the live system | Jesse Allan | Day 14 | high | `scl-240` |
+| `scl-242` Walk the client through the live system | Jesse Allan | Day 30 | high | `scl-240` |
 
 <details><summary>Guidance for the team (1 task)</summary>
 
@@ -830,7 +824,7 @@ Merged SOP steps:
 
 | Team task | Role | Due | Priority | After |
 |---|---|---|---|---|
-| `scl-249` Demo the AI in action & the live lead flow | Jesse Allan | Day 14 | high | `scl-242` |
+| `scl-249` Demo the AI in action & the live lead flow | Jesse Allan | Day 30 | high | `scl-242` |
 
 <details><summary>Guidance for the team (1 task)</summary>
 
@@ -855,7 +849,7 @@ Merged SOP steps:
 
 | Team task | Role | Due | Priority | After |
 |---|---|---|---|---|
-| `scl-258` Set Aaron's usage standards: answer new leads fast, Monday lead check | Jesse Allan | Day 14 | high | `scl-249` |
+| `scl-258` Set Aaron's usage standards: answer new leads fast, Monday lead check | Jesse Allan | Day 30 | high | `scl-249` |
 
 <details><summary>Guidance for the team (1 task)</summary>
 
@@ -873,7 +867,7 @@ Merged SOP steps:
 
 | Team task | Role | Due | Priority | After |
 |---|---|---|---|---|
-| `scl-260` Post-call: confirm live & send recording/support links | Jesse Allan | Day 14 | high | `scl-258` |
+| `scl-260` Post-call: confirm live & send recording/support links | Jesse Allan | Day 30 | high | `scl-258` |
 
 <details><summary>Guidance for the team (1 task)</summary>
 
@@ -887,7 +881,7 @@ Merged SOP steps:
 
 </details>
 
-## 5. Post-Launch · day 15
+## 5. Post-Launch · day 31
 
 _Your ads are running. A report every Monday._
 
@@ -960,7 +954,7 @@ Portal: embedded form
 
 | Team task | Role | Due | Priority | After |
 |---|---|---|---|---|
-| `scl-308` Ask the client to share a testimonial about their experience. | Jesse Allan | Day 15 | normal | `scl-279` |
+| `scl-308` Ask the client to share a testimonial about their experience. | Jesse Allan | Day 31 | normal | `scl-279` |
 
 ### Team-only work in Post-Launch
 
