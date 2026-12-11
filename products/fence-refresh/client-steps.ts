@@ -20,18 +20,6 @@ const FILES = { choose: "Click to choose your photos", chooseMore: "+ Add more p
 export const fenceRefreshAddedSteps: { stage: StageId; after?: string; step: ClientStep }[] = [
   // ── Onboarding ──
   {
-    // The signed acceptance (./agreement.ts, through portal.agreement), as for AT Network. Send the signing
-    // link before the portal link, so this arrives done. A custom product can't add a step before
-    // Scale's first step, so it sits after the voice interview.
-    stage: "onboarding",
-    after: "ob-0",
-    step: {
-      id: "frf-agreement",
-      title: "Your signed agreement",
-      detail: "Our agreement with you, kept here to read any time. If you haven't accepted it yet, read all of it and accept it below. Your acceptance is your signature.",
-    },
-  },
-  {
     stage: "onboarding",
     after: "ob-7",
     step: {
@@ -47,12 +35,28 @@ export const fenceRefreshAddedSteps: { stage: StageId; after?: string; step: Cli
     },
   },
   {
+    // Jesse, 11 Dec 2026: "probably need Google Tag Manager and Google GA4 as well installed, and that'll be part of his Launchpad".
+    stage: "onboarding",
+    after: "frf-gbp",
+    step: {
+      id: "frf-tracking",
+      title: "Set up Google Tag Manager and Google Analytics",
+      detail: "Tag Manager and Google Analytics (GA4) let us see every call and quote request from your ads, and which ones turned into jobs. We set both up with you on the kickoff call, under your own Google account, so you own them. You just need to be signed in.",
+      steps: [
+        "On the kickoff call, sign in to the same Google account you use for Google Ads.",
+        `We create your Tag Manager container and your Google Analytics property together, then you add ${INVITE} as an admin on both.`,
+        "That's it. We install them on your quote page and link them to your Google Ads.",
+      ],
+      notePrompt: "Already have Google Analytics or Tag Manager? Tell us here (optional)",
+    },
+  },
+  {
     stage: "onboarding",
     after: "frf-gbp",
     step: {
       id: "frf-photos",
       title: "Upload your before-and-after photos",
-      detail: "About 20 of your best jobs, before and after if you have them. They go on your new website, your landing page and your ads. Phone photos are fine.",
+      detail: "About 20 of your best jobs, before and after if you have them. They go on your quote landing page and your ads. Phone photos are fine.",
       hasUpload: true,
       uploadOptions: { accept: ".jpg,.jpeg,.png,.heic,.webp", title: "Upload your photos", hint: "Up to 25MB each. Add the suburb in the note if you know it.", ...FILES },
       notePrompt: "Anything about these jobs we should say? (optional)",
@@ -64,10 +68,10 @@ export const fenceRefreshAddedSteps: { stage: StageId; after?: string; step: Cli
     after: "bd-g2",
     step: {
       id: "frf-site",
-      title: "Review & approve your new website",
-      detail: "We're rebuilding fencerefresh.au in a new look: home, your service pages, projects, about and contact. Open the preview below, click through every page, then approve or tell us what to change.",
+      title: "Review & approve your quote landing page",
+      detail: "Your quote landing page is the page your ads send people to. It's built for phones, and each keyword group gets its own version (someone searching Colorbond in Buderim sees Colorbond photos and \"Colorbond fence painting in Buderim\" up top). It's separate from your website. Open the preview below on your phone, then approve or tell us what to change.",
       hasEditableContent: true,
-      notePrompt: "Anything you'd like changed on the website?",
+      notePrompt: "Anything you'd like changed on the page?",
     },
   },
   // ── Testing ──
@@ -77,9 +81,9 @@ export const fenceRefreshAddedSteps: { stage: StageId; after?: string; step: Cli
     step: {
       id: "frf-test",
       title: "Send us a test enquiry",
-      detail: "Fill in the quote form on your new page, then call the number on it and let it ring out. We check each one lands in your CRM, sends the right text and email, gets answered by your AI receptionist, and counts in Google Ads.",
+      detail: "Fill in the quote form on your quote landing page, then call the number on it and let it ring out. We check each one lands in your CRM, sends the right text and email, gets answered by your AI receptionist, and counts in Google Ads.",
       steps: [
-        "Open your new fence page and fill in the quote form. Put TEST in the name.",
+        "Open your quote landing page and fill in the quote form. Put TEST in the name.",
         "Call the number on the page and don't answer your own phone: talk to your AI receptionist for a minute.",
         "Tell us below when you've done both.",
       ],
@@ -123,7 +127,11 @@ export const fenceRefreshAddedSteps: { stage: StageId; after?: string; step: Cli
 
 /** Inherited Scale steps whose wording changes for Aaron (all Claude's draft). */
 export const fenceRefreshChangedSteps: Record<string, Partial<Omit<ClientStep, "id">>> = {
-  "ob-2": { bookingUrl: BOOKING },
+  "ob-2": {
+    title: "Book your kickoff call",
+    detail: "A 30-minute call to get everything connected: your Google Ads, your Business Profile, Tag Manager and Google Analytics, all through this portal. Then we build in December and switch the ads on in January.",
+    bookingUrl: BOOKING,
+  },
   "ts-3": { bookingUrl: BOOKING },
   "pl-1": { bookingUrl: BOOKING },
   "pl-2": { bookingUrl: BOOKING },

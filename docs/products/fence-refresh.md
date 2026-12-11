@@ -6,14 +6,14 @@
 
 | | |
 |---|---|
-| Version | `2026-12-05.3` |
+| Version | `2026-12-11.1` |
 | Status | draft: offered and put on boards only where PRODUCT_DRAFTS=1 |
 | Journey | 14 days to go-live |
 | Client steps | 33 (2 client only, 1 hidden in the portal) |
-| Team tasks | 84 (56 behind a client step, 28 team-only) |
+| Team tasks | 83 (56 behind a client step, 27 team-only) |
 | Based on | Scale `2026-10-17.1`, variant `google` |
 | Spec | [products/fence-refresh/spec.md](../../products/fence-refresh/spec.md) |
-| Draft wording | `frf-agreement`, `ob-5`, `ob-crm`, `ob-6`, `ob-7`, `bd-g1`, `bd-g3`, `ts-1`, `frf-gbp`, `frf-photos`, `frf-site`, `frf-test`, `frf-go`, `frf-leads`, `frf-review`: Claude drafted this wording; Jesse approves it before the product goes live |
+| Draft wording | `ob-2`, `ob-5`, `ob-crm`, `ob-6`, `ob-7`, `bd-g1`, `bd-g3`, `ts-1`, `frf-gbp`, `frf-tracking`, `frf-photos`, `frf-site`, `frf-test`, `frf-go`, `frf-leads`, `frf-review`: Claude drafted this wording; Jesse approves it before the product goes live |
 
 The portal reads this file. `npm run check:journeys` freezes what each client type sees.
 
@@ -24,11 +24,11 @@ Worked out by `defineCustomProduct` from `products/fence-refresh/index.ts`. This
 | | |
 |---|---|
 | Steps removed | `ob-6b` |
-| Steps changed | `ob-2` (bookingUrl), `ts-3` (bookingUrl), `pl-1` (bookingUrl), `pl-2` (bookingUrl), `ob-5` (title, detail), `ob-crm` (important), `ob-6` (detail), `ob-7` (title, detail), `bd-g3` (detail), `ts-1` (title, detail) |
-| Steps added | `frf-agreement`, `frf-gbp`, `frf-photos`, `frf-site`, `frf-test`, `frf-go`, `frf-leads`, `frf-review` |
+| Steps changed | `ob-2` (title, detail, bookingUrl), `ts-3` (bookingUrl), `pl-1` (bookingUrl), `pl-2` (bookingUrl), `ob-5` (title, detail), `ob-crm` (important), `ob-6` (detail), `ob-7` (title, detail), `bd-g3` (detail), `ts-1` (title, detail) |
+| Steps added | `frf-gbp`, `frf-tracking`, `frf-photos`, `frf-site`, `frf-test`, `frf-go`, `frf-leads`, `frf-review` |
 | Team tasks removed | `scl-001` (removed by the spec), `scl-005` (removed by the spec), `scl-009` (removed by the spec), `scl-015` (removed by the spec), `scl-018` (removed by the spec), `scl-019a` (removed by the spec), `scl-026` (removed by the spec), `scl-028` (removed by the spec), `scl-043` (removed by the spec), `scl-149` (removed by the spec), `scl-264` (removed by the spec), `scl-276` (removed by the spec), `scl-292` (removed by the spec), `scl-294` (removed by the spec), `scl-295` (removed by the spec), `scl-296` (removed by the spec), `scl-297` (removed by the spec), `scl-298` (removed by the spec), `scl-299` (removed by the spec), `scl-300` (removed by the spec), `scl-301` (removed by the spec), `scl-302` (removed by the spec), `scl-303` (removed by the spec), `scl-304` (removed by the spec), `scl-305` (removed by the spec), `scl-306` (removed by the spec), `scl-307` (removed by the spec) |
 | Team tasks changed | `scl-019` (role), `scl-023` (role), `scl-029` (role), `scl-033` (role), `scl-036` (title, role), `scl-038` (role), `scl-039` (role), `scl-040` (title, role), `scl-041` (role), `scl-047` (step, title, role), `scl-048` (title, role), `scl-309` (role, due), `scl-132` (role, due), `scl-141` (role, due), `scl-144` (role, due), `scl-152` (role, due), `scl-158` (role, due), `scl-168` (role, due), `scl-176` (role, due), `scl-181` (role, due), `scl-183` (role, due), `scl-189` (role, due), `scl-192` (role, due), `scl-197` (role, due), `scl-206` (role, due), `scl-211` (title, role, due), `scl-212` (role, due), `scl-218` (role, due), `scl-224` (role, due), `scl-228` (role, due), `scl-231` (title, role, due), `scl-232` (title, role, due), `scl-240` (role, due), `scl-242` (role, due), `scl-249` (role, due), `scl-258` (title, role, due), `scl-260` (role, due), `scl-271` (title, role), `scl-278` (role), `scl-279` (role), `scl-308` (role, due), `scl-280` (role), `scl-282` (role), `scl-286` (role) |
-| Team tasks added | `frf-t01`, `frf-t02`, `frf-t03`, `frf-t04`, `frf-t10`, `frf-t11`, `frf-t12`, `frf-t20`, `frf-t21`, `frf-t22`, `frf-t23`, `frf-t24`, `frf-t30`, `frf-t31`, `frf-t40`, `frf-t41`, `frf-t42`, `frf-t43`, `frf-a01`, `frf-a02`, `frf-a03`, `frf-a04`, `frf-a05`, `frf-a06`, `frf-a07`, `frf-a08`, `frf-a09`, `frf-a10`, `frf-a11`, `frf-a12`, `frf-t32`, `frf-t33`, `frf-t60`, `frf-t61`, `frf-t62`, `frf-t63`, `frf-t64`, `frf-t65`, `frf-t66`, `frf-t70` |
+| Team tasks added | `frf-t02`, `frf-t03`, `frf-t04`, `frf-t10`, `frf-t12`, `frf-t20`, `frf-t21`, `frf-t22`, `frf-t23`, `frf-t24`, `frf-t29`, `frf-t30`, `frf-t31`, `frf-t40`, `frf-t41`, `frf-t42`, `frf-t43`, `frf-a01`, `frf-a02`, `frf-a03`, `frf-a04`, `frf-a05`, `frf-a06`, `frf-a07`, `frf-a08`, `frf-a09`, `frf-a10`, `frf-a11`, `frf-a12`, `frf-t32`, `frf-t33`, `frf-t60`, `frf-t61`, `frf-t62`, `frf-t63`, `frf-t64`, `frf-t65`, `frf-t66`, `frf-t70` |
 | Dependencies dropped | `scl-029` no longer waits on `scl-028`, `scl-047` no longer waits on `scl-043`, `scl-152` no longer waits on `scl-149`, `scl-271` no longer waits on `scl-264`, `scl-278` no longer waits on `scl-276` |
 | Completion links dropped | `scl-040` no longer completes with `ob-6b` |
 | Stages | changed: `onboarding`, `build`, `testing`, `go-live`, `post-launch`, `support` (below) |
@@ -47,11 +47,11 @@ Worked out by `defineCustomProduct` from `products/fence-refresh/index.ts`. This
 | Stage | Field | Scale | This product |
 |---|---|---|---|
 | `onboarding` | dayEnd | 2 | 3 |
-| `onboarding` | statusNotes | "Your project timeline: Days 2-13 Build, Day 14 AI Test, Day 30 Go-Live." · "Your subscription fees begin 14-30 days from purchase." | "Your timeline: days 3-12 we build, day 13 we test together, day 14 your ads go live." |
+| `onboarding` | statusNotes | "Your project timeline: Days 2-13 Build, Day 14 AI Test, Day 30 Go-Live." · "Your subscription fees begin 14-30 days from purchase." | "Your timeline: kickoff call next week, we build in December, your ads go live in January." |
 | `build` | dayStart | 2 | 3 |
 | `build` | dayEnd | 13 | 12 |
-| `build` | blurb | "We're building your campaigns, assets, and AI receptionist — a few approvals needed along the way." | "We're building your ads, your new website, your CRM and your AI receptionist. A few approvals needed along the way." |
-| `build` | statusNotes | "Your AI receptionist is being configured — no action needed from you yet." · "Your CRM access is being set up — you'll get a login once it's ready." | "Your new website and landing page are being built. No action needed from you yet." · "Your AI receptionist is being configured. No action needed from you yet." · "Your CRM is being set up. You'll get a login once it's ready." |
+| `build` | blurb | "We're building your campaigns, assets, and AI receptionist — a few approvals needed along the way." | "We're building your ads, your quote landing page, your tracking and your CRM. A few approvals needed along the way." |
+| `build` | statusNotes | "Your AI receptionist is being configured — no action needed from you yet." · "Your CRM access is being set up — you'll get a login once it's ready." | "Your quote landing page is being built. No action needed from you yet." · "Your AI receptionist is being configured. No action needed from you yet." · "Your CRM is being set up. You'll get a login once it's ready." |
 | `testing` | dayStart | 14 | 13 |
 | `testing` | dayEnd | 14 | 13 |
 | `testing` | blurb | "A live test of your AI receptionist before we go live." | "A live test of your AI receptionist and a real test enquiry before your ads go live." |
@@ -86,7 +86,7 @@ No inherited client wording quotes a day, and every inherited date fits the new 
 
 | Variant | Client type | Channels | Offered | Client steps shown | Team tasks |
 |---|---|---|---|---|---|
-| Fence Refresh | `fence-refresh` | none | where PRODUCT_DRAFTS=1 | 32 | 84 |
+| Fence Refresh | `fence-refresh` | none | where PRODUCT_DRAFTS=1 | 32 | 83 |
 
 ### Portal tweaks by variant
 
@@ -108,7 +108,7 @@ No inherited client wording quotes a day, and every inherited date fits the new 
 
 | Role | Team tasks |
 |---|---|
-| Jesse Allan | 84 |
+| Jesse Allan | 83 |
 
 ## Stages
 
@@ -116,7 +116,7 @@ Each stage lists the client's steps in portal order, with the team tasks behind 
 
 ## 1. Onboarding · days 1–3
 
-Status notes the client sees: "Your timeline: days 3-12 we build, day 13 we test together, day 14 your ads go live."
+Status notes the client sees: "Your timeline: kickoff call next week, we build in December, your ads go live in January."
 
 ### `ob-0` Your voice interview _(client only)_
 
@@ -126,22 +126,6 @@ Portal: voice interview · answer required
 
 No team task behind this step.
 
-### `frf-agreement` Your signed agreement
-
-> Our agreement with you, kept here to read any time. If you haven't accepted it yet, read all of it and accept it below. Your acceptance is your signature.
-
-| Team task | Role | Due | Priority | After |
-|---|---|---|---|---|
-| `frf-t01` Send Aaron the signing link, before his portal link | Jesse Allan | Day 1 | normal |  |
-
-<details><summary>Guidance for the team (1 task)</summary>
-
-**`frf-t01` Send Aaron the signing link, before his portal link**
-
-On his board, Agreement section: copy the signing link (/sign/<client id>/<code>). Accepting it ticks frf-agreement and emails him a copy. Test it on staging first with a demo client and your own email.
-
-</details>
-
 ### `ob-1` Tell us about your business
 
 > Your details, access and branding — about 15 minutes, best done in one sitting.
@@ -150,11 +134,11 @@ Portal: form `scale-onboarding-intake-v1`
 
 | Team task | Role | Due | Priority | After |
 |---|---|---|---|---|
-| `scl-048` Chase Aaron for domain (fencerefresh.au) and website builder access | Jesse Allan | Days 1-2 | high | `scl-047` |
+| `scl-048` Chase Aaron for domain (fencerefresh.au) access, for the quote page address | Jesse Allan | Days 1-2 | high | `scl-047` |
 
-### `ob-2` Book your Welcome Call & portal walkthrough
+### `ob-2` Book your kickoff call
 
-> A live 30-minute walkthrough of your portal, your milestones, and your messaging center. Pick a time that suits you below — we'll send a calendar invite with everything you need to join.
+> A 30-minute call to get everything connected: your Google Ads, your Business Profile, Tag Manager and Google Analytics, all through this portal. Then we build in December and switch the ads on in January.
 
 Portal: booking calendar
 
@@ -331,13 +315,32 @@ Then link it to Google Ads so his address and stars show on the ads. Done when: 
 
 ### `frf-photos` Upload your before-and-after photos
 
-> About 20 of your best jobs, before and after if you have them. They go on your new website, your landing page and your ads. Phone photos are fine.
+> About 20 of your best jobs, before and after if you have them. They go on your quote landing page and your ads. Phone photos are fine.
 
 Portal: upload · note
 
 | Team task | Role | Due | Priority | After |
 |---|---|---|---|---|
 | `frf-t03` Sort Aaron's photos into before-and-after pairs for the site, the page and the ads | Jesse Allan | Days 1-5 | normal |  |
+
+### `frf-tracking` Set up Google Tag Manager and Google Analytics
+
+> Tag Manager and Google Analytics (GA4) let us see every call and quote request from your ads, and which ones turned into jobs. We set both up with you on the kickoff call, under your own Google account, so you own them. You just need to be signed in.
+
+Portal: note · 3 numbered steps
+
+| Team task | Role | Due | Priority | After |
+|---|---|---|---|---|
+| `frf-t29` On the kickoff call: create Aaron's Tag Manager container and GA4 property in his Google account; he adds you as admin | Jesse Allan | Days 1-3 | normal |  |
+| `frf-t30` Install Google Tag Manager, the Google tag and GA4 on the quote landing page _(team stage: build)_ | Jesse Allan | Days 8-12 | normal | `frf-t10`, `frf-t29` |
+
+<details><summary>Guidance for the team (1 task)</summary>
+
+**`frf-t29` On the kickoff call: create Aaron's Tag Manager container and GA4 property in his Google account; he adds you as admin**
+
+He owns both. Link GA4 to his Google Ads afterwards.
+
+</details>
 
 ### `ob-8` Grant access to your accounts _(hidden in the portal, client only)_
 
@@ -349,9 +352,9 @@ No team task behind this step.
 
 ## 2. Build · days 3–12
 
-_We're building your ads, your new website, your CRM and your AI receptionist. A few approvals needed along the way._
+_We're building your ads, your quote landing page, your tracking and your CRM. A few approvals needed along the way._
 
-Status notes the client sees: "Your new website and landing page are being built. No action needed from you yet." · "Your AI receptionist is being configured. No action needed from you yet." · "Your CRM is being set up. You'll get a login once it's ready."
+Status notes the client sees: "Your quote landing page is being built. No action needed from you yet." · "Your AI receptionist is being configured. No action needed from you yet." · "Your CRM is being set up. You'll get a login once it's ready."
 
 ### `bd-g1` Link your Google Ads account to ours
 
@@ -497,27 +500,22 @@ Merged SOP steps:
 
 </details>
 
-### `frf-site` Review & approve your new website
+### `frf-site` Review & approve your quote landing page
 
-> We're rebuilding fencerefresh.au in a new look: home, your service pages, projects, about and contact. Open the preview below, click through every page, then approve or tell us what to change.
+> Your quote landing page is the page your ads send people to. It's built for phones, and each keyword group gets its own version (someone searching Colorbond in Buderim sees Colorbond photos and "Colorbond fence painting in Buderim" up top). It's separate from your website. Open the preview below on your phone, then approve or tell us what to change.
 
 Portal: work to review · note
 
 | Team task | Role | Due | Priority | After |
 |---|---|---|---|---|
-| `frf-t10` Rebuild the site in the new look: home, service pages, projects, about, contact | Jesse Allan | Days 3-10 | normal |  |
-| `frf-t11` Fix the current site's leftovers in the rebuild | Jesse Allan | Days 3-10 | normal |  |
-| `frf-t12` Paste the preview link into Aaron's website step; make his changes; publish on fencerefresh.au | Jesse Allan | Days 10-12 | normal | `frf-t10`, `frf-t11` |
+| `frf-t10` Build the quote landing page: phone first, tap to call, one version per keyword group | Jesse Allan | Days 3-10 | normal |  |
+| `frf-t12` Paste the preview link into Aaron's landing page step; make his changes; publish | Jesse Allan | Days 10-12 | normal | `frf-t10` |
 
-<details><summary>Guidance for the team (2 tasks)</summary>
+<details><summary>Guidance for the team (1 task)</summary>
 
-**`frf-t10` Rebuild the site in the new look: home, service pages, projects, about, contact**
+**`frf-t10` Build the quote landing page: phone first, tap to call, one version per keyword group**
 
-Don't reuse the current site's look (Jesse, 3 Dec). Never touch the live site until Aaron approves.
-
-**`frf-t11` Fix the current site's leftovers in the rebuild**
-
-The "Enquire Online" button to a theme demo, the project page named kitchen-plumbing, reviews repeated three times, "Ready Refresh" in the footer.
+Timber, Colorbond, staining and suburb versions: headline and photos match the search. Separate from his website.
 
 </details>
 
@@ -531,7 +529,6 @@ The "Enquire Online" button to a theme demo, the project page named kitchen-plum
 | `scl-206` Load knowledgebase & connect calendar booking | Jesse Allan | Days 3-12 | normal | `scl-197` |
 | `scl-211` Weekly update to Aaron during the build (here in the portal, or a call) | Jesse Allan | Days 3-12 | high | `scl-206` |
 | **Tracking** | | | | |
-| `frf-t30` Install Google Tag Manager and the Google tag on the new site | Jesse Allan | Days 8-12 | normal | `frf-t10` |
 | `frf-t31` Set up conversions: form (thank-you page), ad calls 60 s+, forwarding number on the site, phone taps; enhanced conversions on | Jesse Allan | Days 8-12 | normal | `frf-t30` |
 | **CRM** | | | | |
 | `frf-t43` Send the site form and ad calls into the CRM with their source | Jesse Allan | Days 8-12 | normal | `frf-t40`, `frf-t31` |
@@ -662,7 +659,7 @@ Merged SOP steps:
 
 ### `frf-test` Send us a test enquiry
 
-> Fill in the quote form on your new page, then call the number on it and let it ring out. We check each one lands in your CRM, sends the right text and email, gets answered by your AI receptionist, and counts in Google Ads.
+> Fill in the quote form on your quote landing page, then call the number on it and let it ring out. We check each one lands in your CRM, sends the right text and email, gets answered by your AI receptionist, and counts in Google Ads.
 
 Portal: note · 3 numbered steps
 
@@ -951,7 +948,7 @@ Portal: booking calendar
 
 **`frf-t66` Day 90 review: the numbers, then stop, a monthly fee, or more**
 
-Decide the website handover first (spec.md, Still open).
+Decide the landing page handover first (spec.md, Still open).
 
 </details>
 
@@ -1012,7 +1009,7 @@ Merged SOP steps:
 
 **`frf-t62` Monthly: count new jobs won from the ads and send the invoice**
 
-What counts: spec.md section 1. Rate and terms: the agreement.
+What counts: spec.md section 1. No charge if there were no leads, or if the jobs didn't leave Aaron ahead once the ad spend is covered (Jesse, 11 Dec 2026).
 
 </details>
 
@@ -1031,6 +1028,6 @@ _Team only, as needed: exit, pause and cancellation requests._
 
 **`frf-t70` If Aaron wants to stop: pause the ads, confirm in writing, hand back access**
 
-He keeps the ad account, the Business Profile and the data. The website and page: whatever the agreement says.
+He keeps the ad account, the Business Profile, Tag Manager, GA4 and the data. The landing page: agree then.
 
 </details>

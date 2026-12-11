@@ -11,8 +11,12 @@
 //
 // Differences from Scale Google: 14 days, no social accounts, no fees or
 // 9-month exit terms (an unpaid 90-day trial), Jesse alone on every task, plus
-// the agreement, the Business Profile, photos, the new website, a test enquiry,
+// the Business Profile, Tag Manager and GA4, photos, the quote landing page, a test enquiry,
 // Aaron's "go", the Monday lead check and the day 90 review.
+//
+// 11 Dec 2026 (Jesse): no signed agreement, a "yes" on WhatsApp instead (agreement.ts kept, unused);
+// the website is optional, so frf-site is now the quote landing page; no film day; Tag Manager and GA4
+// set up on the kickoff call (frf-tracking); kickoff call next week, live in January.
 //
 // Still unknown (do not guess): Jesse's own GoHighLevel login link (ob-crm still
 // points at Scale's), the portal look, the two agreement lines Jesse confirms.
@@ -21,7 +25,6 @@ import { defineCustomProduct } from "../custom";
 import { parseDueDays } from "../helpers";
 import { scale } from "../scale";
 import type { StageId } from "../types";
-import { fenceRefreshAgreement } from "./agreement";
 import { fenceRefreshAddedSteps, fenceRefreshChangedSteps } from "./client-steps";
 import { addedTasks, changedTasks, removedTasks, ROLE } from "./team-tasks";
 
@@ -57,7 +60,7 @@ const taskChanges = Object.fromEntries(
 export const fenceRefresh = defineCustomProduct({
   id: "fence-refresh",
   name: "Fence Refresh (Aaron King)",
-  version: "2026-12-05.3",
+  version: "2026-12-11.1",
   status: "draft",
   clientType: "fence-refresh",
   label: "Fence Refresh",
@@ -68,13 +71,13 @@ export const fenceRefresh = defineCustomProduct({
   stages: {
     onboarding: {
       dayStart: 1, dayEnd: 3,
-      statusNotes: ["Your timeline: days 3-12 we build, day 13 we test together, day 14 your ads go live."],
+      statusNotes: ["Your timeline: kickoff call next week, we build in December, your ads go live in January."],
     },
     build: {
       dayStart: 3, dayEnd: 12,
-      blurb: "We're building your ads, your new website, your CRM and your AI receptionist. A few approvals needed along the way.",
+      blurb: "We're building your ads, your quote landing page, your tracking and your CRM. A few approvals needed along the way.",
       statusNotes: [
-        "Your new website and landing page are being built. No action needed from you yet.",
+        "Your quote landing page is being built. No action needed from you yet.",
         "Your AI receptionist is being configured. No action needed from you yet.",
         "Your CRM is being set up. You'll get a login once it's ready.",
       ],
@@ -108,14 +111,13 @@ export const fenceRefresh = defineCustomProduct({
   },
   portal: {
     brandName: "Fence Refresh",
-    agreement: fenceRefreshAgreement,
     taskNotes: {
       "bd-g1": "Make the account with your own Google login and put your own card on it. Google bills you directly; we never hold your ad money.",
     },
   },
   // All of Claude's wording (5 Dec 2026), until Jesse approves it.
   draftCopy: [
-    "frf-agreement", "ob-5", "ob-crm", "ob-6", "ob-7", "bd-g1", "bd-g3", "ts-1",
-    "frf-gbp", "frf-photos", "frf-site", "frf-test", "frf-go", "frf-leads", "frf-review",
+    "ob-2", "ob-5", "ob-crm", "ob-6", "ob-7", "bd-g1", "bd-g3", "ts-1",
+    "frf-gbp", "frf-tracking", "frf-photos", "frf-site", "frf-test", "frf-go", "frf-leads", "frf-review",
   ],
 });

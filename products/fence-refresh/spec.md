@@ -100,3 +100,14 @@ clicks. For every brand-new job the ads bring in, Aaron pays Jesse a small thank
   it". Written into the summary that way; Jesse can change it before sending.
 - Budget note: the research suggests A$35 to A$50 a day for a big city. The Sunshine Coast is smaller, so A$20 a day
   is a fair start; review at day 30.
+
+## Update, 11 Dec 2026 (Jesse, to the Fence Refresh session)
+
+> make sure his Launchpad knows about that, and probably need Google Tag Manager and Google GA4 as well installed, and that'll be part of his Launchpad client portal thing.
+
+What "that" is, from the same conversation (plan page https://fencerefresh-trial.vercel.app, source `~/Master/Side_Projects/Clients/fencerefresh/agreement/index.html`):
+- No signed agreement. Aaron says "yes" on WhatsApp. The signing step (frf-agreement) and its team task are gone; `agreement.ts` is kept but unused.
+- A quote landing page built for phones, one version per keyword group, separate from his website. The new website is optional, not part of the trial. No film day.
+- "Yes" → Jesse builds the GoHighLevel sub-account → kickoff call next week, connecting Google Ads, the Business Profile, Tag Manager and GA4 through the portal → build in December → ads on in January.
+- A$20 a day (no "card" wording to Aaron). A$250 + GST per brand-new job, but no charge if there were no leads, or if the jobs didn't leave Aaron ahead once the ad spend is covered.
+- Search ads only, exact and phrase match, max CPC about A$6 to A$8, his suburbs only, keyword review then weekly optimisation, Business Profile linked, switch to leads after 15 to 30.
