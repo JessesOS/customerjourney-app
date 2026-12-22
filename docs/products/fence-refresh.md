@@ -6,11 +6,11 @@
 
 | | |
 |---|---|
-| Version | `2026-12-11.3` |
+| Version | `2026-12-22.6` |
 | Status | live: new clients start on it |
 | Journey | 30 days to go-live |
-| Client steps | 33 (2 client only, 1 hidden in the portal) |
-| Team tasks | 83 (56 behind a client step, 27 team-only) |
+| Client steps | 32 (2 client only, 1 hidden in the portal) |
+| Team tasks | 71 (47 behind a client step, 24 team-only) |
 | Based on | Scale `2026-10-17.1`, variant `google` |
 | Spec | [products/fence-refresh/spec.md](../../products/fence-refresh/spec.md) |
 | Draft wording | none: every client-facing word is approved |
@@ -23,23 +23,23 @@ Worked out by `defineCustomProduct` from `products/fence-refresh/index.ts`. This
 
 | | |
 |---|---|
-| Steps removed | `ob-6b` |
-| Steps changed | `ob-2` (title, detail, bookingUrl), `ts-3` (bookingUrl), `pl-1` (bookingUrl), `pl-2` (bookingUrl), `ob-5` (title, detail), `ob-crm` (guideUrl, steps, important), `ob-6` (detail), `ob-7` (title, detail), `bd-g3` (detail), `ts-1` (title, detail) |
-| Steps added | `frf-gbp`, `frf-tracking`, `frf-photos`, `frf-site`, `frf-test`, `frf-go`, `frf-leads`, `frf-review` |
-| Team tasks removed | `scl-001` (removed by the spec), `scl-005` (removed by the spec), `scl-009` (removed by the spec), `scl-015` (removed by the spec), `scl-018` (removed by the spec), `scl-019a` (removed by the spec), `scl-026` (removed by the spec), `scl-028` (removed by the spec), `scl-043` (removed by the spec), `scl-149` (removed by the spec), `scl-264` (removed by the spec), `scl-276` (removed by the spec), `scl-292` (removed by the spec), `scl-294` (removed by the spec), `scl-295` (removed by the spec), `scl-296` (removed by the spec), `scl-297` (removed by the spec), `scl-298` (removed by the spec), `scl-299` (removed by the spec), `scl-300` (removed by the spec), `scl-301` (removed by the spec), `scl-302` (removed by the spec), `scl-303` (removed by the spec), `scl-304` (removed by the spec), `scl-305` (removed by the spec), `scl-306` (removed by the spec), `scl-307` (removed by the spec) |
-| Team tasks changed | `scl-019` (role), `scl-023` (role), `scl-029` (role), `scl-033` (role), `scl-036` (title, role), `scl-038` (role), `scl-039` (role), `scl-040` (title, role), `scl-041` (role), `scl-047` (step, title, role), `scl-048` (title, role), `scl-309` (role, due), `scl-132` (role), `scl-141` (role), `scl-144` (role), `scl-152` (role), `scl-158` (role), `scl-168` (role), `scl-176` (role), `scl-181` (role), `scl-183` (role), `scl-189` (role), `scl-192` (role), `scl-197` (role), `scl-206` (role), `scl-211` (title, role), `scl-212` (role, due), `scl-218` (role, due), `scl-224` (role, due), `scl-228` (role, due), `scl-231` (title, role, due), `scl-232` (title, role), `scl-240` (role), `scl-242` (role), `scl-249` (role), `scl-258` (title, role), `scl-260` (role), `scl-271` (title, role), `scl-278` (role), `scl-279` (role), `scl-308` (role, due), `scl-280` (role), `scl-282` (role), `scl-286` (role) |
-| Team tasks added | `frf-t02`, `frf-t03`, `frf-t04`, `frf-t10`, `frf-t12`, `frf-t20`, `frf-t21`, `frf-t22`, `frf-t23`, `frf-t24`, `frf-t29`, `frf-t30`, `frf-t31`, `frf-t40`, `frf-t41`, `frf-t42`, `frf-t43`, `frf-a01`, `frf-a02`, `frf-a03`, `frf-a04`, `frf-a05`, `frf-a06`, `frf-a07`, `frf-a08`, `frf-a09`, `frf-a10`, `frf-a11`, `frf-a12`, `frf-t32`, `frf-t33`, `frf-t60`, `frf-t61`, `frf-t62`, `frf-t63`, `frf-t64`, `frf-t65`, `frf-t66`, `frf-t70` |
-| Dependencies dropped | `scl-029` no longer waits on `scl-028`, `scl-047` no longer waits on `scl-043`, `scl-152` no longer waits on `scl-149`, `scl-271` no longer waits on `scl-264`, `scl-278` no longer waits on `scl-276` |
-| Completion links dropped | `scl-040` no longer completes with `ob-6b` |
+| Steps removed | `ob-0`, `ob-1`, `ob-3`, `ob-4`, `ob-5`, `ob-6b`, `ob-6c`, `ob-7`, `bd-g1` |
+| Steps changed | `ob-2` (title, detail, bookingUrl, doneLabel), `ts-3` (title, detail, bookingUrl, doneLabel), `pl-1` (title, detail, bookingUrl, doneLabel), `pl-2` (title, detail, bookingUrl, doneLabel), `bd-g2` (pendingContentText, doneLabel), `gl-1` (detail, pendingContentText, doneLabel), `gl-2` (doneLabel), `ts-2` (doneLabel), `gl-3` (detail, doneLabel), `gl-5` (title, detail, doneLabel), `gl-4` (title, detail, doneLabel), `pl-3` (detail, embedUrl, embedTitle, embedNote, notePrompt, notePlaceholder, noteRequired, doneLabel), `ob-crm` (detail, guideUrl, steps, important, doneLabel), `ob-6` (detail, videoUrl, guideUrl, guideLabel, steps, important, notePrompt, notePlaceholder, doneLabel), `bd-g3` (doneLabel, pendingContentText, notePlaceholder, detail), `ts-1` (title, detail, doneLabel) |
+| Steps added | `frf-bookmark`, `frf-form`, `frf-ads`, `frf-gbp`, `frf-customers`, `frf-tracking`, `frf-photos`, `frf-app`, `frf-site`, `frf-messages`, `frf-questions`, `frf-test`, `frf-go`, `frf-leads`, `frf-review` |
+| Team tasks removed | `scl-018` (behind removed step ob-1), `scl-019a` (behind removed step ob-1), `scl-029` (behind removed step ob-3), `scl-033` (behind removed step ob-3), `scl-039` (behind removed step ob-5), `scl-141` (behind removed step bd-g1), `scl-001` (removed by the spec), `scl-005` (removed by the spec), `scl-009` (removed by the spec), `scl-015` (removed by the spec), `scl-026` (removed by the spec), `scl-028` (removed by the spec), `scl-043` (removed by the spec), `scl-149` (removed by the spec), `scl-264` (removed by the spec), `scl-276` (removed by the spec), `scl-292` (removed by the spec), `scl-294` (removed by the spec), `scl-295` (removed by the spec), `scl-296` (removed by the spec), `scl-297` (removed by the spec), `scl-298` (removed by the spec), `scl-299` (removed by the spec), `scl-300` (removed by the spec), `scl-301` (removed by the spec), `scl-302` (removed by the spec), `scl-303` (removed by the spec), `scl-304` (removed by the spec), `scl-305` (removed by the spec), `scl-306` (removed by the spec), `scl-307` (removed by the spec), `scl-152` (removed by the spec), `scl-158` (removed by the spec), `scl-168` (removed by the spec), `scl-176` (removed by the spec), `scl-181` (removed by the spec), `scl-183` (removed by the spec), `scl-189` (removed by the spec), `scl-192` (removed by the spec), `scl-197` (removed by the spec), `scl-206` (removed by the spec), `scl-280` (removed by the spec), `scl-282` (removed by the spec), `scl-286` (removed by the spec) |
+| Team tasks changed | `scl-019` (notes, title, role), `scl-023` (notes, title, role), `scl-036` (notes, title, role), `scl-038` (notes, step, title, role), `scl-040` (notes, title, role), `scl-041` (notes, step, title, role), `scl-047` (notes, step, title, role), `scl-048` (notes, step, title, role), `scl-309` (notes, step, stage, due, title, role), `scl-132` (notes, step, stage, due, title, role), `scl-144` (notes, due, title, role), `scl-211` (notes, title, role), `scl-212` (notes, title, role, due), `scl-218` (notes, title, role, due), `scl-224` (notes, title, role, due), `scl-228` (notes, title, role, due), `scl-231` (notes, title, role, due), `scl-232` (notes, title, role), `scl-240` (notes, title, role), `scl-242` (notes, title, role), `scl-249` (notes, title, role), `scl-258` (notes, title, role), `scl-260` (notes, title, role), `scl-271` (notes, title, role), `scl-278` (notes, title, role), `scl-279` (notes, title, role), `scl-308` (notes, title, role, due) |
+| Team tasks added | `frf-t02`, `frf-t03`, `frf-t04`, `frf-t09`, `frf-t10`, `frf-t12`, `frf-t20`, `frf-t21`, `frf-t22`, `frf-t23`, `frf-t24`, `frf-t29`, `frf-t30`, `frf-t31`, `frf-t40`, `frf-t41`, `frf-t42`, `frf-t45`, `frf-t44`, `frf-a00`, `frf-t43`, `frf-a01`, `frf-a02`, `frf-a03`, `frf-a04`, `frf-a05`, `frf-a06`, `frf-a07`, `frf-a08`, `frf-a09`, `frf-a10`, `frf-a11`, `frf-a12`, `frf-t31a`, `frf-t32`, `frf-t33`, `frf-t60`, `frf-t61`, `frf-t62`, `frf-t63`, `frf-t64`, `frf-t65`, `frf-t66`, `frf-t70` |
+| Dependencies dropped | `scl-036` no longer waits on `scl-033`, `scl-040` no longer waits on `scl-039`, `scl-047` no longer waits on `scl-043`, `scl-144` no longer waits on `scl-141`, `scl-211` no longer waits on `scl-206`, `scl-271` no longer waits on `scl-264`, `scl-278` no longer waits on `scl-276` |
+| Completion links dropped | `scl-040` no longer completes with `ob-6b`, `scl-040` no longer completes with `ob-6c` |
 | Stages | changed: `onboarding`, `build`, `testing`, `go-live`, `post-launch` (below) |
 | Roles | added "Jesse Allan"; removed "Scale CSM", "Account Manager", "Creative Strategist", "Ads Team", "Automation Specialist", "Voice AI Specialist", "Support Lead", "Accounts - Sandy", "Joseph", "Rich" |
 | Name the client sees | **Fence Refresh** (portal.brandName); Scale's `google` variant: **Scale** |
 | $200 "move fast" popup | hidden (the default for a custom product); Scale's `google` variant: shown |
 | Scale's `google` variant's portal tweaks | none: Scale's `google` variant has none |
-| Its own portal tweaks | `brandName`; `taskNotes` (values under Variants) |
+| Its own portal tweaks | `brandName`; `lockedLook`; `taskNotes` (values under Variants) |
 | Voice guide | off |
 | Ask-AI | off |
-| Step features | off |
+| Step features | its own |
 | Timeline | changed (below) |
 
 ### Stage changes
@@ -47,15 +47,16 @@ Worked out by `defineCustomProduct` from `products/fence-refresh/index.ts`. This
 | Stage | Field | Scale | This product |
 |---|---|---|---|
 | `onboarding` | dayEnd | 2 | 3 |
-| `onboarding` | statusNotes | "Your project timeline: Days 2-13 Build, Day 14 AI Test, Day 30 Go-Live." · "Your subscription fees begin 14-30 days from purchase." | "Your timeline: kickoff call next week, we build in December, your ads go live in January. With Christmas and New Year in the middle, allow up to 30 days." |
+| `onboarding` | statusNotes | "Your project timeline: Days 2-13 Build, Day 14 AI Test, Day 30 Go-Live." · "Your subscription fees begin 14-30 days from purchase." | "Your timeline: a kickoff call in early January, then your ads go live in mid January. You can get a head start on these steps any time over the break." |
 | `build` | dayStart | 2 | 3 |
 | `build` | dayEnd | 13 | 26 |
 | `build` | blurb | "We're building your campaigns, assets, and AI receptionist — a few approvals needed along the way." | "We're building your ads, your quote landing page, your tracking and your CRM. A few approvals needed along the way." |
-| `build` | statusNotes | "Your AI receptionist is being configured — no action needed from you yet." · "Your CRM access is being set up — you'll get a login once it's ready." | "Your quote landing page is being built. No action needed from you yet." · "Your AI receptionist is being configured. No action needed from you yet." · "Your CRM is being set up. You'll get a login once it's ready." |
+| `build` | statusNotes | "Your AI receptionist is being configured — no action needed from you yet." · "Your CRM access is being set up — you'll get a login once it's ready." | "Your quote landing page is being built. No action needed from you yet." · "Your AI receptionist is being configured. No action needed from you yet." · "We're finishing your CRM set-up. No action needed from you yet." |
 | `testing` | dayStart | 14 | 27 |
 | `testing` | dayEnd | 14 | 29 |
 | `testing` | blurb | "A live test of your AI receptionist before we go live." | "A live test of your AI receptionist and a real test enquiry before your ads go live." |
 | `testing` | statusNotes | "We'll fine-tune your AI based on your test feedback — no action needed from you." | "We fine-tune everything the test turns up. No action needed from you." |
+| `go-live` | blurb | "Your system goes live — we'll walk your team through everything." | "Your ads go live, and we walk you through everything." |
 | `go-live` | statusNotes | "Your subscription fees have now officially commenced." | "Your ads are live." |
 | `post-launch` | blurb | "Ongoing support once you're live." | "Your ads are running. A report every Monday." |
 | `post-launch` | statusNotes | "Your account is actively monitored — performance reports available monthly." | "We check your ads every week and send you a short report each Monday." |
@@ -80,14 +81,14 @@ No inherited client wording quotes a day, and every inherited date fits the new 
 
 | Variant | Client type | Channels | Offered | Client steps shown | Team tasks |
 |---|---|---|---|---|---|
-| Fence Refresh | `fence-refresh` | none | yes | 32 | 83 |
+| Fence Refresh | `fence-refresh` | none | yes | 31 | 71 |
 
 ### Portal tweaks by variant
 
 **Fence Refresh** (`fence-refresh`)
 
-- named **Fence Refresh** · no $200 "move fast" popup
-- Note on `bd-g1`: "Make the account with your own Google login and put your own card on it. Google bills you directly; we never hold your ad money."
+- named **Fence Refresh** · look fixed to `groveaurora` · no $200 "move fast" popup
+- Note on `frf-ads`: "No account yet? Don't make one on your own. We'll do it together on the kickoff call, under your own Google login. Google bills you directly for the ads; we never hold your ad money."
 
 ## Portal settings
 
@@ -102,7 +103,7 @@ No inherited client wording quotes a day, and every inherited date fits the new 
 
 | Role | Team tasks |
 |---|---|
-| Jesse Allan | 83 |
+| Jesse Allan | 71 |
 
 ## Stages
 
@@ -110,187 +111,71 @@ Each stage lists the client's steps in portal order, with the team tasks behind 
 
 ## 1. Onboarding · days 1–3
 
-Status notes the client sees: "Your timeline: kickoff call next week, we build in December, your ads go live in January. With Christmas and New Year in the middle, allow up to 30 days."
+Status notes the client sees: "Your timeline: a kickoff call in early January, then your ads go live in mid January. You can get a head start on these steps any time over the break."
 
-### `ob-0` Your voice interview _(client only)_
+### `frf-bookmark` Bookmark your portal _(client only)_
 
-> Tell us about your business in your own words. Answer out loud or type — about 5 minutes.
+> This is where your to-do list lives. Save it so you can always get back here.
 
-Portal: voice interview · answer required
+Portal: 2 numbered steps · portal link
 
 No team task behind this step.
 
-### `ob-1` Tell us about your business
+### `frf-form` Tell us about your business
 
-> Your details, access and branding — about 15 minutes, best done in one sitting.
+> Your details, access and branding. About 15 minutes, best done in one sitting.
 
-Portal: form `scale-onboarding-intake-v1`
+Portal: form `fence-refresh-intake-v1`
 
 | Team task | Role | Due | Priority | After |
 |---|---|---|---|---|
 | `scl-048` Chase Aaron for domain (fencerefresh.au) access, for the quote page address | Jesse Allan | Days 1-2 | high | `scl-047` |
 
-### `ob-2` Book your kickoff call
+### `ob-2` Your kickoff call
 
-> A 30-minute call to get everything connected: your Google Ads, your Business Profile, Tag Manager and Google Analytics, all through this portal. Then we build in December and switch the ads on in January.
-
-Portal: booking calendar
+> A 30-minute call to get everything connected: your Google Ads, your Business Profile, Tag Manager and Google Analytics, all through this portal. Jesse will message you to lock in a time. You don't have to wait for the call: tap Done and keep going with the next steps. Then we build, and your ads go live in mid January.
 
 | Team task | Role | Due | Priority | After |
 |---|---|---|---|---|
-| `scl-019` Pre-call setup (handoff, welcome email, client intro, artifact doc) | Jesse Allan | Days 1-2 | high |  |
-| `scl-023` Run the Welcome Call & portal walkthrough | Jesse Allan | Days 1-2 | high | `scl-019` |
-| `scl-036` Explain the trial: timeline, how a job from the ads is counted, the Monday lead check | Jesse Allan | Days 1-2 | critical | `scl-033` |
-
-<details><summary>Guidance for the team (3 tasks)</summary>
-
-**`scl-019` Pre-call setup (handoff, welcome email, client intro, artifact doc)**
-
-Merged SOP steps:
-- Verify the Sales Team closed the deal, left the opportunity in the Sales Person Pipeline, and booked the Welcome Onboard Call.
-- Update the automation that sends the welcome email to ensure the messaging is accurate.
-- Follow up with the new client via GHL SMS or Email to introduce yourself before the Welcome Call.
-- Create a copy of the "AISS Client Artifact Template" and save it under the client's name for note-taking.
-
-**`scl-023` Run the Welcome Call & portal walkthrough**
-
-Merged SOP steps:
-- Start the Welcome Onboard call and present the Scale Onboarding Slide Deck (Gamma TAI-Scale-Onboard).
-- Have the client log into CSM live while sharing their screen on the call.
-- Copy the "Magic Link" from the Users tab in CSM platform and provide it to the client.
-- Walk the client through CSM project milestones, tasks, and the messaging center.
-
-**`scl-036` Explain the trial: timeline, how a job from the ads is counted, the Monday lead check**
-
-Merged SOP steps:
-- Explain the project timeline: Days 2-13 Build, Day 14 AI Test, Day 30 Go Live.
-- Warn the client that SaaS fees start ticking 14-30 days from the point of sale.
-- Schedule the "AI Test Call" for Day 14 in the GHL calendar.
-
-</details>
-
-### `ob-3` Review & approve your AI receptionist's qualification questions
-
-> Our team has drafted the qualification questions your AI will ask incoming leads, based on how you'd train a new team member. Take a look below and approve, or leave a note if you'd like anything adjusted.
-
-Portal: work to review · note
-
-| Team task | Role | Due | Priority | After |
-|---|---|---|---|---|
-| `scl-029` Review onboarding form & define AI qualification questions | Jesse Allan | Days 1-2 | high |  |
-| `scl-033` Review & approve the AI qualification questions | Jesse Allan | Days 1-2 | high | `scl-029` |
-
-<details><summary>Guidance for the team (2 tasks)</summary>
-
-**`scl-029` Review onboarding form & define AI qualification questions**
-
-Merged SOP steps:
-- Review the submitted onboard form with the client: Business Info, Proof of Address, Phone Options, Appointment Options, Domain Access, Website Access, ICP, and Branding/Logos.
-- Ask the client: "If your agent was a human, how would you train her to talk with leads?"
-- Determine their exact pre-qualification questions (e.g., Service type, emergency status, name/email/phone, address, budget).
-- Document these exact questions in the Client Artifact document.
-
-**`scl-033` Review & approve the AI qualification questions**
-
-Merged SOP steps:
-- Get verbal approval from the client on the AI questions.
-- Change the approved AI question text to GREEN BOLD in the Client Artifact document.
-- Add a comment "approved by Client" to the GREEN BOLD text.
-
-</details>
-
-### `ob-5` Review your texts and emails
-
-> We've drafted the texts and emails your CRM sends for you: the instant reply to a new enquiry, what your AI receptionist says when you can't pick up, quote reminders and follow-ups, and the review request after a job. Read them below and approve, or leave a note with anything you'd say differently.
-
-Portal: work to review · note
-
-| Team task | Role | Due | Priority | After |
-|---|---|---|---|---|
-| `scl-039` Client Review of SMS/Email Copy | Jesse Allan | Days 1-2 | high | `scl-038` |
-| `frf-t42` Get Jesse's OK on the automations map, then paste the texts and emails into Aaron's ob-5 step | Jesse Allan | Days 1-2 | normal |  |
+| `scl-019` WhatsApp Aaron his portal link and a time for the kickoff call; send the calendar invite | Jesse Allan | Days 1-2 | high |  |
+| `scl-023` Kickoff call: walk through his portal, then connect Google Ads, the Business Profile, Tag Manager and GA4 | Jesse Allan | Days 1-2 | high | `scl-019` |
+| `scl-036` Explain the trial: timeline, how a job from the ads is counted, the Monday lead check | Jesse Allan | Days 1-2 | critical |  |
 
 <details><summary>Guidance for the team (1 task)</summary>
 
-**`frf-t42` Get Jesse's OK on the automations map, then paste the texts and emails into Aaron's ob-5 step**
+**`scl-036` Explain the trial: timeline, how a job from the ads is counted, the Monday lead check**
 
-products/fence-refresh/automations.md. All wording is Claude's draft until Jesse and then Aaron approve it.
-
-</details>
-
-### `ob-4` Download the mobile app
-
-> Get the LeadConnector app so you never miss a lead. Available for iOS and Android — search "LeadConnector" in your app store.
-
-Portal: video
-
-| Team task | Role | Due | Priority | After |
-|---|---|---|---|---|
-| `scl-038` Instruct the client to download the LeadConnector Mobile App. | Jesse Allan | Days 1-2 | high | `scl-036` |
-
-### `ob-crm` Log into your CRM
-
-> Before you can complete your Build-Phase action steps, you need to successfully log into your new CRM dashboard.
-
-Portal: guide link · 3 numbered steps · "Important" box
-
-| Team task | Role | Due | Priority | After |
-|---|---|---|---|---|
-| `scl-189` Set up the client's GHL sub-account & access _(team stage: build)_ | Jesse Allan | Days 8-13 | high |  |
-| `frf-t02` Get GoHighLevel (the 50% off offer) and open Aaron's sub-account | Jesse Allan | Days 1-2 | normal |  |
-| `frf-t40` Set up the pipeline and fields: source, first contact date, new customer?, won?, job value _(team stage: build)_ | Jesse Allan | Days 3-7 | normal | `frf-t02` |
-
-<details><summary>Guidance for the team (3 tasks)</summary>
-
-**`scl-189` Set up the client's GHL sub-account & access**
-
-Merged SOP steps:
-- Log into GHL Agency View > Settings > Team > Edit Ads Team, and grant the Ads Team access to the client's new GHL sub-account.
-- Set up the GHL sub-account and update the Business Profile.
-- Add the client as a user in GHL with strictly limited permissions: Contacts, Conversations, Dashboard, Opportunities, Tags, Account Settings.
-
-**`frf-t02` Get GoHighLevel (the 50% off offer) and open Aaron's sub-account**
-
-GoHighLevel, like Scale (Jesse, 5 Dec 2026), unless the 50% off isn't there: then we build our own CRM, and ob-crm, ob-4 and the AI receptionist steps change. Our own automations, not a Scale snapshot: products/fence-refresh/automations.md.
-
-**`frf-t40` Set up the pipeline and fields: source, first contact date, new customer?, won?, job value**
-
-products/fence-refresh/automations.md, "The CRM".
+Ads live mid January, then a 90-day trial from that day. No program or software fees: Jesse covers GoHighLevel.
 
 </details>
 
-### `ob-6` Connect your calendar
+### `frf-ads` Link your Google Ads account to ours
 
-> Connect your calendar so quote visits book straight into it, around the jobs you already have. Follow the step-by-step guide below.
+> We connect your Google Ads account to our manager account so we can build and run your ads. No passwords needed. Put your Google Ads Customer ID below and we'll send the link request. No account yet? Say so in the same box.
 
-Portal: video · guide link
-
-| Team task | Role | Due | Priority | After |
-|---|---|---|---|---|
-| `scl-040` Have Aaron connect his calendar and set up the CRM's payment mechanism (for texts and emails) _(done when the client finishes `ob-6`, `ob-6c`)_ | Jesse Allan | Days 1-2 | high | `scl-039` |
-
-### `ob-6c` Set up a payment mechanism
-
-> Go to Settings → Billing to connect your preferred payment mechanism for seamless transactions.
-
-Portal: "Important" box
-
-Done with: `scl-040` (behind `ob-6`)
-
-### `ob-7` Upload your past customers (CSV)
-
-> A list of your past customers and old quotes from the last 12 months: name, phone or email, and the date if you have it. Your CRM uses it to tell a brand-new enquiry from someone you already know.
-
-Portal: upload
+Portal: note (required) · "Important" box
 
 | Team task | Role | Due | Priority | After |
 |---|---|---|---|---|
-| `scl-041` Instruct the client to prepare and upload a CSV database of their past leads and lost quotes. | Jesse Allan | Days 1-2 | high | `scl-040` |
-| `frf-t41` Import Aaron's past customers and tag them "past customer" _(team stage: build)_ | Jesse Allan | Days 3-7 | normal | `frf-t40` |
+| `scl-309` Chase Aaron for his Google Ads Customer ID, then to accept the link request | Jesse Allan | Days 1-3 | high |  |
+| `scl-132` Send the link request from the allconvos.ai manager account, then WhatsApp Aaron to accept it | Jesse Allan | Days 1-3 | high |  |
+| `frf-t20` Check Google's promo credit for new accounts on the day the account opens _(team stage: build)_ | Jesse Allan | Days 3-5 | normal |  |
+
+<details><summary>Guidance for the team (2 tasks)</summary>
+
+**`scl-132` Send the link request from the allconvos.ai manager account, then WhatsApp Aaron to accept it**
+
+Use the Customer ID in his frf-ads step. The account stays his: never create one from the manager account.
+
+**`frf-t20` Check Google's promo credit for new accounts on the day the account opens**
+
+It pays out up to 35 days after. Never bill through your own account: Aaron's card, Aaron's account.
+
+</details>
 
 ### `frf-gbp` Add us as a manager on your Google Business Profile
 
-> We tidy your Business Profile (photos, services, service area, review link) and link it to your ads, so your stars and suburb show under every ad. You stay the owner.
+> We tidy your Business Profile (photos, services, service area, review link) and link it to your ads, so Google can show your location and reviews with them. You stay the owner.
 
 Portal: note · 3 numbered steps
 
@@ -317,9 +202,20 @@ Portal: upload · note
 |---|---|---|---|---|
 | `frf-t03` Sort Aaron's photos into before-and-after pairs for the site, the page and the ads | Jesse Allan | Days 1-5 | normal |  |
 
+### `frf-customers` Upload your past customers
+
+> A list of your past customers and old quotes from the last 12 months: name, phone or email, and the date if you have it. Your CRM uses it to tell a brand-new enquiry from someone you already know.
+
+Portal: upload · note
+
+| Team task | Role | Due | Priority | After |
+|---|---|---|---|---|
+| `scl-041` Chase Aaron for his list of past customers and old quotes | Jesse Allan | Days 1-2 | high | `scl-040` |
+| `frf-t41` Import Aaron's past customers and tag them "past customer" _(team stage: build)_ | Jesse Allan | Days 3-7 | normal | `frf-t40` |
+
 ### `frf-tracking` Set up Google Tag Manager and Google Analytics
 
-> Tag Manager and Google Analytics (GA4) let us see every call and quote request from your ads, and which ones turned into jobs. We set both up with you on the kickoff call, under your own Google account, so you own them. You just need to be signed in.
+> Tag Manager and Google Analytics (GA4) let us see every call and quote request from your ads, and which ones turned into jobs. Nothing to do now: tap Done and keep going. We set both up with you on the kickoff call, under your own Google account, so you own them.
 
 Portal: note · 3 numbered steps
 
@@ -336,6 +232,57 @@ He owns both. Link GA4 to his Google Ads afterwards.
 
 </details>
 
+### `ob-crm` Log into your CRM
+
+> Your CRM is where every call and quote request lands. Log in once so it's ready to use.
+
+Portal: guide link · 3 numbered steps · "Important" box
+
+| Team task | Role | Due | Priority | After |
+|---|---|---|---|---|
+| `frf-t02` Send Aaron his GoHighLevel invite (his sub-account was made 8 Dec, no invite sent) | Jesse Allan | Days 1-2 | normal |  |
+| `frf-t40` Set up the pipeline and fields: source, first contact date, new customer?, won?, job value _(team stage: build)_ | Jesse Allan | Days 3-7 | normal | `frf-t02` |
+
+<details><summary>Guidance for the team (2 tasks)</summary>
+
+**`frf-t02` Send Aaron his GoHighLevel invite (his sub-account was made 8 Dec, no invite sent)**
+
+Jesse covers GoHighLevel for now (22 Dec 2026): tell Aaron, he asked on 11 Dec. Put Jesse's card on the sub-account so texts, calls and emails can go out. Give him limited access: contacts, conversations, opportunities, calendars. Our own automations, not a Scale snapshot: products/fence-refresh/automations.md.
+
+**`frf-t40` Set up the pipeline and fields: source, first contact date, new customer?, won?, job value**
+
+products/fence-refresh/automations.md, "The CRM".
+
+</details>
+
+### `frf-app` Download the mobile app
+
+> LeadConnector is the phone app for your CRM. It tells you the moment a call or quote request comes in.
+
+Portal: 3 numbered steps
+
+| Team task | Role | Due | Priority | After |
+|---|---|---|---|---|
+| `scl-038` Check Aaron has the LeadConnector app, signed in, with notifications on | Jesse Allan | Days 1-2 | high | `scl-036` |
+
+### `ob-6` Connect your calendar
+
+> Connect your calendar so quote visits book straight into it, around the jobs you already have.
+
+Portal: note · 3 numbered steps · "Important" box
+
+| Team task | Role | Due | Priority | After |
+|---|---|---|---|---|
+| `scl-040` Have Aaron connect his calendar to the CRM _(done when the client finishes `ob-6`)_ | Jesse Allan | Days 1-2 | high |  |
+
+<details><summary>Guidance for the team (1 task)</summary>
+
+**`scl-040` Have Aaron connect his calendar to the CRM**
+
+Then in Settings > Calendars > Connections: his job calendar is the linked calendar and also a conflict calendar. Put a test job in it and check that slot can't be booked.
+
+</details>
+
 ### `ob-8` Grant access to your accounts _(hidden in the portal, client only)_
 
 > Google My Business, domain, and website builder access.
@@ -348,48 +295,7 @@ No team task behind this step.
 
 _We're building your ads, your quote landing page, your tracking and your CRM. A few approvals needed along the way._
 
-Status notes the client sees: "Your quote landing page is being built. No action needed from you yet." · "Your AI receptionist is being configured. No action needed from you yet." · "Your CRM is being set up. You'll get a login once it's ready."
-
-### `bd-g1` Link your Google Ads account to ours
-
-> We connect your Google Ads account to our manager account so we can build and run your campaigns — no passwords needed. Share your Google Ads Customer ID below (you'll find it in the top-right corner of your Google Ads account) and we'll send the link request. Don't have a Google Ads account yet? Just tell us in the same box and we'll set one up with you.
-
-Portal: note (required) · "Important" box
-
-| Team task | Role | Due | Priority | After |
-|---|---|---|---|---|
-| `scl-309` Chase the client to provide admin access to Google Ads Manager and Google Analytics. | Jesse Allan | Days 3-26 | high |  |
-| `scl-132` Link the client's Google Ads account to the MCC | Jesse Allan | Days 5-18 | high |  |
-| `scl-141` Confirm GMB & Google Analytics access | Jesse Allan | Days 5-18 | high | `scl-132` |
-| `frf-t20` Check Google's promo credit for new accounts on the day the account opens | Jesse Allan | Days 3-5 | normal |  |
-
-<details><summary>Guidance for the team (3 tasks)</summary>
-
-**`scl-132` Link the client's Google Ads account to the MCC**
-
-Merged SOP steps:
-- Log into the allconvos.ai Google Ads Manager (MCC) account via the Projects Chrome profile.
-- Go to Sub-account settings.
-- Click the "+" (Add) button.
-- Select "Link existing accounts".
-- Paste the client's Customer ID into the field.
-- Click "Send Request".
-- Message the client instructing them to approve the link request on their end.
-- If the client does not have an ad account, click "Create a new account" from the MCC.
-- Grant the client admin access to the newly created ad account.
-
-**`scl-141` Confirm GMB & Google Analytics access**
-
-Merged SOP steps:
-- Check Google Business Profile manager under projects@richtraining.com.au to ensure allconvos.ai is invited to manage it.
-- If the GMB profile is new and unverified, instruct the client to log in and manage verification (e.g., submit a video of their business to Google).
-- Ensure the client sets up and links Google Analytics.
-
-**`frf-t20` Check Google's promo credit for new accounts on the day the account opens**
-
-It pays out up to 35 days after. Never bill through your own account: Aaron's card, Aaron's account.
-
-</details>
+Status notes the client sees: "Your quote landing page is being built. No action needed from you yet." · "Your AI receptionist is being configured. No action needed from you yet." · "We're finishing your CRM set-up. No action needed from you yet."
 
 ### `bd-g3` Review & approve your Google Ads keywords
 
@@ -399,18 +305,13 @@ Portal: work to review · note
 
 | Team task | Role | Due | Priority | After |
 |---|---|---|---|---|
-| `scl-144` Fill out the Google Ads Strategy Doc | Jesse Allan | Days 5-18 | high | `scl-141` |
+| `scl-144` Write the keyword list, paste it into Aaron's bd-g3 step, then message him | Jesse Allan | Days 3-10 | high |  |
 
 <details><summary>Guidance for the team (1 task)</summary>
 
-**`scl-144` Fill out the Google Ads Strategy Doc**
+**`scl-144` Write the keyword list, paste it into Aaron's bd-g3 step, then message him**
 
-Merged SOP steps:
-- Fill out the Google Ads Strategy Doc template.
-- Select 3 to 5 focus services to highlight.
-- Define target service areas (exact suburbs or postcodes).
-- Define the campaign objective (e.g., calls, form inquiries).
-- Detail the daily budget.
+Start from the two keyword CSVs he emailed on 13 Dec 2026.
 
 </details>
 
@@ -422,75 +323,41 @@ Portal: work to review · note
 
 | Team task | Role | Due | Priority | After |
 |---|---|---|---|---|
-| `scl-152` Clone the Ads Funnel into the client sub-account | Jesse Allan | Days 5-18 | high |  |
-| `scl-158` Build the landing page hero, offer & CTAs | Jesse Allan | Days 5-18 | high | `scl-152` |
-| `scl-168` Create & wire the Google Ads lead form | Jesse Allan | Days 5-18 | high | `scl-158` |
-| `scl-176` Add reviews widget & 'Why Choose Us' section | Jesse Allan | Days 5-18 | normal | `scl-168` |
-| `scl-181` Edit the Thank You page | Jesse Allan | Days 5-18 | high | `scl-176` |
-| `scl-183` Publish, connect domain & send preview for approval | Jesse Allan | Days 5-18 | normal | `scl-181` |
+| `frf-t09` Write the landing page copy, paste it into Aaron's bd-g2 step, then message him | Jesse Allan | Days 3-7 | normal |  |
 
-<details><summary>Guidance for the team (6 tasks)</summary>
+### `frf-questions` Review what your AI receptionist says and asks
 
-**`scl-152` Clone the Ads Funnel into the client sub-account**
+> When you can't pick up, your AI receptionist answers, asks a few questions and passes the details to you. Read what it says below and approve, or tell us what to change.
 
-Merged SOP steps:
-- Log into GHL Agency View.
-- Navigate to a live client's sub-account (e.g., Fusion).
-- Go to Sites > Funnels.
-- Find the "Ads Funnel".
-- Clone the "Ads Funnel" to your new client's sub-account.
-- Open the cloned 2-step funnel (Homepage and Thank You page) in the GHL builder.
+Portal: work to review · note
 
-**`scl-158` Build the landing page hero, offer & CTAs**
+| Team task | Role | Due | Priority | After |
+|---|---|---|---|---|
+| `frf-t45` Paste what the AI receptionist says and asks into Aaron's step and message him | Jesse Allan | Days 3-7 | normal |  |
 
-Merged SOP steps:
-- Update the Hero Section background image to depict the client's specific services.
-- Upload the client's logo.
-- Update the location text in the Hero Section.
-- Write a clear header offering their service.
-- Write a sub-headline listing the exact areas they serve.
-- Configure the "Request an Appointment" CTA button.
-- Configure the "Click to Call" CTA button.
-- Link the "Click to Call" button to the client's new TradeAI GHL phone number.
-- Edit the text in the Services Section to perfectly match the specific keywords the Ads Team provided for the campaign.
-- Insert simple Call-to-Action buttons between sections so users don't have to scroll to the bottom.
+<details><summary>Guidance for the team (1 task)</summary>
 
-**`scl-168` Create & wire the Google Ads lead form**
+**`frf-t45` Paste what the AI receptionist says and asks into Aaron's step and message him**
 
-Merged SOP steps:
-- Navigate away from the funnel builder to Sites > Forms > Builder.
-- Create a new form and name it "Google Ads Funnel".
-- Add standard fields to the form: Name, Phone, Email.
-- Add any pre-qualifying questions requested by the client (e.g., "When is the best time to call?") using custom fields.
-- Click Save on the form.
-- Go back to the Funnel builder.
-- Replace the placeholder form with your newly created "Google Ads Funnel" form to ensure leads are tagged specifically as Google Ad Leads.
-- Set the form action to "Go to next step" (Thank You page).
+products/fence-refresh/automations.md, A0.
 
-**`scl-176` Add reviews widget & 'Why Choose Us' section**
+</details>
 
-Merged SOP steps:
-- Update the "Why Choose Us" section with their experience, certifications, and brand values.
-- Log into SociableKit.com using projects@richtraining.com.au.
-- Connect their Google Business Profile in SociableKit to generate a live review widget.
-- Embed the SociableKit HTML code on the GHL landing page.
-- If the client lacks project photos, embed their Instagram feed using SociableKit.
+### `frf-messages` Review your texts and emails
 
-**`scl-181` Edit the Thank You page**
+> The texts and emails your CRM sends for you: the instant reply to a new enquiry, quote reminders and follow-ups, and the review request after a job. Read them below and approve, or leave a note with anything you'd say differently.
 
-Merged SOP steps:
-- Edit the Thank You page (second funnel step).
-- Add links to their main website and list any secondary services not covered on the homepage.
+Portal: work to review · note
 
-**`scl-183` Publish, connect domain & send preview for approval**
+| Team task | Role | Due | Priority | After |
+|---|---|---|---|---|
+| `frf-t42` Get Jesse's OK on the automations map, then paste the texts and emails into Aaron's step and message him | Jesse Allan | Days 3-7 | normal |  |
 
-Merged SOP steps:
-- Click Save and Publish.
-- Go to funnel settings and connect their domain.
-- Use the DNS settings provided in their onboarding form to connect the domain.
-- Double-check that all URL paths are correct.
-- Generate a preview link of the funnel via "Share Funnel".
-- Send the Ads Team's keyword plan and the GHL landing page preview link to the client for final approval.
+<details><summary>Guidance for the team (1 task)</summary>
+
+**`frf-t42` Get Jesse's OK on the automations map, then paste the texts and emails into Aaron's step and message him**
+
+products/fence-refresh/automations.md. All wording is Claude's draft until Jesse and then Aaron approve it. Swap or remove every {placeholder} before pasting.
 
 </details>
 
@@ -502,14 +369,18 @@ Portal: work to review · note
 
 | Team task | Role | Due | Priority | After |
 |---|---|---|---|---|
-| `frf-t10` Build the quote landing page: phone first, tap to call, one version per keyword group | Jesse Allan | Days 3-10 | normal |  |
-| `frf-t12` Paste the preview link into Aaron's landing page step; make his changes; publish | Jesse Allan | Days 10-12 | normal | `frf-t10` |
+| `frf-t10` Build the quote landing page: phone first, tap to call, one version per keyword group | Jesse Allan | Days 5-14 | normal |  |
+| `frf-t12` Paste the preview link into Aaron's landing page step; make his changes; publish | Jesse Allan | Days 10-16 | normal | `frf-t10` |
 
-<details><summary>Guidance for the team (1 task)</summary>
+<details><summary>Guidance for the team (2 tasks)</summary>
 
 **`frf-t10` Build the quote landing page: phone first, tap to call, one version per keyword group**
 
-Timber, Colorbond, staining and suburb versions: headline and photos match the search. Separate from his website.
+Timber, Colorbond, staining and suburb versions: headline and photos match the search. Quote form, thank-you page and his reviews. Separate from his website.
+
+**`frf-t12` Paste the preview link into Aaron's landing page step; make his changes; publish**
+
+Message him when it's there. Publish on its own address (a subdomain); leave his website's domain settings alone.
 
 </details>
 
@@ -518,15 +389,14 @@ Timber, Colorbond, staining and suburb versions: headline and photos match the s
 | Team task | Role | Due | Priority | After |
 |---|---|---|---|---|
 | **AI Bot Build & GHL Configuration** | | | | |
-| `scl-192` Generate bot objectives & knowledgebase via CloseBot GPT | Jesse Allan | Days 8-13 | high | `scl-189` |
-| `scl-197` Clone & configure the CloseBot bot | Jesse Allan | Days 8-13 | high | `scl-192` |
-| `scl-206` Load knowledgebase & connect calendar booking | Jesse Allan | Days 8-13 | normal | `scl-197` |
-| `scl-211` Weekly update to Aaron during the build (here in the portal, or a call) | Jesse Allan | Days 8-13 | high | `scl-206` |
+| `scl-211` Weekly update to Aaron during the build (WhatsApp or a call) | Jesse Allan | Days 8-13 | high |  |
 | **Tracking** | | | | |
 | `frf-t31` Set up conversions: form (thank-you page), ad calls 60 s+, forwarding number on the site, phone taps; enhanced conversions on | Jesse Allan | Days 8-12 | normal | `frf-t30` |
 | **CRM** | | | | |
+| `frf-t44` Set up the phone number: a new local number, or Aaron's missed calls sent on to it | Jesse Allan | Days 3-10 | normal | `frf-t02` |
 | `frf-t43` Send the site form and ad calls into the CRM with their source | Jesse Allan | Days 8-12 | normal | `frf-t40`, `frf-t31` |
 | **Automations** | | | | |
+| `frf-a00` Build A0: the AI receptionist (voice) | Jesse Allan | Days 8-16 | normal | `frf-t44`, `frf-t45` |
 | `frf-a01` Build A1: new lead alert to Aaron (text and email) | Jesse Allan | Days 8-12 | normal | `frf-t42`, `frf-t43` |
 | `frf-a02` Build A2: instant reply to a form lead (text and email) | Jesse Allan | Days 8-12 | normal | `frf-t42`, `frf-t43` |
 | `frf-a03` Build A3: missed-call text-back | Jesse Allan | Days 8-12 | normal | `frf-t42` |
@@ -540,38 +410,15 @@ Timber, Colorbond, staining and suburb versions: headline and photos match the s
 | `frf-a11` A11 past-customer offer: build only if Jesse says so | Jesse Allan | Days 8-12 | normal | `frf-t41` |
 | `frf-a12` Build A12: Monday lead check text to Aaron | Jesse Allan | Days 8-12 | normal | `frf-t40` |
 
-<details><summary>Guidance for the team (15 tasks)</summary>
+<details><summary>Guidance for the team (14 tasks)</summary>
 
-**`scl-192` Generate bot objectives & knowledgebase via CloseBot GPT**
+**`frf-t44` Set up the phone number: a new local number, or Aaron's missed calls sent on to it**
 
-Merged SOP steps:
-- Use the CloseBot Objective Builder GPT link (https://chatgpt.com/g/g-67ae76f80150819187fbb5fa67ddcec4-closebot-objective-builder) in a new chat.
-- Change the yellow highlighted sections in the prompt template to reflect the client details (Bot Name, Client Website, Industry Insight, Pain Points, Objections, ICP).
-- Run Task 1 (Generate Bot Details & Objectives Prompt) and Task 2 (Generate Knowledgebase Prompt) together in ChatGPT.
-- Review the output for the 7 standard CloseBot Objectives: Pain Point, Motivation, Service Type, Email, Phone, Timezone, and Book Call.
-- Ensure Max Attempts is set to 2 and Sensitivity is set to 50 for all objectives.
+Jesse to choose. A new number also shows which calls came from the ads. Needs his proof of address from the form.
 
-**`scl-197` Clone & configure the CloseBot bot**
+**`frf-a00` Build A0: the AI receptionist (voice)**
 
-Merged SOP steps:
-- Log into CloseBot (app.closebot.com) using the stored team credentials.
-- Clone the V2 bot (e.g., 'Susan' Agent and 'CONVERT' workflow or 'LenderlyAIv2' bot).
-- Rename the bot to match the client details.
-- Set Persona Name, 'How to Respond' section, and Tone according to the GPT prompt results.
-- Select Provider as RTD OpenAi.
-- Connect to RTDigital Agency and the appropriate client GHL subaccount.
-- Turn ON "Bot Shutoff Manual Message".
-- Turn ON "Graceful Goodbye".
-- Turn OFF "Followup Availability" by default.
-
-**`scl-206` Load knowledgebase & connect calendar booking**
-
-Merged SOP steps:
-- Paste the GPT-generated Knowledgebase into the "Knowledge" section (Knowledge library > Create text file).
-- Click "website scrape", enter the client's website URL, and select website.
-- Edit sources for both Knowledge entries and link them to the appropriate client subaccount.
-- Ensure conversational booking logic routes to the GHL AI Calendar using the GET method.
-- Log into GHL -> Account -> Calendar -> Calendar Settings, and copy the AI Calendar ID to paste into CloseBot.
+products/fence-refresh/automations.md
 
 **`frf-a01` Build A1: new lead alert to Aaron (text and email)**
 
@@ -635,19 +482,13 @@ Status notes the client sees: "We fine-tune everything the test turns up. No act
 
 | Team task | Role | Due | Priority | After |
 |---|---|---|---|---|
-| `scl-218` On the call: confirm the client's connections are working | Jesse Allan | Days 27-29 | high | `scl-212` |
+| `scl-218` Check Aaron's app and calendar are connected | Jesse Allan | Days 27-29 | high | `scl-212` |
 
 <details><summary>Guidance for the team (1 task)</summary>
 
-**`scl-218` On the call: confirm the client's connections are working**
+**`scl-218` Check Aaron's app and calendar are connected**
 
-Merged SOP steps:
-- Ensure Read.ai is recording the client call.
-- On the call, confirm the client has downloaded the LeadConnector App on their phone.
-- Confirm their email signature is set up.
-- Confirm their calendar is connected and user availability/timezone is correct.
-- Confirm social media DMs are connected.
-- Confirm a call to the client's TradeAI phone number rings their LeadConnector mobile app.
+He can tick the calendar step without connecting it, so read his note and check.
 
 </details>
 
@@ -659,9 +500,14 @@ Portal: note · 3 numbered steps
 
 | Team task | Role | Due | Priority | After |
 |---|---|---|---|---|
-| `frf-t32` Check Aaron's test form and call: in the CRM with the source, the right texts sent, counted in Google Ads | Jesse Allan | Days 27-29 | normal | `frf-t31`, `frf-t43`, `frf-a01`, `frf-a02`, `frf-a03` |
+| `frf-t31a` Switch on the automations: A0 to A10 and A12 (not A11) | Jesse Allan | Day 27 | normal | `frf-a00`, `frf-a01`, `frf-a02`, `frf-a03` |
+| `frf-t32` Check Aaron's test form and call: in the CRM with the source, the right texts sent, counted in Google Ads | Jesse Allan | Days 27-29 | normal | `frf-t31`, `frf-t43`, `frf-t31a` |
 
-<details><summary>Guidance for the team (1 task)</summary>
+<details><summary>Guidance for the team (2 tasks)</summary>
+
+**`frf-t31a` Switch on the automations: A0 to A10 and A12 (not A11)**
+
+Before Aaron's test, or his test sends nothing.
 
 **`frf-t32` Check Aaron's test form and call: in the CRM with the source, the right texts sent, counted in Google Ads**
 
@@ -669,9 +515,19 @@ Then delete the TEST contact so it doesn't count.
 
 </details>
 
+### `ts-2` Test your AI receptionist live
+
+> Try to stump it with different scenarios — this is how we make it better for you.
+
+| Team task | Role | Due | Priority | After |
+|---|---|---|---|---|
+| `scl-212` Call the number yourself and test the AI receptionist before Aaron does | Jesse Allan | Days 27-29 | critical |  |
+| `scl-224` Have Aaron phone his AI receptionist and try to stump it | Jesse Allan | Days 27-29 | high | `scl-218` |
+| `scl-228` Fix what Aaron's test turned up | Jesse Allan | Days 27-29 | high | `scl-224` |
+
 ### `frf-go` Check your ads and say go
 
-> Your ads are built and waiting. Read them below. When you're happy, tick this and we switch them on.
+> Your ads are built and waiting. Read them below. When you're happy, tick this. We switch them on at your go-live call.
 
 Portal: work to review · note
 
@@ -681,13 +537,13 @@ Portal: work to review · note
 | `frf-t22` Set locations: presence only, the Sunshine Coast suburbs Aaron services _(team stage: build)_ | Jesse Allan | Days 5-12 | normal |  |
 | `frf-t23` Write the ads (12 to 15 headlines, 4 descriptions per ad group) and the add-ons _(team stage: build)_ | Jesse Allan | Days 5-12 | normal | `frf-t21` |
 | `frf-t24` Add the negative keyword list _(team stage: build)_ | Jesse Allan | Days 5-12 | normal | `frf-t21` |
-| `frf-t33` Paste the ads into Aaron's step; switch them on when he says go | Jesse Allan | Days 27-29 | normal | `frf-t23`, `frf-t24`, `frf-t32` |
+| `frf-t33` Paste the ads into Aaron's step and message him; switch them on at the go-live call once he says go | Jesse Allan | Days 27-29 | normal | `frf-t23`, `frf-t24`, `frf-t32` |
 
 <details><summary>Guidance for the team (5 tasks)</summary>
 
 **`frf-t21` Build the Search campaign: Search only; Search Partners, Display, AI Max, broad match, auto assets and auto-apply all off**
 
-Maximise Clicks, max CPC about A$6 to A$8, the daily budget in the agreement. ~/Master/Side_Projects/Clients/fencerefresh/ads-plan.md section 2.
+Maximise Clicks, max CPC about A$6 to A$8, A$20 a day. ~/Master/Side_Projects/Clients/fencerefresh/ads-plan.md section 2.
 
 **`frf-t22` Set locations: presence only, the Sunshine Coast suburbs Aaron services**
 
@@ -701,97 +557,42 @@ Three ad groups: timber, Colorbond, staining and restoration. Add-ons: call, loc
 
 ~/Master/Side_Projects/Clients/fencerefresh/ads-plan.md section 2. Keep "colorbond" and "pool fence".
 
-**`frf-t33` Paste the ads into Aaron's step; switch them on when he says go**
+**`frf-t33` Paste the ads into Aaron's step and message him; switch them on at the go-live call once he says go**
 
 Day 1 of the 90-day trial is the day the ads go live. Note the date in fencerefresh/STATUS.md.
 
 </details>
 
-### `ts-2` Test your AI receptionist live
+### `ts-3` Your go-live call
 
-> Try to stump it with different scenarios — this is how we make it better for you.
-
-| Team task | Role | Due | Priority | After |
-|---|---|---|---|---|
-| `scl-212` Final build check & self-test the AI funnel | Jesse Allan | Days 27-29 | critical |  |
-| `scl-224` Test your AI receptionist live | Jesse Allan | Days 27-29 | high | `scl-218` |
-| `scl-228` Log & apply client test feedback (internal) | Jesse Allan | Days 27-29 | high | `scl-224` |
-
-<details><summary>Guidance for the team (3 tasks)</summary>
-
-**`scl-212` Final build check & self-test the AI funnel**
-
-Merged SOP steps:
-- Perform Final Build Check (Verify users, forms, calendar integrations, and phone routings are flawless).
-- Log into the GHL account.
-- Navigate to Sites -> Funnels -> AI Test Funnel.
-- Click the "View Page" button to launch the AI test funnel in a browser.
-- Test the Live Chat and Voice Chat yourself.
-- If either fails, flag a developer via Slack/LaunchBay immediately.
-
-**`scl-224` Test your AI receptionist live**
-
-Merged SOP steps:
-- Send the client the link to the AI testing environment funnel.
-- Instruct the client to live-chat and speak with the agent.
-- Tell the client to pretend to be different personas (price shopper, emergency, browsing) to try and stump the bot.
-- Collect actionable feedback from the client during the test.
-
-**`scl-228` Log & apply client test feedback (internal)**
-
-Merged SOP steps:
-- Document the feedback in GHL notes and via Read.ai.
-- Post the feedback in LaunchBay for the AISS Dev Team.
-- Update the CloseBot/snapshot configuration based on the feedback.
-
-</details>
-
-### `ts-3` Book your Go-Live Call
-
-> Testing looks good — time to lock in your go-live walkthrough. Pick a time that suits you below and we'll send a calendar invite with everything you need to join.
-
-Portal: booking calendar
+> Testing looks good. Next is your go-live walkthrough: Jesse will message you to lock in a time.
 
 | Team task | Role | Due | Priority | After |
 |---|---|---|---|---|
-| `scl-231` Schedule the Go-Live Call for day 30 (or 3 days later if big changes are needed) | Jesse Allan | Days 27-29 | critical | `scl-228` |
+| `scl-231` Message Aaron a time for the go-live call, send the invite, paste the call link into his gl-1 step | Jesse Allan | Days 27-29 | critical | `scl-228` |
 
 ## 4. Go-Live · day 30
 
-_Your system goes live — we'll walk your team through everything._
+_Your ads go live, and we walk you through everything._
 
 Status notes the client sees: "Your ads are live."
 
 ### `gl-1` Attend your Go-Live walkthrough call
 
-> Your booking details are below — they're also in your calendar invite. We'll get your team confident using the live system before we finish.
+> Jesse will message you the time and the call link. We'll get you confident using the live system before we finish.
 
 Portal: work to review
 
 | Team task | Role | Due | Priority | After |
 |---|---|---|---|---|
-| `scl-232` Pre-call: switch on the automations (A1 to A12) and check the ad budget | Jesse Allan | Day 30 | critical |  |
-| `scl-240` Open the Go-Live call & frame the session | Jesse Allan | Day 30 | high | `scl-232` |
+| `scl-232` Pre-call: check the automations are on and check the ad budget | Jesse Allan | Day 30 | critical |  |
+| `scl-240` Open the go-live call | Jesse Allan | Day 30 | high | `scl-232` |
 
-<details><summary>Guidance for the team (2 tasks)</summary>
+<details><summary>Guidance for the team (1 task)</summary>
 
-**`scl-232` Pre-call: switch on the automations (A1 to A12) and check the ad budget**
+**`scl-232` Pre-call: check the automations are on and check the ad budget**
 
-Merged SOP steps:
-- CRITICAL PRE-CALL TASK: Go into GHL Automations, search for 001. AISS - Inbound Lead Submitted.
-- Turn this automation from Draft to ON.
-- Go to GHL Settings -> Billing.
-- Update Wallet Settings: Ensure auto-recharge is ON.
-- Set the recharge amount to $100.
-- Set the trigger threshold to $10.
-- Confirm SaaS subscriptions are active.
-- Confirm rebilling fees (2.5x phone items, 3x other items) are set correctly.
-
-**`scl-240` Open the Go-Live call & frame the session**
-
-Merged SOP steps:
-- On the call, frame the session: Explain the goal is simplicity and getting the team confident using the live system.
-- Have the client open https://aiss-live.rtdigital.com.au/.
+A1 to A10 and A12 on, A11 off. GoHighLevel wallet on Jesse's card with auto-recharge; no rebilling to Aaron. Ads at A$20 a day.
 
 </details>
 
@@ -801,51 +602,19 @@ Merged SOP steps:
 
 | Team task | Role | Due | Priority | After |
 |---|---|---|---|---|
-| `scl-242` Walk the client through the live system | Jesse Allan | Day 30 | high | `scl-240` |
-
-<details><summary>Guidance for the team (1 task)</summary>
-
-**`scl-242` Walk the client through the live system**
-
-Merged SOP steps:
-- Walk the client through the LeadConnector app features.
-- Show them how to navigate Contacts.
-- Show them how to make and receive calls.
-- Show them how to handle missed calls.
-- Show them how to send SMS.
-- Show them how to access and view conversations.
-- Show them how to check push notifications.
-
-</details>
+| `scl-242` Walk Aaron through the app: contacts, calls, missed calls, texts | Jesse Allan | Day 30 | high | `scl-240` |
 
 ### `gl-3` See your AI in action
 
-> Live call summaries, coaching notes, and real lead handling, demoed live.
+> Watch a real enquiry come in: the call summary, the instant text, and your AI receptionist picking up a missed call.
 
 | Team task | Role | Due | Priority | After |
 |---|---|---|---|---|
-| `scl-249` Demo the AI in action & the live lead flow | Jesse Allan | Day 30 | high | `scl-242` |
+| `scl-249` Show a real enquiry coming in: call summary, instant text, AI receptionist | Jesse Allan | Day 30 | high | `scl-242` |
 
-<details><summary>Guidance for the team (1 task)</summary>
+### `gl-4` Set how you'll use the app
 
-**`scl-249` Demo the AI in action & the live lead flow**
-
-Merged SOP steps:
-- Demo the AI Summaries (call transcripts, notes, follow-up suggestions) in the contact records.
-- Demo the AI Coaching Notes (call scoring, insights) in the contact records.
-- Demo the AI answering a missed call.
-- Walk through their live ad campaign setup.
-- Submit a live test webform or FB/IG DM to demo an inbound lead.
-- Show them the test lead instantly appearing in the Opportunities pipeline.
-- Show them the AI sending an immediate SMS/Email nurture.
-- Show them how to stop the bot manually by adding the ai off tag.
-- Show them how the opportunity card moves to the "Booked" stage.
-
-</details>
-
-### `gl-4` Set your team's usage standards
-
-> How your team should use the app day-to-day, so nothing falls through the cracks.
+> How you'll use the app day to day, so no enquiry slips through.
 
 | Team task | Role | Due | Priority | After |
 |---|---|---|---|---|
@@ -855,31 +624,17 @@ Merged SOP steps:
 
 **`scl-258` Set Aaron's usage standards: answer new leads fast, Monday lead check**
 
-Merged SOP steps:
-- Establish team usage standards: All business calls must go through the app, avoid personal mobiles, review summaries daily, reply from inside the app.
-- Remind the client that SaaS fees have officially commenced.
+No fees to mention: it's a free trial and Jesse covers GoHighLevel.
 
 </details>
 
-### `gl-5` You're live — access your recording & support links
+### `gl-5` You're live
 
-> Everything you need in one message: call recording, user manual, and support contact.
+> Jesse will message you the recording of your call and a short how-to. Any question, message Jesse.
 
 | Team task | Role | Due | Priority | After |
 |---|---|---|---|---|
-| `scl-260` Post-call: confirm live & send recording/support links | Jesse Allan | Day 30 | high | `scl-258` |
-
-<details><summary>Guidance for the team (1 task)</summary>
-
-**`scl-260` Post-call: confirm live & send recording/support links**
-
-Merged SOP steps:
-- Post-Call: Send a LaunchBay message confirming their system is live.
-- Include the AISS User Manual link in the message.
-- Include the Read.ai call recording link in the message.
-- Remind them to tag @AISS Developer Team in LaunchBay/Slack for support.
-
-</details>
+| `scl-260` After the call: WhatsApp Aaron the recording and a short how-to | Jesse Allan | Day 30 | high | `scl-258` |
 
 ## 5. Post-Launch · day 31
 
@@ -887,36 +642,21 @@ _Your ads are running. A report every Monday._
 
 Status notes the client sees: "We check your ads every week and send you a short report each Monday."
 
-### `pl-1` Book your Week 1 check-in call
+### `pl-1` Your week 1 check-in call
 
-> A quick check-in to make sure everything's running smoothly. Pick a time that suits you below.
-
-Portal: booking calendar
+> A quick check-in to make sure everything's running smoothly. Jesse will message you to lock in a time.
 
 | Team task | Role | Due | Priority | After |
 |---|---|---|---|---|
-| `scl-278` Conduct a 30-minute Zoom check-in during Week 1. | Jesse Allan | Post Go-Live / Weekly | high |  |
+| `scl-278` Message Aaron a time, then run the week 1 check-in | Jesse Allan | Post Go-Live / Weekly | high |  |
 
-### `pl-2` Book your Week 2 check-in call
+### `pl-2` Your week 2 check-in call
 
-> Another check-in before we move to monthly calls. Pick a time that suits you below.
-
-Portal: booking calendar
+> A second check-in. After this you get a report every Monday, and you can message Jesse any time. Jesse will message you to lock in a time.
 
 | Team task | Role | Due | Priority | After |
 |---|---|---|---|---|
-| `scl-279` Conduct a 30-minute Zoom check-in during Week 2. | Jesse Allan | Post Go-Live / Weekly | high | `scl-278` |
-| `scl-280` Transition to monthly check-ins & log follow-ups | Jesse Allan | Post Go-Live / Weekly | high | `scl-279` |
-
-<details><summary>Guidance for the team (1 task)</summary>
-
-**`scl-280` Transition to monthly check-ins & log follow-ups**
-
-Merged SOP steps:
-- Transition to monthly client check-in calls.
-- Send proof of your follow-ups (e.g., Read.ai links, SMS attempts) in LaunchBay.
-
-</details>
+| `scl-279` Message Aaron a time, then run the week 2 check-in | Jesse Allan | Post Go-Live / Weekly | high | `scl-278` |
 
 ### `frf-leads` Mark your leads every Monday
 
@@ -930,17 +670,15 @@ Portal: note
 
 ### `frf-review` Your day 90 review
 
-> A short call with the numbers: what the ads cost, the calls and forms they brought, and the jobs you won. Then we decide together what's next.
-
-Portal: booking calendar
+> A short call with the numbers: what the ads cost, the calls and forms they brought, and the jobs you won. Then we decide together what's next. Jesse will message you to lock in a time.
 
 | Team task | Role | Due | Priority | After |
 |---|---|---|---|---|
-| `frf-t66` Day 90 review: the numbers, then stop, a monthly fee, or more | Jesse Allan | Post Go-Live / Weekly | normal |  |
+| `frf-t66` Message Aaron a time, then the day 90 review: the numbers, then stop, a monthly fee, or more | Jesse Allan | Post Go-Live / Weekly | normal |  |
 
 <details><summary>Guidance for the team (1 task)</summary>
 
-**`frf-t66` Day 90 review: the numbers, then stop, a monthly fee, or more**
+**`frf-t66` Message Aaron a time, then the day 90 review: the numbers, then stop, a monthly fee, or more**
 
 Decide the landing page handover first (spec.md, Still open).
 
@@ -948,13 +686,13 @@ Decide the landing page handover first (spec.md, Still open).
 
 ### `pl-3` Send us a testimonial
 
-> We'd love to hear how it's going — this helps us and future clients like you.
+> We'd love to hear how it's going. A couple of lines is plenty.
 
-Portal: embedded form
+Portal: note (required)
 
 | Team task | Role | Due | Priority | After |
 |---|---|---|---|---|
-| `scl-308` Ask the client to share a testimonial about their experience. | Jesse Allan | Day 31 | normal | `scl-279` |
+| `scl-308` Ask Aaron for a testimonial | Jesse Allan | Day 31 | normal | `scl-279` |
 
 ### Team-only work in Post-Launch
 
@@ -962,8 +700,6 @@ Portal: embedded form
 |---|---|---|---|---|
 | **Post Go-Live Check-ins, Reporting & Admin** | | | | |
 | `scl-271` Monday report to Aaron: spend, clicks, calls, forms, jobs won, cost per job | Jesse Allan | Post Go-Live / Weekly | high |  |
-| `scl-282` Weekly account audit (dashboard, conversations, pipeline) | Jesse Allan | Post Go-Live / Weekly | high | `scl-280` |
-| `scl-286` Support ticket triage & escalation | Jesse Allan | Post Go-Live / Weekly | high | `scl-282` |
 | **Google Ads** | | | | |
 | `frf-t60` Monday: search terms report, add negatives, check spend, calls and forms | Jesse Allan | Post Go-Live / Weekly | normal |  |
 | `frf-t63` Switch bidding to Maximise Conversions after 15 to 30 recorded leads; review the budget at day 30 | Jesse Allan | Post Go-Live / Weekly | normal |  |
@@ -972,38 +708,11 @@ Portal: embedded form
 | `frf-t62` Monthly: count new jobs won from the ads and send the invoice | Jesse Allan | Post Go-Live / Weekly | normal |  |
 | `frf-t65` Day 30 and day 60 check-ins with Aaron (either side can stop) | Jesse Allan | Post Go-Live / Weekly | normal |  |
 
-<details><summary>Guidance for the team (4 tasks)</summary>
-
-**`scl-271` Monday report to Aaron: spend, clicks, calls, forms, jobs won, cost per job**
-
-Merged SOP steps:
-- Every week, log into Upwork.
-- Find the "Facebook optimization" milestone for the Ads team.
-- Update the milestone, allocating 2 hours per week per live client.
-- Ensure the Ads team is posting their automated fortnightly and monthly campaign performance reports in LaunchBay.
-- Review the Ads team's recommendations in the reports.
-
-**`scl-282` Weekly account audit (dashboard, conversations, pipeline)**
-
-Merged SOP steps:
-- Perform a Weekly Account Audit: Log into GHL Agency View -> Subaccounts table.
-- Check the client dashboard for call activity, texts, and appointments.
-- Check Conversations to ensure calls are recorded/transcribed, texts are happening, and missed calls result in AI text-backs and AI answering.
-- Check Opportunities pipeline to verify inbound leads are prequalified, nurtured if not responding, followed up by AI, and moving to Booked/Closed stages.
-
-**`scl-286` Support ticket triage & escalation**
-
-Merged SOP steps:
-- Monitor all incoming LaunchBay/GHL support requests daily.
-- Create tasks in GHL attached to the contact record for all support tickets.
-- Diagnose issues (configuration, bug, change request).
-- Execute Tier 1 technical fixes yourself: fix configuration issues, adjust automations, resolve integration issues, reconnect services.
-- Escalate Tier 2 technical issues to Joseph or the AISS Dev team.
-- Provide clear documentation and reproduction steps when escalating.
+<details><summary>Guidance for the team (1 task)</summary>
 
 **`frf-t62` Monthly: count new jobs won from the ads and send the invoice**
 
-What counts: spec.md section 1. No charge if there were no leads, or if the jobs didn't leave Aaron ahead once the ad spend is covered (Jesse, 11 Dec 2026).
+What counts: spec.md section 1. Per job by its value (Jesse's email, 11 Dec 2026): under A$1,000 is A$20; A$1,000 to 2,000 is A$50; A$2,000 to 3,500 is A$100; over A$3,500 is A$200. No charge if there were no leads, or if the jobs didn't leave Aaron ahead once the ad spend is covered (Jesse, 11 Dec 2026).
 
 </details>
 

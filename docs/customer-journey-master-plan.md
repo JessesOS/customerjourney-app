@@ -808,3 +808,5 @@ try to do both halves from one session.
 - 2026-12-05 (fence-refresh, later): Jesse's answers: GoHighLevel like Scale (else our own CRM), our own automations, AI receptionist back in, agreement on the signing page (`products/fence-refresh/agreement.ts`, draft), 14 days to go-live. 32 steps. Still draft, local only.
 - 2026-12-05 (fence-refresh): on staging (version 1d3e43a3, built from at-network 4d4b2b8). Demo client "Demo — Fence Refresh" for Jesse to review.
 - 2026-12-11 (fence-refresh): set live in code (2026-12-11.2, Jesse: "happy for you to build it out"), fixture frozen, CRM step logs in at GoHighLevel. On staging 1a4ddc63. Prod deploy waits for Jesse's OK on the package.
+
+- 2026-12-22, Fence Refresh 2026-12-22.6: voice interview out, bookmark step in; waiting-on-Jesse reviews moved from Onboarding to Build; CRM login before the app; no day counter; the shared Scale terms, agency links and notes removed. Jesse, 22 Dec: "you can make all the fixes".

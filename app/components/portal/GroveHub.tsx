@@ -44,6 +44,7 @@ export function GroveHub({
   name,
   person,
   currentDay,
+  hideDayCount,
   totalDays,
   stages,
   currentStageIndex,
@@ -72,6 +73,7 @@ export function GroveHub({
   /** Who's this? (products with people): the name picked on this device. The initial becomes theirs and asks again on tap. */
   person?: string;
   currentDay: number;
+  hideDayCount?: boolean;
   totalDays: number;
   stages: JourneyStage[];
   currentStageIndex: number;
@@ -148,9 +150,9 @@ export function GroveHub({
             </svg>
             <span className="gv-progress-label">Progress</span>
           </button>
-          <span className="gv-mono gv-daycount" style={{ whiteSpace: "nowrap", flexShrink: 0 }}>
+          {!hideDayCount && <span className="gv-mono gv-daycount" style={{ whiteSpace: "nowrap", flexShrink: 0 }}>
             Day {currentDay} / {totalDays} · <span style={{ color: "var(--pj-act)" }}>on track</span>
-          </span>
+          </span>}
           {person ? (
             <button
               type="button"
@@ -174,6 +176,7 @@ export function GroveHub({
           stages={stages}
           currentStageIndex={currentStageIndex}
           currentDay={currentDay}
+          hideDayCount={hideDayCount}
           totalDays={totalDays}
           taskStatus={taskStatus}
           stringPlan={stringPlan}

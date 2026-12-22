@@ -235,6 +235,42 @@ export const scaleOnboardingForm: PortalFormDefinition = {
   ],
 };
 
+// Fence Refresh (Aaron King): Scale's form without its Terms page. Those terms are the 12-month
+// program's (setup fee, 12 monthly payments, Slack); Aaron is on an unpaid trial, agreed by message.
+export const fenceRefreshIntakeForm: PortalFormDefinition = {
+  ...scaleOnboardingForm,
+  id: "fence-refresh-intake-v1",
+  title: "Fence Refresh intake",
+  introTitle: "Fill this in once and we'll build everything from it.",
+  introDescription: "Please don't type passwords anywhere in this form. Where we need access, invite jesse@allconvos.ai instead.",
+  sections: scaleOnboardingForm.sections
+    .filter((section) => section.id !== "terms")
+    .map((section) => ({
+      ...section,
+      title: section.id === "lead-sources-access" ? "Domain access" : section.title,
+      fields: section.fields
+        // His website stays as it is: the quote page is separate, and his Business Profile has its own step.
+        .filter((field) => field.id !== "website_cms_access" && field.id !== "gbp_manager_access")
+        // The voice interview's most useful question, now that the interview is gone.
+        .flatMap((field): PortalFormField[] => (field.id === "ideal_customer_profile"
+          ? [{ id: "wanted_jobs", label: "Which jobs do you most want more of, and in which suburbs?", type: "textarea", placeholder: "e.g. Colorbond fences around Buderim and Maroochydore" }, field]
+          : [field]))
+        .map((field) => {
+          if (field.id === "ideal_customer_profile") return { ...field, label: "Who are your best customers?", placeholder: "e.g. homeowners in Buderim with a faded Colorbond fence" };
+          if (field.id === "customer_pain_points") return { ...field, label: "What's usually wrong with the fence when they call you?" };
+          if (field.id === "business_registration") return { ...field, label: "ABN or ACN", helper: "Type N/A if you don't have one." };
+          if (field.id === "domain_provider_access") {
+            return {
+              ...field,
+              helper: "We put your quote page on your own web address. Invite jesse@allconvos.ai to your domain account (most providers call this delegate, shared or team access), then tell us here who your provider is. If yours doesn't offer that, say so and we'll set it up with you on a quick call. Please don't type passwords here.",
+              placeholder: "Example: GoDaddy, invited jesse@allconvos.ai as a delegate",
+            };
+          }
+          return field;
+        }),
+    })),
+};
+
 // Respond is a single, simpler product — no ad accounts, no domain/website
 // takeover, no proof-of-address. Just what the AI receptionist needs to sound
 // like the business, plus how to reach them.
@@ -461,7 +497,7 @@ export const atNetworkScopeNotesForm: PortalFormDefinition = {
 };
 
 export function onboardingFormById(formId: string): PortalFormDefinition | undefined {
-  return [scaleOnboardingForm, respondOnboardingForm, bssCustomIntakeForm, bssJourneyMapNotesForm, atNetworkScopeNotesForm].find((form) => form.id === formId);
+  return [scaleOnboardingForm, fenceRefreshIntakeForm, respondOnboardingForm, bssCustomIntakeForm, bssJourneyMapNotesForm, atNetworkScopeNotesForm].find((form) => form.id === formId);
 }
 
 const maxLengths: Partial<Record<PortalFormFieldType, number>> = {

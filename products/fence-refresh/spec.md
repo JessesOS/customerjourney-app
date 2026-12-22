@@ -24,6 +24,9 @@ Jesse sets up and runs Google Ads for Fence Refresh for a fixed trial, free. Aar
 clicks. For every brand-new job the ads bring in, Aaron pays Jesse a small thank-you per job.
 
 ## 1. The per-job incentive
+> Superseded 11 Dec 2026: the rate is now by job value (Jesse's email to Aaron): under A$1,000 is A$20; A$1,000 to 2,000 is A$50;
+> A$2,000 to 3,500 is A$100; over A$3,500 is A$200. GST on the tiers is still Jesse's call.
+
 - **Agreed (Jesse):** A$250 + GST per job (4 Dec; three jobs in a month = A$750 + GST). All Convos AI invoices.
 - **What counts as a "new job from the ads":** all four must be true.
   1. The customer first reached Aaron through the ads: they called the number shown in the ad or on the new landing
@@ -109,5 +112,19 @@ What "that" is, from the same conversation (plan page https://fencerefresh-trial
 - No signed agreement. Aaron says "yes" on WhatsApp. The signing step (frf-agreement) and its team task are gone; `agreement.ts` is kept but unused.
 - A quote landing page built for phones, one version per keyword group, separate from his website. The new website is optional, not part of the trial. No film day.
 - "Yes" → Jesse builds the GoHighLevel sub-account → kickoff call next week, connecting Google Ads, the Business Profile, Tag Manager and GA4 through the portal → build in December → ads on in January.
-- A$20 a day (no "card" wording to Aaron). A$250 + GST per brand-new job, but no charge if there were no leads, or if the jobs didn't leave Aaron ahead once the ad spend is covered.
+- A$20 a day (no "card" wording to Aaron). A$250 + GST per brand-new job (later the same day: the tiers in section 1), but no charge if there were no leads, or if the jobs didn't leave Aaron ahead once the ad spend is covered.
 - Search ads only, exact and phrase match, max CPC about A$6 to A$8, his suburbs only, keyword review then weekly optimisation, Business Profile linked, switch to leads after 15 to 30.
+
+## Portal audit, 22 Dec 2026 (version 2026-12-22.6; Jesse, 22 Dec: "you can make all the fixes")
+
+Jesse: "make sure Aaron's portal is good to go ... double check, triple check everything."
+- The form no longer carries Scale's 12-month program terms (`frf-form` replaces `ob-1`).
+- Steps Aaron can do alone come first: `frf-ads` (was `bd-g1`), Business Profile, photos, `frf-customers` (was `ob-7`).
+- Call steps say Jesse will message a time, until Aaron has his own booking page (`BOOKING` in client-steps.ts). The old link opened a page titled "AT Network kickoff call".
+- Removed: the missing calendar video, the calendar guide that needs a sign-in, the app video (talks about SaaS fees), the TradeAi / RT Digital testimonial form.
+- Review steps say "Not ready yet" until Jesse pastes the content.
+- Jesse covers GoHighLevel for now ("I'm going to cover the costs of Go High Level for the moment"), so the payment step (`ob-6c`) is gone.
+- The form asks for an ABN, and no longer asks for access to his website (the quote page is separate).
+- Matched to the current set-up (Tiny ROR, AT Network): no voice interview, the `groveaurora` look and opening screen, bookmark step first.
+- Six checking agents, 22 Dec: CRM login before the app; the AI receptionist and message reviews moved to Build so they never block him; ads approval after the receptionist test; automations switched on before Aaron's test; a task for every "Jesse will message you"; Scale's agency notes, cloned funnel and chat bot dropped from the team list.
+- Dates: kickoff early January, ads mid January. Start him on 22 Dec so day 30 is 20 Jan.

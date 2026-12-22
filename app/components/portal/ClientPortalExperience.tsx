@@ -765,9 +765,9 @@ export function ClientPortalExperience({
           <span style={{ width: 1, height: 18, background: "var(--pj-line)", flexShrink: 0 }} />
           <span style={{ fontSize: 13, color: "var(--pj-muted)", minWidth: 0, whiteSpace: "nowrap", overflow: "hidden", textOverflow: "ellipsis" }}>Client Portal{name ? ` · ${name}` : ""}</span>
           <div style={{ marginLeft: "auto", display: "flex", alignItems: "center", gap: 16, flexShrink: 0 }}>
-            <span style={{ fontSize: 12.5, color: "var(--pj-muted)", fontVariantNumeric: "tabular-nums", whiteSpace: "nowrap" }}>
+            {!journey.hideDayCount && <span style={{ fontSize: 12.5, color: "var(--pj-muted)", fontVariantNumeric: "tabular-nums", whiteSpace: "nowrap" }}>
               Day {currentDay} / {journey.totalDays} · <b style={{ color: "var(--pj-done)", fontWeight: 650 }}>on track</b>
-            </span>
+            </span>}
             {/* Voice-guide toggle: lives with the theme dots so all "portal
                 preferences" share one home. */}
             <button
@@ -1107,6 +1107,7 @@ export function ClientPortalExperience({
       {view === "home" && (designSkin === "grove" || designSkin === "groveaurora") && (
         <GroveHub
           aurora={designSkin === "groveaurora"}
+          hideDayCount={journey.hideDayCount}
           brand={hubBrand(journey, "grove")}
           clientLabel={`Client Portal${name ? ` \u00b7 ${name}` : ""}`}
           name={name}

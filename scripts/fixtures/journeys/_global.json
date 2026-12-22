@@ -36,6 +36,8 @@
       "bssc-messages",
       "bssc-onboarding-map",
       "bssc-reactivation",
+      "frf-questions",
+      "frf-messages",
       "frf-site",
       "frf-go",
       "tror-child-safe",
@@ -46,7 +48,8 @@
     "formIds": [
       "scale-onboarding-intake-v1",
       "respond-onboarding-intake-v1",
-      "bss-custom-intake-v1"
+      "bss-custom-intake-v1",
+      "fence-refresh-intake-v1"
     ]
   },
   "adminOptions": [
@@ -229,9 +232,16 @@
     "bssc-onboarding-map",
     "bssc-reactivation",
     "bssc-check-ins",
+    "frf-bookmark",
+    "frf-form",
+    "frf-ads",
     "frf-gbp",
     "frf-photos",
+    "frf-customers",
     "frf-tracking",
+    "frf-app",
+    "frf-questions",
+    "frf-messages",
     "frf-site",
     "frf-test",
     "frf-go",
@@ -502,6 +512,221 @@
         }
       ],
       "title": "BSS: how you work"
+    },
+    "fence-refresh-intake-v1": {
+      "id": "fence-refresh-intake-v1",
+      "introDescription": "Please don't type passwords anywhere in this form. Where we need access, invite jesse@allconvos.ai instead.",
+      "introTitle": "Fill this in once and we'll build everything from it.",
+      "sections": [
+        {
+          "description": "The core details we need to set up the account cleanly.",
+          "fields": [
+            {
+              "id": "website_url",
+              "label": "Website URL",
+              "placeholder": "https://example.com",
+              "required": true,
+              "type": "url"
+            },
+            {
+              "id": "email_address",
+              "label": "Primary email address",
+              "placeholder": "name@example.com",
+              "required": true,
+              "type": "email"
+            },
+            {
+              "id": "legal_business_name",
+              "label": "Legal Business Name / Trading Name",
+              "required": true,
+              "type": "text"
+            },
+            {
+              "helper": "Type N/A if you don't have one.",
+              "id": "business_registration",
+              "label": "ABN or ACN",
+              "type": "text"
+            },
+            {
+              "id": "business_type",
+              "label": "Business Type",
+              "options": [
+                {
+                  "label": "Company",
+                  "value": "company"
+                },
+                {
+                  "label": "Sole trader",
+                  "value": "sole-trader"
+                },
+                {
+                  "label": "Partnership",
+                  "value": "partnership"
+                },
+                {
+                  "label": "Trust",
+                  "value": "trust"
+                },
+                {
+                  "label": "Nonprofit",
+                  "value": "nonprofit"
+                },
+                {
+                  "label": "Other",
+                  "value": "other"
+                }
+              ],
+              "type": "select"
+            },
+            {
+              "id": "business_phone",
+              "label": "Business Phone Number",
+              "type": "tel"
+            }
+          ],
+          "id": "business-basics",
+          "title": "Business basics"
+        },
+        {
+          "fields": [
+            {
+              "id": "street_address",
+              "label": "Business Street Address",
+              "type": "text"
+            },
+            {
+              "id": "city",
+              "label": "Business City",
+              "type": "text"
+            },
+            {
+              "id": "state_region",
+              "label": "Business State",
+              "placeholder": "e.g. NSW",
+              "type": "text"
+            },
+            {
+              "id": "country",
+              "label": "Business Country",
+              "type": "text"
+            },
+            {
+              "id": "post_code",
+              "label": "Business Post Code / Zip Code",
+              "type": "text"
+            }
+          ],
+          "grouped": true,
+          "id": "business-address",
+          "title": "Business address"
+        },
+        {
+          "description": "To register a phone number on your behalf, proof of business address is required.",
+          "fields": [
+            {
+              "accept": ".pdf,.png,.jpg,.jpeg,.webp,.heic",
+              "helper": "Upload a utility bill, lease agreement, or business registration document — PDF or a clear photo.",
+              "id": "proof_of_address_link",
+              "label": "Proof of Address document",
+              "placeholder": "https://drive.google.com/...",
+              "type": "file",
+              "why": "Your CRM's calls and texts run through regulated phone carriers. Before a carrier will issue a business phone number, it has to verify your business address. It's a one-off compliance check, and we only use it to register your number."
+            }
+          ],
+          "id": "proof-of-address",
+          "title": "Proof of address"
+        },
+        {
+          "description": "This helps us shape the assistant, ads, follow-up, and conversion strategy.",
+          "fields": [
+            {
+              "id": "wanted_jobs",
+              "label": "Which jobs do you most want more of, and in which suburbs?",
+              "placeholder": "e.g. Colorbond fences around Buderim and Maroochydore",
+              "type": "textarea"
+            },
+            {
+              "id": "ideal_customer_profile",
+              "label": "Who are your best customers?",
+              "placeholder": "e.g. homeowners in Buderim with a faded Colorbond fence",
+              "required": true,
+              "type": "textarea"
+            },
+            {
+              "id": "age_range",
+              "label": "What is their age range?",
+              "type": "text"
+            },
+            {
+              "id": "gender",
+              "label": "What is their gender?",
+              "options": [
+                {
+                  "label": "All genders",
+                  "value": "all"
+                },
+                {
+                  "label": "Primarily female",
+                  "value": "primarily-female"
+                },
+                {
+                  "label": "Primarily male",
+                  "value": "primarily-male"
+                },
+                {
+                  "label": "Mixed / varies",
+                  "value": "mixed"
+                },
+                {
+                  "label": "Other / not applicable",
+                  "value": "other"
+                }
+              ],
+              "type": "select"
+            },
+            {
+              "id": "customer_pain_points",
+              "label": "What's usually wrong with the fence when they call you?",
+              "type": "textarea"
+            },
+            {
+              "id": "why_choose_business",
+              "label": "Why should a customer choose your business over a competitor?",
+              "type": "textarea"
+            }
+          ],
+          "id": "ideal-customer",
+          "title": "Ideal customer profile"
+        },
+        {
+          "fields": [
+            {
+              "accept": ".png,.jpg,.jpeg,.webp,.svg,.pdf,.zip",
+              "helper": "Upload your high-resolution logo (a zip is fine for multiple files), or paste a shared folder link instead.",
+              "id": "brand_assets_link",
+              "label": "Your logo and brand images",
+              "placeholder": "Google Drive, Dropbox, or shared folder link",
+              "type": "file"
+            }
+          ],
+          "id": "branding",
+          "title": "Branding & assets"
+        },
+        {
+          "fields": [
+            {
+              "helper": "We put your quote page on your own web address. Invite jesse@allconvos.ai to your domain account (most providers call this delegate, shared or team access), then tell us here who your provider is. If yours doesn't offer that, say so and we'll set it up with you on a quick call. Please don't type passwords here.",
+              "id": "domain_provider_access",
+              "label": "Domain provider access",
+              "placeholder": "Example: GoDaddy, invited jesse@allconvos.ai as a delegate",
+              "type": "textarea"
+            }
+          ],
+          "id": "lead-sources-access",
+          "title": "Domain access"
+        }
+      ],
+      "title": "Fence Refresh intake"
     },
     "respond-onboarding-intake-v1": {
       "id": "respond-onboarding-intake-v1",
@@ -919,6 +1144,7 @@
     "atn-workbook",
     "bssc-assets",
     "bssc-contact-lists",
+    "frf-customers",
     "frf-photos",
     "ob-7",
     "rsp-017",

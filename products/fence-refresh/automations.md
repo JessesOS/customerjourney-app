@@ -3,7 +3,7 @@
 Draft 2, 5 Dec 2026, by Claude, for Jesse to check. Draft 2 has Jesse's answers of 5 Dec: GoHighLevel like
 Scale (if the 50% off offer holds, else we build our own CRM), our own automations (this map, not a Scale
 snapshot), an AI receptionist, and most leads will be phone calls. **Every message here is a draft** (Claude's words, not Aaron's
-or Jesse's). Once Jesse approves, the wording goes into Aaron's "Review your texts and emails" step (`ob-5`) for
+or Jesse's). Once Jesse approves, the wording goes into Aaron's "Review your texts and emails" step (`frf-messages`) for
 Aaron to approve. Team task `frf-t42` does that; tasks `frf-a01` to `frf-a12` build each one.
 
 This is the Scale lead flow (call or form → CRM → instant text and email → booking → reminders → follow-up →
@@ -21,7 +21,7 @@ from the ad, so the call path (A0, A3) matters more than the form.
 | Source | the automation (form, ad call, site call, other) | which leads came from the ads |
 | First contact date | the automation | the 90-day window, and "booked up to 60 days after" |
 | New customer? (yes/no) | Aaron, Monday | only brand-new customers count |
-| Past customer (tag) | the CSV import (`ob-7`) | pre-ticks "not new" |
+| Past customer (tag) | the past-customer list (`frf-customers`; a PDF or photo needs typing into a CSV first) | pre-ticks "not new" |
 | Won? and job value | Aaron, Monday | the weekly report and the monthly count |
 | Suburb, fence type (timber / Colorbond / other) | the form | report by service |
 
@@ -61,7 +61,7 @@ job) and the **monthly count** of new jobs won from the ads (from the CRM).
 ### A0. AI receptionist (calls)
 - **Answers:** G'day, you've reached Fence Refresh. Aaron's on a job right now, I'm his assistant. Is this about a
   fence?
-- **Asks (the qualification questions, step `ob-3`):** suburb; timber or Colorbond (or garage door, shed, house);
+- **Asks (the qualification questions, step `frf-questions`):** suburb; timber or Colorbond (or garage door, shed, house);
   roughly how long the fence is; painted before or bare; when they'd like it done; best number and name.
 - **Ends:** Thanks {first}. I'll pass this to Aaron now and he'll call you back today to book a time to quote.
 - **Then:** the call summary goes to Aaron by text (A1), the contact lands in "New enquiry" with source "ad call" or
@@ -76,11 +76,11 @@ job) and the **monthly count** of new jobs won from the ads (from the CRM).
 
 ### A2. Instant reply (form, or after the AI receptionist)
 - **Text:** Hi {first}, Aaron here from Fence Refresh. Thanks for asking about your fence in {suburb}. I'll call you
-  today to have a chat and book a time to come and quote. If it's easier, pick a time here: {booking_link}
-  (Aaron's own booking link; leave the last sentence out if he'd rather book everyone by phone.)
+  today to have a chat and book a time to come and quote.
+  (No booking link until Aaron has his own booking page.)
 - **Email subject:** Thanks {first}, Aaron from Fence Refresh here
 - **Email:** Hi {first}, thanks for getting in touch about your fence. I'll give you a call today. Free quotes, 25+
-  years painting, licensed and insured in QLD. If you'd rather pick a time yourself: {booking_link}. Cheers, Aaron.
+  years painting, licensed and insured in QLD. Cheers, Aaron.
   0422 815 818.
 
 ### A3. Missed-call text-back
@@ -90,7 +90,7 @@ job) and the **monthly count** of new jobs won from the ads (from the CRM).
 ### A4. No reply follow-up
 - **Day 1, text:** Hi {first}, Aaron from Fence Refresh again. Still keen to have your fence looked at? Reply with a
   good time and I'll come and quote. It's free.
-- **Day 3, email (subject: Your fence in {suburb}):** a short note with 3 before-and-after photos and the booking link.
+- **Day 3, email (subject: Your fence in {suburb}):** a short note with 3 before-and-after photos.
 - **Day 7, text:** Hi {first}, last one from me. If the timing's not right, no worries. Just reply when you're ready
   and I'll sort a quote. Aaron, Fence Refresh.
 - Stops the moment they reply, book, or Aaron moves them on.
@@ -138,10 +138,9 @@ job) and the **monthly count** of new jobs won from the ads (from the CRM).
   value. Takes a minute.
 
 ## Still to decide (Jesse)
-- **GoHighLevel at 50% off, or our own CRM.** If we build our own, this map still holds; only the tool changes.
+- Decided 22 Dec 2026: GoHighLevel, and Jesse covers its costs for now.
 - **The phone number:** the AI receptionist needs calls to reach GoHighLevel first. Either a new local number on
   the ads and site that rings Aaron's mobile and falls to the AI, or Aaron forwards his own mobile's missed calls to
   it. A new number also tells us which calls came from the ads.
-- **Who pays the running costs** for texts, calls and the AI receptionist during the free trial.
 - **A11:** send it or leave it out.
 - **Quote link:** does Aaron send quotes from the CRM (then A7 can link to it), or on paper / another app?

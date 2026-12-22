@@ -153,6 +153,8 @@ export type ProductFeatures = {
   comms?: boolean;
   /** Steps whose completion note is a typed-name approval: completing one also writes an Approval record to the step's thread (needs comms). */
   approvalSteps?: string[];
+  /** Hide "Day x / N · on track" (Fence Refresh first, Jesse 2026-12-11: no day counter over Christmas). */
+  hideDayCount?: boolean;
   /** "Who's this?" (AT Network first, Jesse 2026-10-28): the people who share the client's link. Each device picks a name once, with one tap; every tick, upload and message is then stamped with it. Not a login. */
   people?: string[];
   /** Automatic emails to the client's people (AT Network first, Jesse 2026-10-29). Server side only: never sent to the browser. Sent only to a client who has signed the agreement, so a demo never emails anyone; on staging they all go to the team instead. The team is Bcc'd. */

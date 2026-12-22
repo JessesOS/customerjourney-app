@@ -28,7 +28,9 @@ import type { StageId } from "../types";
 import { fenceRefreshAddedSteps, fenceRefreshChangedSteps } from "./client-steps";
 import { addedTasks, changedTasks, removedTasks, ROLE } from "./team-tasks";
 
-const removedSteps = ["ob-6b"];
+/** ob-6c (payment): Jesse covers GoHighLevel for now (22 Dec 2026).
+ * ob-0 (voice interview): out, as in Tiny ROR and AT Network. The rest are replaced by frf- steps (22 Dec 2026); their tasks move across in ./team-tasks. */
+const removedSteps = ["ob-0", "ob-1", "ob-3", "ob-4", "ob-5", "ob-6b", "ob-6c", "ob-7", "bd-g1"];
 
 /** 30 days to go-live (Jesse, 11 Dec 2026: Christmas and New Year; was 14). */
 const DAYS: Partial<Record<StageId, [number, number]>> = {
@@ -48,19 +50,20 @@ const keptTasks = scale.teamTasks.filter(
   (task) =>
     (!task.channels || task.channels.includes("google")) &&
     !removedTasks.includes(task.id) &&
-    !(task.step && removedSteps.includes(task.step)),
+    !(task.step && removedSteps.includes(changedTasks[task.id]?.step ?? task.step)),
 );
 const taskChanges = Object.fromEntries(
+  // Scale's notes are its agency's SOP (other brands, tools and clients), so none carry over: notes come from ./team-tasks only.
   keptTasks.map((task) => {
-    const due = redate(task.stage, task.due);
-    return [task.id, { ...changedTasks[task.id], role: ROLE, ...(due ? { due } : {}) }];
+    const due = changedTasks[task.id]?.due ?? redate(task.stage, task.due);
+    return [task.id, { notes: "", ...changedTasks[task.id], role: ROLE, ...(due ? { due } : {}) }];
   }),
 );
 
 export const fenceRefresh = defineCustomProduct({
   id: "fence-refresh",
   name: "Fence Refresh (Aaron King)",
-  version: "2026-12-11.3",
+  version: "2026-12-22.6",
   status: "live",
   clientType: "fence-refresh",
   label: "Fence Refresh",
@@ -71,7 +74,7 @@ export const fenceRefresh = defineCustomProduct({
   stages: {
     onboarding: {
       dayStart: 1, dayEnd: 3,
-      statusNotes: ["Your timeline: kickoff call next week, we build in December, your ads go live in January. With Christmas and New Year in the middle, allow up to 30 days."],
+      statusNotes: ["Your timeline: a kickoff call in early January, then your ads go live in mid January. You can get a head start on these steps any time over the break."],
     },
     build: {
       dayStart: 3, dayEnd: 26,
@@ -79,7 +82,7 @@ export const fenceRefresh = defineCustomProduct({
       statusNotes: [
         "Your quote landing page is being built. No action needed from you yet.",
         "Your AI receptionist is being configured. No action needed from you yet.",
-        "Your CRM is being set up. You'll get a login once it's ready.",
+        "We're finishing your CRM set-up. No action needed from you yet.",
       ],
     },
     testing: {
@@ -89,6 +92,7 @@ export const fenceRefresh = defineCustomProduct({
     },
     "go-live": {
       dayStart: 30, dayEnd: 30,
+      blurb: "Your ads go live, and we walk you through everything.",
       statusNotes: ["Your ads are live."],
     },
     support: { dayStart: 31, dayEnd: 31 },
@@ -111,8 +115,10 @@ export const fenceRefresh = defineCustomProduct({
   },
   portal: {
     brandName: "Fence Refresh",
+    lockedLook: "groveaurora", // the current look: AT Network and Tiny ROR
+    features: { hideDayCount: true }, // Jesse, 11 Dec 2026: no day counter, Christmas is in the middle
     taskNotes: {
-      "bd-g1": "Make the account with your own Google login and put your own card on it. Google bills you directly; we never hold your ad money.",
+      "frf-ads": "No account yet? Don't make one on your own. We'll do it together on the kickoff call, under your own Google login. Google bills you directly for the ads; we never hold your ad money.",
     },
   },
   // All of Claude's wording (5 Dec 2026), until Jesse approves it.

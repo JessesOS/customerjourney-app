@@ -41,6 +41,7 @@ export function ProgressOverview({
   stages,
   currentStageIndex,
   currentDay,
+  hideDayCount,
   totalDays,
   taskStatus,
   onOpenTask,
@@ -51,6 +52,7 @@ export function ProgressOverview({
   stages: JourneyStage[];
   currentStageIndex: number;
   currentDay: number;
+  hideDayCount?: boolean;
   totalDays: number;
   taskStatus: (m: JourneyMilestone) => TaskDisplayStatus;
   onOpenTask: (stageId: string, milestoneIndex: number) => void;
@@ -95,7 +97,7 @@ export function ProgressOverview({
           <div>
             <div className="po-kick">Your progress</div>
             <div className="po-sum">
-              {doneCount} of {all.length} tasks done · Day {currentDay} of {totalDays} to go-live
+              {doneCount} of {all.length} tasks done{hideDayCount ? null : <> · Day {currentDay} of {totalDays} to go-live</>}
             </div>
           </div>
           <div className="po-toggle" role="tablist" aria-label="View">

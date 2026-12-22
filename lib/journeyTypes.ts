@@ -290,6 +290,8 @@ export type PortalJourney = {
   assistant?: true;
   /** Communications (step threads and the Messages panel) are on. Absent when off, so other products' journeys are unchanged. */
   comms?: true;
+  /** Hide "Day x / N · on track". Absent when the counter shows. */
+  hideDayCount?: true;
   /** Steps whose completion note is a typed-name approval, recorded in the step's thread. Absent when none. */
   approvalSteps?: string[];
   /** The people who share the link: each device picks one ("Who's this?"), and their actions carry that name. Absent when off. */

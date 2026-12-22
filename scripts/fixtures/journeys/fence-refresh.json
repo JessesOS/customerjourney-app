@@ -6,53 +6,23 @@
         "milestones": [
           {
             "awaitingTeam": false,
-            "id": "ob-0",
-            "title": "Your voice interview"
+            "id": "frf-bookmark",
+            "title": "Bookmark your portal"
           },
           {
             "awaitingTeam": false,
-            "id": "ob-1",
+            "id": "frf-form",
             "title": "Tell us about your business"
           },
           {
             "awaitingTeam": false,
             "id": "ob-2",
-            "title": "Book your kickoff call"
+            "title": "Your kickoff call"
           },
           {
             "awaitingTeam": false,
-            "id": "ob-3",
-            "title": "Review & approve your AI receptionist's qualification questions"
-          },
-          {
-            "awaitingTeam": false,
-            "id": "ob-5",
-            "title": "Review your texts and emails"
-          },
-          {
-            "awaitingTeam": false,
-            "id": "ob-4",
-            "title": "Download the mobile app"
-          },
-          {
-            "awaitingTeam": false,
-            "id": "ob-crm",
-            "title": "Log into your CRM"
-          },
-          {
-            "awaitingTeam": false,
-            "id": "ob-6",
-            "title": "Connect your calendar"
-          },
-          {
-            "awaitingTeam": false,
-            "id": "ob-6c",
-            "title": "Set up a payment mechanism"
-          },
-          {
-            "awaitingTeam": false,
-            "id": "ob-7",
-            "title": "Upload your past customers (CSV)"
+            "id": "frf-ads",
+            "title": "Link your Google Ads account to ours"
           },
           {
             "awaitingTeam": false,
@@ -66,8 +36,28 @@
           },
           {
             "awaitingTeam": false,
+            "id": "frf-customers",
+            "title": "Upload your past customers"
+          },
+          {
+            "awaitingTeam": false,
             "id": "frf-tracking",
             "title": "Set up Google Tag Manager and Google Analytics"
+          },
+          {
+            "awaitingTeam": false,
+            "id": "ob-crm",
+            "title": "Log into your CRM"
+          },
+          {
+            "awaitingTeam": false,
+            "id": "frf-app",
+            "title": "Download the mobile app"
+          },
+          {
+            "awaitingTeam": false,
+            "id": "ob-6",
+            "title": "Connect your calendar"
           }
         ],
         "name": "Onboarding"
@@ -77,11 +67,6 @@
         "milestones": [
           {
             "awaitingTeam": false,
-            "id": "bd-g1",
-            "title": "Link your Google Ads account to ours"
-          },
-          {
-            "awaitingTeam": false,
             "id": "bd-g3",
             "title": "Review & approve your Google Ads keywords"
           },
@@ -89,6 +74,16 @@
             "awaitingTeam": false,
             "id": "bd-g2",
             "title": "Review & approve your Google Ads landing page copy"
+          },
+          {
+            "awaitingTeam": false,
+            "id": "frf-questions",
+            "title": "Review what your AI receptionist says and asks"
+          },
+          {
+            "awaitingTeam": false,
+            "id": "frf-messages",
+            "title": "Review your texts and emails"
           },
           {
             "awaitingTeam": false,
@@ -113,18 +108,18 @@
           },
           {
             "awaitingTeam": false,
-            "id": "frf-go",
-            "title": "Check your ads and say go"
-          },
-          {
-            "awaitingTeam": false,
             "id": "ts-2",
             "title": "Test your AI receptionist live"
           },
           {
             "awaitingTeam": false,
+            "id": "frf-go",
+            "title": "Check your ads and say go"
+          },
+          {
+            "awaitingTeam": false,
             "id": "ts-3",
-            "title": "Book your Go-Live Call"
+            "title": "Your go-live call"
           }
         ],
         "name": "Testing"
@@ -150,12 +145,12 @@
           {
             "awaitingTeam": false,
             "id": "gl-4",
-            "title": "Set your team's usage standards"
+            "title": "Set how you'll use the app"
           },
           {
             "awaitingTeam": false,
             "id": "gl-5",
-            "title": "You're live — access your recording & support links"
+            "title": "You're live"
           }
         ],
         "name": "Go-Live"
@@ -166,12 +161,12 @@
           {
             "awaitingTeam": false,
             "id": "pl-1",
-            "title": "Book your Week 1 check-in call"
+            "title": "Your week 1 check-in call"
           },
           {
             "awaitingTeam": false,
             "id": "pl-2",
-            "title": "Book your Week 2 check-in call"
+            "title": "Your week 2 check-in call"
           },
           {
             "awaitingTeam": false,
@@ -205,7 +200,7 @@
     "clientType": "fence-refresh",
     "currentDayCap": 30,
     "formSteps": {
-      "scale-onboarding-intake-v1": "ob-1"
+      "fence-refresh-intake-v1": "frf-form"
     },
     "headerName": {
       "aurora": "Fence Refresh",
@@ -225,58 +220,28 @@
     },
     "introVideo": null,
     "journeyStatus": {
-      "formStepId": "ob-1",
+      "formStepId": "frf-form",
       "nonBlocking": [],
       "visible": [
         {
-          "id": "ob-0",
+          "id": "frf-bookmark",
           "stageName": "Onboarding",
-          "title": "Your voice interview"
+          "title": "Bookmark your portal"
         },
         {
-          "id": "ob-1",
+          "id": "frf-form",
           "stageName": "Onboarding",
           "title": "Tell us about your business"
         },
         {
           "id": "ob-2",
           "stageName": "Onboarding",
-          "title": "Book your kickoff call"
+          "title": "Your kickoff call"
         },
         {
-          "id": "ob-3",
+          "id": "frf-ads",
           "stageName": "Onboarding",
-          "title": "Review & approve your AI receptionist's qualification questions"
-        },
-        {
-          "id": "ob-5",
-          "stageName": "Onboarding",
-          "title": "Review your texts and emails"
-        },
-        {
-          "id": "ob-4",
-          "stageName": "Onboarding",
-          "title": "Download the mobile app"
-        },
-        {
-          "id": "ob-crm",
-          "stageName": "Onboarding",
-          "title": "Log into your CRM"
-        },
-        {
-          "id": "ob-6",
-          "stageName": "Onboarding",
-          "title": "Connect your calendar"
-        },
-        {
-          "id": "ob-6c",
-          "stageName": "Onboarding",
-          "title": "Set up a payment mechanism"
-        },
-        {
-          "id": "ob-7",
-          "stageName": "Onboarding",
-          "title": "Upload your past customers (CSV)"
+          "title": "Link your Google Ads account to ours"
         },
         {
           "id": "frf-gbp",
@@ -289,14 +254,29 @@
           "title": "Upload your before-and-after photos"
         },
         {
+          "id": "frf-customers",
+          "stageName": "Onboarding",
+          "title": "Upload your past customers"
+        },
+        {
           "id": "frf-tracking",
           "stageName": "Onboarding",
           "title": "Set up Google Tag Manager and Google Analytics"
         },
         {
-          "id": "bd-g1",
-          "stageName": "Build",
-          "title": "Link your Google Ads account to ours"
+          "id": "ob-crm",
+          "stageName": "Onboarding",
+          "title": "Log into your CRM"
+        },
+        {
+          "id": "frf-app",
+          "stageName": "Onboarding",
+          "title": "Download the mobile app"
+        },
+        {
+          "id": "ob-6",
+          "stageName": "Onboarding",
+          "title": "Connect your calendar"
         },
         {
           "id": "bd-g3",
@@ -307,6 +287,16 @@
           "id": "bd-g2",
           "stageName": "Build",
           "title": "Review & approve your Google Ads landing page copy"
+        },
+        {
+          "id": "frf-questions",
+          "stageName": "Build",
+          "title": "Review what your AI receptionist says and asks"
+        },
+        {
+          "id": "frf-messages",
+          "stageName": "Build",
+          "title": "Review your texts and emails"
         },
         {
           "id": "frf-site",
@@ -324,19 +314,19 @@
           "title": "Send us a test enquiry"
         },
         {
-          "id": "frf-go",
-          "stageName": "Testing",
-          "title": "Check your ads and say go"
-        },
-        {
           "id": "ts-2",
           "stageName": "Testing",
           "title": "Test your AI receptionist live"
         },
         {
+          "id": "frf-go",
+          "stageName": "Testing",
+          "title": "Check your ads and say go"
+        },
+        {
           "id": "ts-3",
           "stageName": "Testing",
-          "title": "Book your Go-Live Call"
+          "title": "Your go-live call"
         },
         {
           "id": "gl-1",
@@ -356,22 +346,22 @@
         {
           "id": "gl-4",
           "stageName": "Go-Live",
-          "title": "Set your team's usage standards"
+          "title": "Set how you'll use the app"
         },
         {
           "id": "gl-5",
           "stageName": "Go-Live",
-          "title": "You're live — access your recording & support links"
+          "title": "You're live"
         },
         {
           "id": "pl-1",
           "stageName": "Post-Launch",
-          "title": "Book your Week 1 check-in call"
+          "title": "Your week 1 check-in call"
         },
         {
           "id": "pl-2",
           "stageName": "Post-Launch",
-          "title": "Book your Week 2 check-in call"
+          "title": "Your week 2 check-in call"
         },
         {
           "id": "frf-leads",
@@ -397,93 +387,48 @@
         "id": "onboarding",
         "milestones": [
           {
-            "detail": "Tell us about your business in your own words. Answer out loud or type — about 5 minutes.",
-            "id": "ob-0",
-            "interview": [
-              "What does your business do, and who do you do it for?",
-              "Which services or products do you most want more enquiries for?",
-              "Who is your ideal customer, and where are they?",
-              "Why do customers choose you over someone else?",
-              "What happens today when a new enquiry comes in?",
-              "What would a great result look like 90 days from now?"
+            "detail": "This is where your to-do list lives. Save it so you can always get back here.",
+            "doneLabel": "Saved",
+            "id": "frf-bookmark",
+            "showPortalLink": true,
+            "steps": [
+              "On your phone, open the share menu in your browser and tap Add to Home Screen.",
+              "On a computer, press Cmd + D (Mac) or Ctrl + D (Windows) while you're on this page."
             ],
-            "interviewAgentId": "agent_3001m4pqxn11ecs9s47qarwvsbp1",
-            "noteRequired": true,
-            "title": "Your voice interview"
+            "title": "Bookmark your portal"
           },
           {
-            "detail": "Your details, access and branding — about 15 minutes, best done in one sitting.",
-            "formId": "scale-onboarding-intake-v1",
-            "id": "ob-1",
+            "detail": "Your details, access and branding. About 15 minutes, best done in one sitting.",
+            "formId": "fence-refresh-intake-v1",
+            "id": "frf-form",
             "title": "Tell us about your business"
           },
           {
-            "bookingUrl": "https://calendar.google.com/calendar/appointments/schedules/AcZssZ1zFdYaXgf5lDqGZ8rLV9KPdB1nNec8ZbfcHcmXT7Bj51LstiAWeQvjG-26D1PxlPcvQ9-lxgdP",
-            "detail": "A 30-minute call to get everything connected: your Google Ads, your Business Profile, Tag Manager and Google Analytics, all through this portal. Then we build in December and switch the ads on in January.",
+            "detail": "A 30-minute call to get everything connected: your Google Ads, your Business Profile, Tag Manager and Google Analytics, all through this portal. Jesse will message you to lock in a time. You don't have to wait for the call: tap Done and keep going with the next steps. Then we build, and your ads go live in mid January.",
+            "doneLabel": "Done",
             "id": "ob-2",
-            "title": "Book your kickoff call"
+            "title": "Your kickoff call"
           },
           {
-            "detail": "Our team has drafted the qualification questions your AI will ask incoming leads, based on how you'd train a new team member. Take a look below and approve, or leave a note if you'd like anything adjusted.",
-            "hasEditableContent": true,
-            "id": "ob-3",
-            "notePrompt": "Any adjustments or requests for these questions?",
-            "title": "Review & approve your AI receptionist's qualification questions"
+            "detail": "We connect your Google Ads account to our manager account so we can build and run your ads. No passwords needed. Put your Google Ads Customer ID below and we'll send the link request. No account yet? Say so in the same box.",
+            "doneLabel": "Send",
+            "id": "frf-ads",
+            "important": "After we send the request, Google will email you to approve it. Keep an eye on your inbox and click Accept. No email? In Google Ads, click Admin, then Access and security, then Managers, and click Accept next to our request. We can't start building until it's approved.",
+            "notePlaceholder": "e.g. 123-456-7890, from the top-right of your Google Ads account",
+            "notePrompt": "Your Google Ads Customer ID",
+            "noteRequired": true,
+            "title": "Link your Google Ads account to ours"
           },
           {
-            "detail": "We've drafted the texts and emails your CRM sends for you: the instant reply to a new enquiry, what your AI receptionist says when you can't pick up, quote reminders and follow-ups, and the review request after a job. Read them below and approve, or leave a note with anything you'd say differently.",
-            "hasEditableContent": true,
-            "id": "ob-5",
-            "notePrompt": "Any changes you'd like to this messaging?",
-            "title": "Review your texts and emails"
-          },
-          {
-            "detail": "Get the LeadConnector app so you never miss a lead. Available for iOS and Android — search \"LeadConnector\" in your app store.",
-            "id": "ob-4",
-            "title": "Download the mobile app",
-            "videoUrl": "/portal/download-app-walkthrough.mp4"
-          },
-          {
-            "detail": "Before you can complete your Build-Phase action steps, you need to successfully log into your new CRM dashboard.",
-            "guideLabel": "Open your CRM login",
-            "guideUrl": "https://app.gohighlevel.com/",
-            "id": "ob-crm",
-            "important": "Forgot your password? Click \"Forgot password\" on the login page to reset it. Still stuck? Message us right here.",
-            "steps": [
-              "Check your inbox for the welcome email from GoHighLevel with your login. We'll message you here when it's sent.",
-              "Open the login page with the button above.",
-              "Sign in with your email address and set your password."
-            ],
-            "title": "Log into your CRM"
-          },
-          {
-            "detail": "Connect your calendar so quote visits book straight into it, around the jobs you already have. Follow the step-by-step guide below.",
-            "guideLabel": "Step-by-step guide",
-            "guideUrl": "https://scribehow.com/o/1Ys-2mLjQsuPVjJ-N76Ubg/viewer/Set_Up_Calendars_and_Availability_in_your_CRM__7GRN6aWmSHSHoV8rVvqyzw",
-            "id": "ob-6",
-            "title": "Connect your calendar",
-            "videoUrl": "/portal/connect-accounts-walkthrough.mp4"
-          },
-          {
-            "detail": "Go to Settings → Billing to connect your preferred payment mechanism for seamless transactions.",
-            "id": "ob-6c",
-            "important": "Without this we can't send SMS or emails, which will stall your build progress.",
-            "title": "Set up a payment mechanism"
-          },
-          {
-            "detail": "A list of your past customers and old quotes from the last 12 months: name, phone or email, and the date if you have it. Your CRM uses it to tell a brand-new enquiry from someone you already know.",
-            "hasUpload": true,
-            "id": "ob-7",
-            "title": "Upload your past customers (CSV)"
-          },
-          {
-            "detail": "We tidy your Business Profile (photos, services, service area, review link) and link it to your ads, so your stars and suburb show under every ad. You stay the owner.",
+            "detail": "We tidy your Business Profile (photos, services, service area, review link) and link it to your ads, so Google can show your location and reviews with them. You stay the owner.",
+            "doneLabel": "Done",
             "id": "frf-gbp",
+            "notePlaceholder": "e.g. my wife's Google account owns it",
             "notePrompt": "Anything we should know about your profile? (optional)",
             "steps": [
               "Search \"Fence Refresh\" on Google while signed in to the Google account that owns your profile.",
-              "Click the three dots next to your profile, then Business Profile settings, then Managers.",
-              "Click Add, type jesse@allconvos.ai, choose Manager, and click Invite."
+              "Click the three dots next to your profile, then Business Profile settings, then People and access.",
+              "Click the add-person button, type jesse@allconvos.ai, choose Manager, and click Invite."
             ],
             "title": "Add us as a manager on your Google Business Profile"
           },
@@ -491,6 +436,7 @@
             "detail": "About 20 of your best jobs, before and after if you have them. They go on your quote landing page and your ads. Phone photos are fine.",
             "hasUpload": true,
             "id": "frf-photos",
+            "notePlaceholder": "e.g. first two are the same fence in Buderim",
             "notePrompt": "Anything about these jobs we should say? (optional)",
             "title": "Upload your before-and-after photos",
             "uploadOptions": {
@@ -503,8 +449,26 @@
             }
           },
           {
-            "detail": "Tag Manager and Google Analytics (GA4) let us see every call and quote request from your ads, and which ones turned into jobs. We set both up with you on the kickoff call, under your own Google account, so you own them. You just need to be signed in.",
+            "detail": "A list of your past customers and old quotes from the last 12 months: name, phone or email, and the date if you have it. Your CRM uses it to tell a brand-new enquiry from someone you already know.",
+            "hasUpload": true,
+            "id": "frf-customers",
+            "notePlaceholder": "e.g. older jobs are in my phone contacts",
+            "notePrompt": "Anything we should know about the list? (optional)",
+            "title": "Upload your past customers",
+            "uploadOptions": {
+              "accept": ".csv,.xlsx,.xls,.pdf,.jpg,.jpeg,.png,.heic",
+              "choose": "Click to choose your file",
+              "chooseMore": "+ Add another file",
+              "hint": "A spreadsheet is best. A PDF or a photo of your list is fine too. Up to 25MB each.",
+              "stayOpen": true,
+              "title": "Upload your list"
+            }
+          },
+          {
+            "detail": "Tag Manager and Google Analytics (GA4) let us see every call and quote request from your ads, and which ones turned into jobs. Nothing to do now: tap Done and keep going. We set both up with you on the kickoff call, under your own Google account, so you own them.",
+            "doneLabel": "Done",
             "id": "frf-tracking",
+            "notePlaceholder": "e.g. yes, my web guy set up Analytics",
             "notePrompt": "Already have Google Analytics or Tag Manager? Tell us here (optional)",
             "steps": [
               "On the kickoff call, sign in to the same Google account you use for Google Ads.",
@@ -512,6 +476,45 @@
               "That's it. We install them on your quote page and link them to your Google Ads."
             ],
             "title": "Set up Google Tag Manager and Google Analytics"
+          },
+          {
+            "detail": "Your CRM is where every call and quote request lands. Log in once so it's ready to use.",
+            "doneLabel": "Done",
+            "guideLabel": "Open your CRM login",
+            "guideUrl": "https://app.gohighlevel.com/",
+            "id": "ob-crm",
+            "important": "Forgot your password? Click \"Forgot password\" on the login page to reset it. Still stuck? Message Jesse.",
+            "steps": [
+              "Jesse will message you when your welcome email from GoHighLevel is sent. Check your inbox, and your spam.",
+              "Open the login page with the button above.",
+              "Sign in with the email and password from that email. If it has a link to set your password, click that first. If it asks for a code, check your email for it."
+            ],
+            "title": "Log into your CRM"
+          },
+          {
+            "detail": "LeadConnector is the phone app for your CRM. It tells you the moment a call or quote request comes in.",
+            "doneLabel": "Done",
+            "id": "frf-app",
+            "steps": [
+              "Search \"LeadConnector\" in the App Store or Google Play and install it.",
+              "Sign in with the same email and password as your CRM.",
+              "Allow notifications when it asks."
+            ],
+            "title": "Download the mobile app"
+          },
+          {
+            "detail": "Connect your calendar so quote visits book straight into it, around the jobs you already have.",
+            "doneLabel": "Done",
+            "id": "ob-6",
+            "important": "On your phone, or can't find it? Say so below, tap Done, and we'll do it together on a call.",
+            "notePlaceholder": "e.g. couldn't find the Connections tab",
+            "notePrompt": "Couldn't connect it? Tell us here (optional)",
+            "steps": [
+              "Log in to your CRM on a computer and click Settings, bottom left.",
+              "Click Calendars, then the Connections tab.",
+              "Click Add New, choose Google (or Outlook), and sign in to the calendar you use for jobs. When Google asks, tick every box and click Allow."
+            ],
+            "title": "Connect your calendar"
           },
           {
             "detail": "Google My Business, domain, and website builder access.",
@@ -523,7 +526,7 @@
         ],
         "name": "Onboarding",
         "statusNotes": [
-          "Your timeline: kickoff call next week, we build in December, your ads go live in January. With Christmas and New Year in the middle, allow up to 30 days."
+          "Your timeline: a kickoff call in early January, then your ads go live in mid January. You can get a head start on these steps any time over the break."
         ]
       },
       {
@@ -533,34 +536,49 @@
         "id": "build",
         "milestones": [
           {
-            "detail": "We connect your Google Ads account to our manager account so we can build and run your campaigns — no passwords needed. Share your Google Ads Customer ID below (you'll find it in the top-right corner of your Google Ads account) and we'll send the link request. Don't have a Google Ads account yet? Just tell us in the same box and we'll set one up with you.",
-            "id": "bd-g1",
-            "important": "After we send the request, Google will email you to approve it. Keep an eye on your inbox and click Accept — we can't start building until the link is approved.",
-            "notePlaceholder": "e.g. 123-456-7890 — from the top-right of your Google Ads account",
-            "notePrompt": "Your Google Ads Customer ID",
-            "noteRequired": true,
-            "title": "Link your Google Ads account to ours"
-          },
-          {
             "detail": "These are the searches we'll put you in front of: the exact phrases people type when they're ready to get a fence painted. Tell us anything to add or cut, and any suburbs you won't drive to.",
+            "doneLabel": "Approve",
             "hasEditableContent": true,
             "id": "bd-g3",
-            "notePlaceholder": "e.g. add \"emergency hot water\", drop anything about commercial jobs",
+            "notePlaceholder": "e.g. add \"pool fence painting\", drop anything about building new fences",
             "notePrompt": "Any keywords to add, or work you don't want to bid on?",
+            "pendingContentText": "Not ready yet. Jesse will message you when it's here to read. Leave this step open until then.",
             "title": "Review & approve your Google Ads keywords"
           },
           {
             "detail": "We've drafted the landing page your Google ads will send visitors to. Read it through below and approve, or leave a note if you'd like anything changed before we build the page.",
+            "doneLabel": "Approve",
             "hasEditableContent": true,
             "id": "bd-g2",
             "notePrompt": "Any changes you'd like to the landing page copy?",
+            "pendingContentText": "Not ready yet. Jesse will message you when it's here to read. Leave this step open until then.",
             "title": "Review & approve your Google Ads landing page copy"
           },
           {
+            "detail": "When you can't pick up, your AI receptionist answers, asks a few questions and passes the details to you. Read what it says below and approve, or tell us what to change.",
+            "doneLabel": "Approve",
+            "hasEditableContent": true,
+            "id": "frf-questions",
+            "notePrompt": "Anything it should ask, or never say?",
+            "pendingContentText": "Not ready yet. Jesse will message you when it's here to read. Leave this step open until then.",
+            "title": "Review what your AI receptionist says and asks"
+          },
+          {
+            "detail": "The texts and emails your CRM sends for you: the instant reply to a new enquiry, quote reminders and follow-ups, and the review request after a job. Read them below and approve, or leave a note with anything you'd say differently.",
+            "doneLabel": "Approve",
+            "hasEditableContent": true,
+            "id": "frf-messages",
+            "notePrompt": "Any changes you'd like to these messages?",
+            "pendingContentText": "Not ready yet. Jesse will message you when it's here to read. Leave this step open until then.",
+            "title": "Review your texts and emails"
+          },
+          {
             "detail": "Your quote landing page is the page your ads send people to. It's built for phones, and each keyword group gets its own version (someone searching Colorbond in Buderim sees Colorbond photos and \"Colorbond fence painting in Buderim\" up top). It's separate from your website. Open the preview below on your phone, then approve or tell us what to change.",
+            "doneLabel": "Approve",
             "hasEditableContent": true,
             "id": "frf-site",
             "notePrompt": "Anything you'd like changed on the page?",
+            "pendingContentText": "Not ready yet. Jesse will message you when it's here to read. Leave this step open until then.",
             "title": "Review & approve your quote landing page"
           }
         ],
@@ -568,7 +586,7 @@
         "statusNotes": [
           "Your quote landing page is being built. No action needed from you yet.",
           "Your AI receptionist is being configured. No action needed from you yet.",
-          "Your CRM is being set up. You'll get a login once it's ready."
+          "We're finishing your CRM set-up. No action needed from you yet."
         ]
       },
       {
@@ -579,12 +597,15 @@
         "milestones": [
           {
             "detail": "A quick check that your CRM app and calendar are linked before we test.",
+            "doneLabel": "Done",
             "id": "ts-1",
             "title": "Confirm your app & calendar are connected"
           },
           {
             "detail": "Fill in the quote form on your quote landing page, then call the number on it and let it ring out. We check each one lands in your CRM, sends the right text and email, gets answered by your AI receptionist, and counts in Google Ads.",
+            "doneLabel": "Done",
             "id": "frf-test",
+            "notePlaceholder": "e.g. form at 2pm, call at 2.10pm",
             "notePrompt": "When did you send them?",
             "steps": [
               "Open your quote landing page and fill in the quote form. Put TEST in the name.",
@@ -594,23 +615,25 @@
             "title": "Send us a test enquiry"
           },
           {
-            "detail": "Your ads are built and waiting. Read them below. When you're happy, tick this and we switch them on.",
-            "doneLabel": "Go",
-            "hasEditableContent": true,
-            "id": "frf-go",
-            "notePrompt": "Anything to change before they go live?",
-            "title": "Check your ads and say go"
-          },
-          {
             "detail": "Try to stump it with different scenarios — this is how we make it better for you.",
+            "doneLabel": "Done",
             "id": "ts-2",
             "title": "Test your AI receptionist live"
           },
           {
-            "bookingUrl": "https://calendar.google.com/calendar/appointments/schedules/AcZssZ1zFdYaXgf5lDqGZ8rLV9KPdB1nNec8ZbfcHcmXT7Bj51LstiAWeQvjG-26D1PxlPcvQ9-lxgdP",
-            "detail": "Testing looks good — time to lock in your go-live walkthrough. Pick a time that suits you below and we'll send a calendar invite with everything you need to join.",
+            "detail": "Your ads are built and waiting. Read them below. When you're happy, tick this. We switch them on at your go-live call.",
+            "doneLabel": "Go",
+            "hasEditableContent": true,
+            "id": "frf-go",
+            "notePrompt": "Anything to change before they go live?",
+            "pendingContentText": "Not ready yet. Jesse will message you when it's here to read. Leave this step open until then.",
+            "title": "Check your ads and say go"
+          },
+          {
+            "detail": "Testing looks good. Next is your go-live walkthrough: Jesse will message you to lock in a time.",
+            "doneLabel": "Done",
             "id": "ts-3",
-            "title": "Book your Go-Live Call"
+            "title": "Your go-live call"
           }
         ],
         "name": "Testing",
@@ -619,36 +642,42 @@
         ]
       },
       {
-        "blurb": "Your system goes live — we'll walk your team through everything.",
+        "blurb": "Your ads go live, and we walk you through everything.",
         "dayEnd": 30,
         "dayStart": 30,
         "id": "go-live",
         "milestones": [
           {
-            "detail": "Your booking details are below — they're also in your calendar invite. We'll get your team confident using the live system before we finish.",
+            "detail": "Jesse will message you the time and the call link. We'll get you confident using the live system before we finish.",
+            "doneLabel": "Done",
             "hasEditableContent": true,
             "id": "gl-1",
+            "pendingContentText": "Jesse will put the call link here.",
             "title": "Attend your Go-Live walkthrough call"
           },
           {
             "detail": "Calls, texts, missed-call handling — all in one app.",
+            "doneLabel": "Done",
             "id": "gl-2",
             "title": "Learn your live system"
           },
           {
-            "detail": "Live call summaries, coaching notes, and real lead handling, demoed live.",
+            "detail": "Watch a real enquiry come in: the call summary, the instant text, and your AI receptionist picking up a missed call.",
+            "doneLabel": "Done",
             "id": "gl-3",
             "title": "See your AI in action"
           },
           {
-            "detail": "How your team should use the app day-to-day, so nothing falls through the cracks.",
+            "detail": "How you'll use the app day to day, so no enquiry slips through.",
+            "doneLabel": "Done",
             "id": "gl-4",
-            "title": "Set your team's usage standards"
+            "title": "Set how you'll use the app"
           },
           {
-            "detail": "Everything you need in one message: call recording, user manual, and support contact.",
+            "detail": "Jesse will message you the recording of your call and a short how-to. Any question, message Jesse.",
+            "doneLabel": "Done",
             "id": "gl-5",
-            "title": "You're live — access your recording & support links"
+            "title": "You're live"
           }
         ],
         "name": "Go-Live",
@@ -663,35 +692,38 @@
         "id": "post-launch",
         "milestones": [
           {
-            "bookingUrl": "https://calendar.google.com/calendar/appointments/schedules/AcZssZ1zFdYaXgf5lDqGZ8rLV9KPdB1nNec8ZbfcHcmXT7Bj51LstiAWeQvjG-26D1PxlPcvQ9-lxgdP",
-            "detail": "A quick check-in to make sure everything's running smoothly. Pick a time that suits you below.",
+            "detail": "A quick check-in to make sure everything's running smoothly. Jesse will message you to lock in a time.",
+            "doneLabel": "Done",
             "id": "pl-1",
-            "title": "Book your Week 1 check-in call"
+            "title": "Your week 1 check-in call"
           },
           {
-            "bookingUrl": "https://calendar.google.com/calendar/appointments/schedules/AcZssZ1zFdYaXgf5lDqGZ8rLV9KPdB1nNec8ZbfcHcmXT7Bj51LstiAWeQvjG-26D1PxlPcvQ9-lxgdP",
-            "detail": "Another check-in before we move to monthly calls. Pick a time that suits you below.",
+            "detail": "A second check-in. After this you get a report every Monday, and you can message Jesse any time. Jesse will message you to lock in a time.",
+            "doneLabel": "Done",
             "id": "pl-2",
-            "title": "Book your Week 2 check-in call"
+            "title": "Your week 2 check-in call"
           },
           {
             "detail": "Open your CRM once a week. For each new enquiry, mark three things: a new customer or not, won or not, and the job value. About a minute. It keeps your weekly report true.",
+            "doneLabel": "Done",
             "id": "frf-leads",
+            "notePlaceholder": "e.g. one caller wanted a deck painted",
             "notePrompt": "Anything that didn't fit? (optional)",
             "title": "Mark your leads every Monday"
           },
           {
-            "bookingUrl": "https://calendar.google.com/calendar/appointments/schedules/AcZssZ1zFdYaXgf5lDqGZ8rLV9KPdB1nNec8ZbfcHcmXT7Bj51LstiAWeQvjG-26D1PxlPcvQ9-lxgdP",
-            "detail": "A short call with the numbers: what the ads cost, the calls and forms they brought, and the jobs you won. Then we decide together what's next.",
+            "detail": "A short call with the numbers: what the ads cost, the calls and forms they brought, and the jobs you won. Then we decide together what's next. Jesse will message you to lock in a time.",
+            "doneLabel": "Done",
             "id": "frf-review",
             "title": "Your day 90 review"
           },
           {
-            "detail": "We'd love to hear how it's going — this helps us and future clients like you.",
-            "embedNote": "Two minutes, means the world — written or video, whatever suits you.",
-            "embedTitle": "Leave your testimonial",
-            "embedUrl": "https://senja.io/p/tradeai/r/ssh63o",
+            "detail": "We'd love to hear how it's going. A couple of lines is plenty.",
+            "doneLabel": "Send",
             "id": "pl-3",
+            "notePlaceholder": "What was it like before, and what's changed?",
+            "notePrompt": "Your testimonial, in your own words",
+            "noteRequired": true,
             "title": "Send us a testimonial"
           }
         ],
@@ -702,7 +734,7 @@
       }
     ],
     "label": "Fence Refresh",
-    "lockedLook": null,
+    "lockedLook": "groveaurora",
     "receptionistScriptStep": null,
     "renderSamples": {
       "all@day30": [
@@ -712,104 +744,53 @@
           "id": "onboarding",
           "milestones": [
             {
-              "detail": "Tell us about your business in your own words. Answer out loud or type — about 5 minutes.",
-              "id": "ob-0",
-              "interview": [
-                "What does your business do, and who do you do it for?",
-                "Which services or products do you most want more enquiries for?",
-                "Who is your ideal customer, and where are they?",
-                "Why do customers choose you over someone else?",
-                "What happens today when a new enquiry comes in?",
-                "What would a great result look like 90 days from now?"
-              ],
-              "interviewAgentId": "agent_3001m4pqxn11ecs9s47qarwvsbp1",
-              "noteRequired": true,
+              "detail": "This is where your to-do list lives. Save it so you can always get back here.",
+              "doneLabel": "Saved",
+              "id": "frf-bookmark",
+              "showPortalLink": true,
               "status": "done",
-              "title": "Your voice interview"
+              "steps": [
+                "On your phone, open the share menu in your browser and tap Add to Home Screen.",
+                "On a computer, press Cmd + D (Mac) or Ctrl + D (Windows) while you're on this page."
+              ],
+              "title": "Bookmark your portal"
             },
             {
-              "detail": "Your details, access and branding — about 15 minutes, best done in one sitting.",
-              "formId": "scale-onboarding-intake-v1",
-              "id": "ob-1",
+              "detail": "Your details, access and branding. About 15 minutes, best done in one sitting.",
+              "formId": "fence-refresh-intake-v1",
+              "id": "frf-form",
               "status": "done",
               "title": "Tell us about your business"
             },
             {
-              "bookingUrl": "https://calendar.google.com/calendar/appointments/schedules/AcZssZ1zFdYaXgf5lDqGZ8rLV9KPdB1nNec8ZbfcHcmXT7Bj51LstiAWeQvjG-26D1PxlPcvQ9-lxgdP",
-              "detail": "A 30-minute call to get everything connected: your Google Ads, your Business Profile, Tag Manager and Google Analytics, all through this portal. Then we build in December and switch the ads on in January.",
+              "detail": "A 30-minute call to get everything connected: your Google Ads, your Business Profile, Tag Manager and Google Analytics, all through this portal. Jesse will message you to lock in a time. You don't have to wait for the call: tap Done and keep going with the next steps. Then we build, and your ads go live in mid January.",
+              "doneLabel": "Done",
               "id": "ob-2",
               "status": "done",
-              "title": "Book your kickoff call"
+              "title": "Your kickoff call"
             },
             {
-              "detail": "Our team has drafted the qualification questions your AI will ask incoming leads, based on how you'd train a new team member. Take a look below and approve, or leave a note if you'd like anything adjusted.",
-              "hasEditableContent": true,
-              "id": "ob-3",
-              "notePrompt": "Any adjustments or requests for these questions?",
+              "detail": "We connect your Google Ads account to our manager account so we can build and run your ads. No passwords needed. Put your Google Ads Customer ID below and we'll send the link request. No account yet? Say so in the same box.",
+              "doneLabel": "Send",
+              "id": "frf-ads",
+              "important": "After we send the request, Google will email you to approve it. Keep an eye on your inbox and click Accept. No email? In Google Ads, click Admin, then Access and security, then Managers, and click Accept next to our request. We can't start building until it's approved.",
+              "notePlaceholder": "e.g. 123-456-7890, from the top-right of your Google Ads account",
+              "notePrompt": "Your Google Ads Customer ID",
+              "noteRequired": true,
               "status": "done",
-              "title": "Review & approve your AI receptionist's qualification questions"
+              "title": "Link your Google Ads account to ours"
             },
             {
-              "detail": "We've drafted the texts and emails your CRM sends for you: the instant reply to a new enquiry, what your AI receptionist says when you can't pick up, quote reminders and follow-ups, and the review request after a job. Read them below and approve, or leave a note with anything you'd say differently.",
-              "hasEditableContent": true,
-              "id": "ob-5",
-              "notePrompt": "Any changes you'd like to this messaging?",
-              "status": "done",
-              "title": "Review your texts and emails"
-            },
-            {
-              "detail": "Get the LeadConnector app so you never miss a lead. Available for iOS and Android — search \"LeadConnector\" in your app store.",
-              "id": "ob-4",
-              "status": "done",
-              "title": "Download the mobile app",
-              "videoUrl": "/portal/download-app-walkthrough.mp4"
-            },
-            {
-              "detail": "Before you can complete your Build-Phase action steps, you need to successfully log into your new CRM dashboard.",
-              "guideLabel": "Open your CRM login",
-              "guideUrl": "https://app.gohighlevel.com/",
-              "id": "ob-crm",
-              "important": "Forgot your password? Click \"Forgot password\" on the login page to reset it. Still stuck? Message us right here.",
-              "status": "done",
-              "steps": [
-                "Check your inbox for the welcome email from GoHighLevel with your login. We'll message you here when it's sent.",
-                "Open the login page with the button above.",
-                "Sign in with your email address and set your password."
-              ],
-              "title": "Log into your CRM"
-            },
-            {
-              "detail": "Connect your calendar so quote visits book straight into it, around the jobs you already have. Follow the step-by-step guide below.",
-              "guideLabel": "Step-by-step guide",
-              "guideUrl": "https://scribehow.com/o/1Ys-2mLjQsuPVjJ-N76Ubg/viewer/Set_Up_Calendars_and_Availability_in_your_CRM__7GRN6aWmSHSHoV8rVvqyzw",
-              "id": "ob-6",
-              "status": "done",
-              "title": "Connect your calendar",
-              "videoUrl": "/portal/connect-accounts-walkthrough.mp4"
-            },
-            {
-              "detail": "Go to Settings → Billing to connect your preferred payment mechanism for seamless transactions.",
-              "id": "ob-6c",
-              "important": "Without this we can't send SMS or emails, which will stall your build progress.",
-              "status": "done",
-              "title": "Set up a payment mechanism"
-            },
-            {
-              "detail": "A list of your past customers and old quotes from the last 12 months: name, phone or email, and the date if you have it. Your CRM uses it to tell a brand-new enquiry from someone you already know.",
-              "hasUpload": true,
-              "id": "ob-7",
-              "status": "done",
-              "title": "Upload your past customers (CSV)"
-            },
-            {
-              "detail": "We tidy your Business Profile (photos, services, service area, review link) and link it to your ads, so your stars and suburb show under every ad. You stay the owner.",
+              "detail": "We tidy your Business Profile (photos, services, service area, review link) and link it to your ads, so Google can show your location and reviews with them. You stay the owner.",
+              "doneLabel": "Done",
               "id": "frf-gbp",
+              "notePlaceholder": "e.g. my wife's Google account owns it",
               "notePrompt": "Anything we should know about your profile? (optional)",
               "status": "done",
               "steps": [
                 "Search \"Fence Refresh\" on Google while signed in to the Google account that owns your profile.",
-                "Click the three dots next to your profile, then Business Profile settings, then Managers.",
-                "Click Add, type jesse@allconvos.ai, choose Manager, and click Invite."
+                "Click the three dots next to your profile, then Business Profile settings, then People and access.",
+                "Click the add-person button, type jesse@allconvos.ai, choose Manager, and click Invite."
               ],
               "title": "Add us as a manager on your Google Business Profile"
             },
@@ -817,6 +798,7 @@
               "detail": "About 20 of your best jobs, before and after if you have them. They go on your quote landing page and your ads. Phone photos are fine.",
               "hasUpload": true,
               "id": "frf-photos",
+              "notePlaceholder": "e.g. first two are the same fence in Buderim",
               "notePrompt": "Anything about these jobs we should say? (optional)",
               "status": "done",
               "title": "Upload your before-and-after photos",
@@ -830,8 +812,27 @@
               }
             },
             {
-              "detail": "Tag Manager and Google Analytics (GA4) let us see every call and quote request from your ads, and which ones turned into jobs. We set both up with you on the kickoff call, under your own Google account, so you own them. You just need to be signed in.",
+              "detail": "A list of your past customers and old quotes from the last 12 months: name, phone or email, and the date if you have it. Your CRM uses it to tell a brand-new enquiry from someone you already know.",
+              "hasUpload": true,
+              "id": "frf-customers",
+              "notePlaceholder": "e.g. older jobs are in my phone contacts",
+              "notePrompt": "Anything we should know about the list? (optional)",
+              "status": "done",
+              "title": "Upload your past customers",
+              "uploadOptions": {
+                "accept": ".csv,.xlsx,.xls,.pdf,.jpg,.jpeg,.png,.heic",
+                "choose": "Click to choose your file",
+                "chooseMore": "+ Add another file",
+                "hint": "A spreadsheet is best. A PDF or a photo of your list is fine too. Up to 25MB each.",
+                "stayOpen": true,
+                "title": "Upload your list"
+              }
+            },
+            {
+              "detail": "Tag Manager and Google Analytics (GA4) let us see every call and quote request from your ads, and which ones turned into jobs. Nothing to do now: tap Done and keep going. We set both up with you on the kickoff call, under your own Google account, so you own them.",
+              "doneLabel": "Done",
               "id": "frf-tracking",
+              "notePlaceholder": "e.g. yes, my web guy set up Analytics",
               "notePrompt": "Already have Google Analytics or Tag Manager? Tell us here (optional)",
               "status": "done",
               "steps": [
@@ -840,12 +841,54 @@
                 "That's it. We install them on your quote page and link them to your Google Ads."
               ],
               "title": "Set up Google Tag Manager and Google Analytics"
+            },
+            {
+              "detail": "Your CRM is where every call and quote request lands. Log in once so it's ready to use.",
+              "doneLabel": "Done",
+              "guideLabel": "Open your CRM login",
+              "guideUrl": "https://app.gohighlevel.com/",
+              "id": "ob-crm",
+              "important": "Forgot your password? Click \"Forgot password\" on the login page to reset it. Still stuck? Message Jesse.",
+              "status": "done",
+              "steps": [
+                "Jesse will message you when your welcome email from GoHighLevel is sent. Check your inbox, and your spam.",
+                "Open the login page with the button above.",
+                "Sign in with the email and password from that email. If it has a link to set your password, click that first. If it asks for a code, check your email for it."
+              ],
+              "title": "Log into your CRM"
+            },
+            {
+              "detail": "LeadConnector is the phone app for your CRM. It tells you the moment a call or quote request comes in.",
+              "doneLabel": "Done",
+              "id": "frf-app",
+              "status": "done",
+              "steps": [
+                "Search \"LeadConnector\" in the App Store or Google Play and install it.",
+                "Sign in with the same email and password as your CRM.",
+                "Allow notifications when it asks."
+              ],
+              "title": "Download the mobile app"
+            },
+            {
+              "detail": "Connect your calendar so quote visits book straight into it, around the jobs you already have.",
+              "doneLabel": "Done",
+              "id": "ob-6",
+              "important": "On your phone, or can't find it? Say so below, tap Done, and we'll do it together on a call.",
+              "notePlaceholder": "e.g. couldn't find the Connections tab",
+              "notePrompt": "Couldn't connect it? Tell us here (optional)",
+              "status": "done",
+              "steps": [
+                "Log in to your CRM on a computer and click Settings, bottom left.",
+                "Click Calendars, then the Connections tab.",
+                "Click Add New, choose Google (or Outlook), and sign in to the calendar you use for jobs. When Google asks, tick every box and click Allow."
+              ],
+              "title": "Connect your calendar"
             }
           ],
           "name": "Onboarding",
           "status": "done",
           "statusNotes": [
-            "Your timeline: kickoff call next week, we build in December, your ads go live in January. With Christmas and New Year in the middle, allow up to 30 days."
+            "Your timeline: a kickoff call in early January, then your ads go live in mid January. You can get a head start on these steps any time over the break."
           ]
         },
         {
@@ -855,37 +898,53 @@
           "id": "build",
           "milestones": [
             {
-              "detail": "We connect your Google Ads account to our manager account so we can build and run your campaigns — no passwords needed. Share your Google Ads Customer ID below (you'll find it in the top-right corner of your Google Ads account) and we'll send the link request. Don't have a Google Ads account yet? Just tell us in the same box and we'll set one up with you.",
-              "id": "bd-g1",
-              "important": "After we send the request, Google will email you to approve it. Keep an eye on your inbox and click Accept — we can't start building until the link is approved.",
-              "notePlaceholder": "e.g. 123-456-7890 — from the top-right of your Google Ads account",
-              "notePrompt": "Your Google Ads Customer ID",
-              "noteRequired": true,
-              "status": "done",
-              "title": "Link your Google Ads account to ours"
-            },
-            {
               "detail": "These are the searches we'll put you in front of: the exact phrases people type when they're ready to get a fence painted. Tell us anything to add or cut, and any suburbs you won't drive to.",
+              "doneLabel": "Approve",
               "hasEditableContent": true,
               "id": "bd-g3",
-              "notePlaceholder": "e.g. add \"emergency hot water\", drop anything about commercial jobs",
+              "notePlaceholder": "e.g. add \"pool fence painting\", drop anything about building new fences",
               "notePrompt": "Any keywords to add, or work you don't want to bid on?",
+              "pendingContentText": "Not ready yet. Jesse will message you when it's here to read. Leave this step open until then.",
               "status": "done",
               "title": "Review & approve your Google Ads keywords"
             },
             {
               "detail": "We've drafted the landing page your Google ads will send visitors to. Read it through below and approve, or leave a note if you'd like anything changed before we build the page.",
+              "doneLabel": "Approve",
               "hasEditableContent": true,
               "id": "bd-g2",
               "notePrompt": "Any changes you'd like to the landing page copy?",
+              "pendingContentText": "Not ready yet. Jesse will message you when it's here to read. Leave this step open until then.",
               "status": "done",
               "title": "Review & approve your Google Ads landing page copy"
             },
             {
+              "detail": "When you can't pick up, your AI receptionist answers, asks a few questions and passes the details to you. Read what it says below and approve, or tell us what to change.",
+              "doneLabel": "Approve",
+              "hasEditableContent": true,
+              "id": "frf-questions",
+              "notePrompt": "Anything it should ask, or never say?",
+              "pendingContentText": "Not ready yet. Jesse will message you when it's here to read. Leave this step open until then.",
+              "status": "done",
+              "title": "Review what your AI receptionist says and asks"
+            },
+            {
+              "detail": "The texts and emails your CRM sends for you: the instant reply to a new enquiry, quote reminders and follow-ups, and the review request after a job. Read them below and approve, or leave a note with anything you'd say differently.",
+              "doneLabel": "Approve",
+              "hasEditableContent": true,
+              "id": "frf-messages",
+              "notePrompt": "Any changes you'd like to these messages?",
+              "pendingContentText": "Not ready yet. Jesse will message you when it's here to read. Leave this step open until then.",
+              "status": "done",
+              "title": "Review your texts and emails"
+            },
+            {
               "detail": "Your quote landing page is the page your ads send people to. It's built for phones, and each keyword group gets its own version (someone searching Colorbond in Buderim sees Colorbond photos and \"Colorbond fence painting in Buderim\" up top). It's separate from your website. Open the preview below on your phone, then approve or tell us what to change.",
+              "doneLabel": "Approve",
               "hasEditableContent": true,
               "id": "frf-site",
               "notePrompt": "Anything you'd like changed on the page?",
+              "pendingContentText": "Not ready yet. Jesse will message you when it's here to read. Leave this step open until then.",
               "status": "done",
               "title": "Review & approve your quote landing page"
             }
@@ -895,7 +954,7 @@
           "statusNotes": [
             "Your quote landing page is being built. No action needed from you yet.",
             "Your AI receptionist is being configured. No action needed from you yet.",
-            "Your CRM is being set up. You'll get a login once it's ready."
+            "We're finishing your CRM set-up. No action needed from you yet."
           ]
         },
         {
@@ -906,13 +965,16 @@
           "milestones": [
             {
               "detail": "A quick check that your CRM app and calendar are linked before we test.",
+              "doneLabel": "Done",
               "id": "ts-1",
               "status": "done",
               "title": "Confirm your app & calendar are connected"
             },
             {
               "detail": "Fill in the quote form on your quote landing page, then call the number on it and let it ring out. We check each one lands in your CRM, sends the right text and email, gets answered by your AI receptionist, and counts in Google Ads.",
+              "doneLabel": "Done",
               "id": "frf-test",
+              "notePlaceholder": "e.g. form at 2pm, call at 2.10pm",
               "notePrompt": "When did you send them?",
               "status": "done",
               "steps": [
@@ -923,26 +985,28 @@
               "title": "Send us a test enquiry"
             },
             {
-              "detail": "Your ads are built and waiting. Read them below. When you're happy, tick this and we switch them on.",
-              "doneLabel": "Go",
-              "hasEditableContent": true,
-              "id": "frf-go",
-              "notePrompt": "Anything to change before they go live?",
-              "status": "done",
-              "title": "Check your ads and say go"
-            },
-            {
               "detail": "Try to stump it with different scenarios — this is how we make it better for you.",
+              "doneLabel": "Done",
               "id": "ts-2",
               "status": "done",
               "title": "Test your AI receptionist live"
             },
             {
-              "bookingUrl": "https://calendar.google.com/calendar/appointments/schedules/AcZssZ1zFdYaXgf5lDqGZ8rLV9KPdB1nNec8ZbfcHcmXT7Bj51LstiAWeQvjG-26D1PxlPcvQ9-lxgdP",
-              "detail": "Testing looks good — time to lock in your go-live walkthrough. Pick a time that suits you below and we'll send a calendar invite with everything you need to join.",
+              "detail": "Your ads are built and waiting. Read them below. When you're happy, tick this. We switch them on at your go-live call.",
+              "doneLabel": "Go",
+              "hasEditableContent": true,
+              "id": "frf-go",
+              "notePrompt": "Anything to change before they go live?",
+              "pendingContentText": "Not ready yet. Jesse will message you when it's here to read. Leave this step open until then.",
+              "status": "done",
+              "title": "Check your ads and say go"
+            },
+            {
+              "detail": "Testing looks good. Next is your go-live walkthrough: Jesse will message you to lock in a time.",
+              "doneLabel": "Done",
               "id": "ts-3",
               "status": "done",
-              "title": "Book your Go-Live Call"
+              "title": "Your go-live call"
             }
           ],
           "name": "Testing",
@@ -952,41 +1016,47 @@
           ]
         },
         {
-          "blurb": "Your system goes live — we'll walk your team through everything.",
+          "blurb": "Your ads go live, and we walk you through everything.",
           "dayEnd": 30,
           "dayStart": 30,
           "id": "go-live",
           "milestones": [
             {
-              "detail": "Your booking details are below — they're also in your calendar invite. We'll get your team confident using the live system before we finish.",
+              "detail": "Jesse will message you the time and the call link. We'll get you confident using the live system before we finish.",
+              "doneLabel": "Done",
               "hasEditableContent": true,
               "id": "gl-1",
+              "pendingContentText": "Jesse will put the call link here.",
               "status": "done",
               "title": "Attend your Go-Live walkthrough call"
             },
             {
               "detail": "Calls, texts, missed-call handling — all in one app.",
+              "doneLabel": "Done",
               "id": "gl-2",
               "status": "done",
               "title": "Learn your live system"
             },
             {
-              "detail": "Live call summaries, coaching notes, and real lead handling, demoed live.",
+              "detail": "Watch a real enquiry come in: the call summary, the instant text, and your AI receptionist picking up a missed call.",
+              "doneLabel": "Done",
               "id": "gl-3",
               "status": "done",
               "title": "See your AI in action"
             },
             {
-              "detail": "How your team should use the app day-to-day, so nothing falls through the cracks.",
+              "detail": "How you'll use the app day to day, so no enquiry slips through.",
+              "doneLabel": "Done",
               "id": "gl-4",
               "status": "done",
-              "title": "Set your team's usage standards"
+              "title": "Set how you'll use the app"
             },
             {
-              "detail": "Everything you need in one message: call recording, user manual, and support contact.",
+              "detail": "Jesse will message you the recording of your call and a short how-to. Any question, message Jesse.",
+              "doneLabel": "Done",
               "id": "gl-5",
               "status": "done",
-              "title": "You're live — access your recording & support links"
+              "title": "You're live"
             }
           ],
           "name": "Go-Live",
@@ -1002,39 +1072,42 @@
           "id": "post-launch",
           "milestones": [
             {
-              "bookingUrl": "https://calendar.google.com/calendar/appointments/schedules/AcZssZ1zFdYaXgf5lDqGZ8rLV9KPdB1nNec8ZbfcHcmXT7Bj51LstiAWeQvjG-26D1PxlPcvQ9-lxgdP",
-              "detail": "A quick check-in to make sure everything's running smoothly. Pick a time that suits you below.",
+              "detail": "A quick check-in to make sure everything's running smoothly. Jesse will message you to lock in a time.",
+              "doneLabel": "Done",
               "id": "pl-1",
               "status": "done",
-              "title": "Book your Week 1 check-in call"
+              "title": "Your week 1 check-in call"
             },
             {
-              "bookingUrl": "https://calendar.google.com/calendar/appointments/schedules/AcZssZ1zFdYaXgf5lDqGZ8rLV9KPdB1nNec8ZbfcHcmXT7Bj51LstiAWeQvjG-26D1PxlPcvQ9-lxgdP",
-              "detail": "Another check-in before we move to monthly calls. Pick a time that suits you below.",
+              "detail": "A second check-in. After this you get a report every Monday, and you can message Jesse any time. Jesse will message you to lock in a time.",
+              "doneLabel": "Done",
               "id": "pl-2",
               "status": "done",
-              "title": "Book your Week 2 check-in call"
+              "title": "Your week 2 check-in call"
             },
             {
               "detail": "Open your CRM once a week. For each new enquiry, mark three things: a new customer or not, won or not, and the job value. About a minute. It keeps your weekly report true.",
+              "doneLabel": "Done",
               "id": "frf-leads",
+              "notePlaceholder": "e.g. one caller wanted a deck painted",
               "notePrompt": "Anything that didn't fit? (optional)",
               "status": "done",
               "title": "Mark your leads every Monday"
             },
             {
-              "bookingUrl": "https://calendar.google.com/calendar/appointments/schedules/AcZssZ1zFdYaXgf5lDqGZ8rLV9KPdB1nNec8ZbfcHcmXT7Bj51LstiAWeQvjG-26D1PxlPcvQ9-lxgdP",
-              "detail": "A short call with the numbers: what the ads cost, the calls and forms they brought, and the jobs you won. Then we decide together what's next.",
+              "detail": "A short call with the numbers: what the ads cost, the calls and forms they brought, and the jobs you won. Then we decide together what's next. Jesse will message you to lock in a time.",
+              "doneLabel": "Done",
               "id": "frf-review",
               "status": "done",
               "title": "Your day 90 review"
             },
             {
-              "detail": "We'd love to hear how it's going — this helps us and future clients like you.",
-              "embedNote": "Two minutes, means the world — written or video, whatever suits you.",
-              "embedTitle": "Leave your testimonial",
-              "embedUrl": "https://senja.io/p/tradeai/r/ssh63o",
+              "detail": "We'd love to hear how it's going. A couple of lines is plenty.",
+              "doneLabel": "Send",
               "id": "pl-3",
+              "notePlaceholder": "What was it like before, and what's changed?",
+              "notePrompt": "Your testimonial, in your own words",
+              "noteRequired": true,
               "status": "done",
               "title": "Send us a testimonial"
             }
@@ -1053,104 +1126,53 @@
           "id": "onboarding",
           "milestones": [
             {
-              "detail": "Tell us about your business in your own words. Answer out loud or type — about 5 minutes.",
-              "id": "ob-0",
-              "interview": [
-                "What does your business do, and who do you do it for?",
-                "Which services or products do you most want more enquiries for?",
-                "Who is your ideal customer, and where are they?",
-                "Why do customers choose you over someone else?",
-                "What happens today when a new enquiry comes in?",
-                "What would a great result look like 90 days from now?"
-              ],
-              "interviewAgentId": "agent_3001m4pqxn11ecs9s47qarwvsbp1",
-              "noteRequired": true,
+              "detail": "This is where your to-do list lives. Save it so you can always get back here.",
+              "doneLabel": "Saved",
+              "id": "frf-bookmark",
+              "showPortalLink": true,
               "status": "current",
-              "title": "Your voice interview"
+              "steps": [
+                "On your phone, open the share menu in your browser and tap Add to Home Screen.",
+                "On a computer, press Cmd + D (Mac) or Ctrl + D (Windows) while you're on this page."
+              ],
+              "title": "Bookmark your portal"
             },
             {
-              "detail": "Your details, access and branding — about 15 minutes, best done in one sitting.",
-              "formId": "scale-onboarding-intake-v1",
-              "id": "ob-1",
+              "detail": "Your details, access and branding. About 15 minutes, best done in one sitting.",
+              "formId": "fence-refresh-intake-v1",
+              "id": "frf-form",
               "status": "upcoming",
               "title": "Tell us about your business"
             },
             {
-              "bookingUrl": "https://calendar.google.com/calendar/appointments/schedules/AcZssZ1zFdYaXgf5lDqGZ8rLV9KPdB1nNec8ZbfcHcmXT7Bj51LstiAWeQvjG-26D1PxlPcvQ9-lxgdP",
-              "detail": "A 30-minute call to get everything connected: your Google Ads, your Business Profile, Tag Manager and Google Analytics, all through this portal. Then we build in December and switch the ads on in January.",
+              "detail": "A 30-minute call to get everything connected: your Google Ads, your Business Profile, Tag Manager and Google Analytics, all through this portal. Jesse will message you to lock in a time. You don't have to wait for the call: tap Done and keep going with the next steps. Then we build, and your ads go live in mid January.",
+              "doneLabel": "Done",
               "id": "ob-2",
               "status": "upcoming",
-              "title": "Book your kickoff call"
+              "title": "Your kickoff call"
             },
             {
-              "detail": "Our team has drafted the qualification questions your AI will ask incoming leads, based on how you'd train a new team member. Take a look below and approve, or leave a note if you'd like anything adjusted.",
-              "hasEditableContent": true,
-              "id": "ob-3",
-              "notePrompt": "Any adjustments or requests for these questions?",
+              "detail": "We connect your Google Ads account to our manager account so we can build and run your ads. No passwords needed. Put your Google Ads Customer ID below and we'll send the link request. No account yet? Say so in the same box.",
+              "doneLabel": "Send",
+              "id": "frf-ads",
+              "important": "After we send the request, Google will email you to approve it. Keep an eye on your inbox and click Accept. No email? In Google Ads, click Admin, then Access and security, then Managers, and click Accept next to our request. We can't start building until it's approved.",
+              "notePlaceholder": "e.g. 123-456-7890, from the top-right of your Google Ads account",
+              "notePrompt": "Your Google Ads Customer ID",
+              "noteRequired": true,
               "status": "upcoming",
-              "title": "Review & approve your AI receptionist's qualification questions"
+              "title": "Link your Google Ads account to ours"
             },
             {
-              "detail": "We've drafted the texts and emails your CRM sends for you: the instant reply to a new enquiry, what your AI receptionist says when you can't pick up, quote reminders and follow-ups, and the review request after a job. Read them below and approve, or leave a note with anything you'd say differently.",
-              "hasEditableContent": true,
-              "id": "ob-5",
-              "notePrompt": "Any changes you'd like to this messaging?",
-              "status": "upcoming",
-              "title": "Review your texts and emails"
-            },
-            {
-              "detail": "Get the LeadConnector app so you never miss a lead. Available for iOS and Android — search \"LeadConnector\" in your app store.",
-              "id": "ob-4",
-              "status": "upcoming",
-              "title": "Download the mobile app",
-              "videoUrl": "/portal/download-app-walkthrough.mp4"
-            },
-            {
-              "detail": "Before you can complete your Build-Phase action steps, you need to successfully log into your new CRM dashboard.",
-              "guideLabel": "Open your CRM login",
-              "guideUrl": "https://app.gohighlevel.com/",
-              "id": "ob-crm",
-              "important": "Forgot your password? Click \"Forgot password\" on the login page to reset it. Still stuck? Message us right here.",
-              "status": "upcoming",
-              "steps": [
-                "Check your inbox for the welcome email from GoHighLevel with your login. We'll message you here when it's sent.",
-                "Open the login page with the button above.",
-                "Sign in with your email address and set your password."
-              ],
-              "title": "Log into your CRM"
-            },
-            {
-              "detail": "Connect your calendar so quote visits book straight into it, around the jobs you already have. Follow the step-by-step guide below.",
-              "guideLabel": "Step-by-step guide",
-              "guideUrl": "https://scribehow.com/o/1Ys-2mLjQsuPVjJ-N76Ubg/viewer/Set_Up_Calendars_and_Availability_in_your_CRM__7GRN6aWmSHSHoV8rVvqyzw",
-              "id": "ob-6",
-              "status": "upcoming",
-              "title": "Connect your calendar",
-              "videoUrl": "/portal/connect-accounts-walkthrough.mp4"
-            },
-            {
-              "detail": "Go to Settings → Billing to connect your preferred payment mechanism for seamless transactions.",
-              "id": "ob-6c",
-              "important": "Without this we can't send SMS or emails, which will stall your build progress.",
-              "status": "upcoming",
-              "title": "Set up a payment mechanism"
-            },
-            {
-              "detail": "A list of your past customers and old quotes from the last 12 months: name, phone or email, and the date if you have it. Your CRM uses it to tell a brand-new enquiry from someone you already know.",
-              "hasUpload": true,
-              "id": "ob-7",
-              "status": "upcoming",
-              "title": "Upload your past customers (CSV)"
-            },
-            {
-              "detail": "We tidy your Business Profile (photos, services, service area, review link) and link it to your ads, so your stars and suburb show under every ad. You stay the owner.",
+              "detail": "We tidy your Business Profile (photos, services, service area, review link) and link it to your ads, so Google can show your location and reviews with them. You stay the owner.",
+              "doneLabel": "Done",
               "id": "frf-gbp",
+              "notePlaceholder": "e.g. my wife's Google account owns it",
               "notePrompt": "Anything we should know about your profile? (optional)",
               "status": "upcoming",
               "steps": [
                 "Search \"Fence Refresh\" on Google while signed in to the Google account that owns your profile.",
-                "Click the three dots next to your profile, then Business Profile settings, then Managers.",
-                "Click Add, type jesse@allconvos.ai, choose Manager, and click Invite."
+                "Click the three dots next to your profile, then Business Profile settings, then People and access.",
+                "Click the add-person button, type jesse@allconvos.ai, choose Manager, and click Invite."
               ],
               "title": "Add us as a manager on your Google Business Profile"
             },
@@ -1158,6 +1180,7 @@
               "detail": "About 20 of your best jobs, before and after if you have them. They go on your quote landing page and your ads. Phone photos are fine.",
               "hasUpload": true,
               "id": "frf-photos",
+              "notePlaceholder": "e.g. first two are the same fence in Buderim",
               "notePrompt": "Anything about these jobs we should say? (optional)",
               "status": "upcoming",
               "title": "Upload your before-and-after photos",
@@ -1171,8 +1194,27 @@
               }
             },
             {
-              "detail": "Tag Manager and Google Analytics (GA4) let us see every call and quote request from your ads, and which ones turned into jobs. We set both up with you on the kickoff call, under your own Google account, so you own them. You just need to be signed in.",
+              "detail": "A list of your past customers and old quotes from the last 12 months: name, phone or email, and the date if you have it. Your CRM uses it to tell a brand-new enquiry from someone you already know.",
+              "hasUpload": true,
+              "id": "frf-customers",
+              "notePlaceholder": "e.g. older jobs are in my phone contacts",
+              "notePrompt": "Anything we should know about the list? (optional)",
+              "status": "upcoming",
+              "title": "Upload your past customers",
+              "uploadOptions": {
+                "accept": ".csv,.xlsx,.xls,.pdf,.jpg,.jpeg,.png,.heic",
+                "choose": "Click to choose your file",
+                "chooseMore": "+ Add another file",
+                "hint": "A spreadsheet is best. A PDF or a photo of your list is fine too. Up to 25MB each.",
+                "stayOpen": true,
+                "title": "Upload your list"
+              }
+            },
+            {
+              "detail": "Tag Manager and Google Analytics (GA4) let us see every call and quote request from your ads, and which ones turned into jobs. Nothing to do now: tap Done and keep going. We set both up with you on the kickoff call, under your own Google account, so you own them.",
+              "doneLabel": "Done",
               "id": "frf-tracking",
+              "notePlaceholder": "e.g. yes, my web guy set up Analytics",
               "notePrompt": "Already have Google Analytics or Tag Manager? Tell us here (optional)",
               "status": "upcoming",
               "steps": [
@@ -1181,12 +1223,54 @@
                 "That's it. We install them on your quote page and link them to your Google Ads."
               ],
               "title": "Set up Google Tag Manager and Google Analytics"
+            },
+            {
+              "detail": "Your CRM is where every call and quote request lands. Log in once so it's ready to use.",
+              "doneLabel": "Done",
+              "guideLabel": "Open your CRM login",
+              "guideUrl": "https://app.gohighlevel.com/",
+              "id": "ob-crm",
+              "important": "Forgot your password? Click \"Forgot password\" on the login page to reset it. Still stuck? Message Jesse.",
+              "status": "upcoming",
+              "steps": [
+                "Jesse will message you when your welcome email from GoHighLevel is sent. Check your inbox, and your spam.",
+                "Open the login page with the button above.",
+                "Sign in with the email and password from that email. If it has a link to set your password, click that first. If it asks for a code, check your email for it."
+              ],
+              "title": "Log into your CRM"
+            },
+            {
+              "detail": "LeadConnector is the phone app for your CRM. It tells you the moment a call or quote request comes in.",
+              "doneLabel": "Done",
+              "id": "frf-app",
+              "status": "upcoming",
+              "steps": [
+                "Search \"LeadConnector\" in the App Store or Google Play and install it.",
+                "Sign in with the same email and password as your CRM.",
+                "Allow notifications when it asks."
+              ],
+              "title": "Download the mobile app"
+            },
+            {
+              "detail": "Connect your calendar so quote visits book straight into it, around the jobs you already have.",
+              "doneLabel": "Done",
+              "id": "ob-6",
+              "important": "On your phone, or can't find it? Say so below, tap Done, and we'll do it together on a call.",
+              "notePlaceholder": "e.g. couldn't find the Connections tab",
+              "notePrompt": "Couldn't connect it? Tell us here (optional)",
+              "status": "upcoming",
+              "steps": [
+                "Log in to your CRM on a computer and click Settings, bottom left.",
+                "Click Calendars, then the Connections tab.",
+                "Click Add New, choose Google (or Outlook), and sign in to the calendar you use for jobs. When Google asks, tick every box and click Allow."
+              ],
+              "title": "Connect your calendar"
             }
           ],
           "name": "Onboarding",
           "status": "current",
           "statusNotes": [
-            "Your timeline: kickoff call next week, we build in December, your ads go live in January. With Christmas and New Year in the middle, allow up to 30 days."
+            "Your timeline: a kickoff call in early January, then your ads go live in mid January. You can get a head start on these steps any time over the break."
           ]
         },
         {
@@ -1196,37 +1280,53 @@
           "id": "build",
           "milestones": [
             {
-              "detail": "We connect your Google Ads account to our manager account so we can build and run your campaigns — no passwords needed. Share your Google Ads Customer ID below (you'll find it in the top-right corner of your Google Ads account) and we'll send the link request. Don't have a Google Ads account yet? Just tell us in the same box and we'll set one up with you.",
-              "id": "bd-g1",
-              "important": "After we send the request, Google will email you to approve it. Keep an eye on your inbox and click Accept — we can't start building until the link is approved.",
-              "notePlaceholder": "e.g. 123-456-7890 — from the top-right of your Google Ads account",
-              "notePrompt": "Your Google Ads Customer ID",
-              "noteRequired": true,
-              "status": "upcoming",
-              "title": "Link your Google Ads account to ours"
-            },
-            {
               "detail": "These are the searches we'll put you in front of: the exact phrases people type when they're ready to get a fence painted. Tell us anything to add or cut, and any suburbs you won't drive to.",
+              "doneLabel": "Approve",
               "hasEditableContent": true,
               "id": "bd-g3",
-              "notePlaceholder": "e.g. add \"emergency hot water\", drop anything about commercial jobs",
+              "notePlaceholder": "e.g. add \"pool fence painting\", drop anything about building new fences",
               "notePrompt": "Any keywords to add, or work you don't want to bid on?",
+              "pendingContentText": "Not ready yet. Jesse will message you when it's here to read. Leave this step open until then.",
               "status": "upcoming",
               "title": "Review & approve your Google Ads keywords"
             },
             {
               "detail": "We've drafted the landing page your Google ads will send visitors to. Read it through below and approve, or leave a note if you'd like anything changed before we build the page.",
+              "doneLabel": "Approve",
               "hasEditableContent": true,
               "id": "bd-g2",
               "notePrompt": "Any changes you'd like to the landing page copy?",
+              "pendingContentText": "Not ready yet. Jesse will message you when it's here to read. Leave this step open until then.",
               "status": "upcoming",
               "title": "Review & approve your Google Ads landing page copy"
             },
             {
+              "detail": "When you can't pick up, your AI receptionist answers, asks a few questions and passes the details to you. Read what it says below and approve, or tell us what to change.",
+              "doneLabel": "Approve",
+              "hasEditableContent": true,
+              "id": "frf-questions",
+              "notePrompt": "Anything it should ask, or never say?",
+              "pendingContentText": "Not ready yet. Jesse will message you when it's here to read. Leave this step open until then.",
+              "status": "upcoming",
+              "title": "Review what your AI receptionist says and asks"
+            },
+            {
+              "detail": "The texts and emails your CRM sends for you: the instant reply to a new enquiry, quote reminders and follow-ups, and the review request after a job. Read them below and approve, or leave a note with anything you'd say differently.",
+              "doneLabel": "Approve",
+              "hasEditableContent": true,
+              "id": "frf-messages",
+              "notePrompt": "Any changes you'd like to these messages?",
+              "pendingContentText": "Not ready yet. Jesse will message you when it's here to read. Leave this step open until then.",
+              "status": "upcoming",
+              "title": "Review your texts and emails"
+            },
+            {
               "detail": "Your quote landing page is the page your ads send people to. It's built for phones, and each keyword group gets its own version (someone searching Colorbond in Buderim sees Colorbond photos and \"Colorbond fence painting in Buderim\" up top). It's separate from your website. Open the preview below on your phone, then approve or tell us what to change.",
+              "doneLabel": "Approve",
               "hasEditableContent": true,
               "id": "frf-site",
               "notePrompt": "Anything you'd like changed on the page?",
+              "pendingContentText": "Not ready yet. Jesse will message you when it's here to read. Leave this step open until then.",
               "status": "upcoming",
               "title": "Review & approve your quote landing page"
             }
@@ -1236,7 +1336,7 @@
           "statusNotes": [
             "Your quote landing page is being built. No action needed from you yet.",
             "Your AI receptionist is being configured. No action needed from you yet.",
-            "Your CRM is being set up. You'll get a login once it's ready."
+            "We're finishing your CRM set-up. No action needed from you yet."
           ]
         },
         {
@@ -1247,13 +1347,16 @@
           "milestones": [
             {
               "detail": "A quick check that your CRM app and calendar are linked before we test.",
+              "doneLabel": "Done",
               "id": "ts-1",
               "status": "upcoming",
               "title": "Confirm your app & calendar are connected"
             },
             {
               "detail": "Fill in the quote form on your quote landing page, then call the number on it and let it ring out. We check each one lands in your CRM, sends the right text and email, gets answered by your AI receptionist, and counts in Google Ads.",
+              "doneLabel": "Done",
               "id": "frf-test",
+              "notePlaceholder": "e.g. form at 2pm, call at 2.10pm",
               "notePrompt": "When did you send them?",
               "status": "upcoming",
               "steps": [
@@ -1264,26 +1367,28 @@
               "title": "Send us a test enquiry"
             },
             {
-              "detail": "Your ads are built and waiting. Read them below. When you're happy, tick this and we switch them on.",
-              "doneLabel": "Go",
-              "hasEditableContent": true,
-              "id": "frf-go",
-              "notePrompt": "Anything to change before they go live?",
-              "status": "upcoming",
-              "title": "Check your ads and say go"
-            },
-            {
               "detail": "Try to stump it with different scenarios — this is how we make it better for you.",
+              "doneLabel": "Done",
               "id": "ts-2",
               "status": "upcoming",
               "title": "Test your AI receptionist live"
             },
             {
-              "bookingUrl": "https://calendar.google.com/calendar/appointments/schedules/AcZssZ1zFdYaXgf5lDqGZ8rLV9KPdB1nNec8ZbfcHcmXT7Bj51LstiAWeQvjG-26D1PxlPcvQ9-lxgdP",
-              "detail": "Testing looks good — time to lock in your go-live walkthrough. Pick a time that suits you below and we'll send a calendar invite with everything you need to join.",
+              "detail": "Your ads are built and waiting. Read them below. When you're happy, tick this. We switch them on at your go-live call.",
+              "doneLabel": "Go",
+              "hasEditableContent": true,
+              "id": "frf-go",
+              "notePrompt": "Anything to change before they go live?",
+              "pendingContentText": "Not ready yet. Jesse will message you when it's here to read. Leave this step open until then.",
+              "status": "upcoming",
+              "title": "Check your ads and say go"
+            },
+            {
+              "detail": "Testing looks good. Next is your go-live walkthrough: Jesse will message you to lock in a time.",
+              "doneLabel": "Done",
               "id": "ts-3",
               "status": "upcoming",
-              "title": "Book your Go-Live Call"
+              "title": "Your go-live call"
             }
           ],
           "name": "Testing",
@@ -1293,41 +1398,47 @@
           ]
         },
         {
-          "blurb": "Your system goes live — we'll walk your team through everything.",
+          "blurb": "Your ads go live, and we walk you through everything.",
           "dayEnd": 30,
           "dayStart": 30,
           "id": "go-live",
           "milestones": [
             {
-              "detail": "Your booking details are below — they're also in your calendar invite. We'll get your team confident using the live system before we finish.",
+              "detail": "Jesse will message you the time and the call link. We'll get you confident using the live system before we finish.",
+              "doneLabel": "Done",
               "hasEditableContent": true,
               "id": "gl-1",
+              "pendingContentText": "Jesse will put the call link here.",
               "status": "upcoming",
               "title": "Attend your Go-Live walkthrough call"
             },
             {
               "detail": "Calls, texts, missed-call handling — all in one app.",
+              "doneLabel": "Done",
               "id": "gl-2",
               "status": "upcoming",
               "title": "Learn your live system"
             },
             {
-              "detail": "Live call summaries, coaching notes, and real lead handling, demoed live.",
+              "detail": "Watch a real enquiry come in: the call summary, the instant text, and your AI receptionist picking up a missed call.",
+              "doneLabel": "Done",
               "id": "gl-3",
               "status": "upcoming",
               "title": "See your AI in action"
             },
             {
-              "detail": "How your team should use the app day-to-day, so nothing falls through the cracks.",
+              "detail": "How you'll use the app day to day, so no enquiry slips through.",
+              "doneLabel": "Done",
               "id": "gl-4",
               "status": "upcoming",
-              "title": "Set your team's usage standards"
+              "title": "Set how you'll use the app"
             },
             {
-              "detail": "Everything you need in one message: call recording, user manual, and support contact.",
+              "detail": "Jesse will message you the recording of your call and a short how-to. Any question, message Jesse.",
+              "doneLabel": "Done",
               "id": "gl-5",
               "status": "upcoming",
-              "title": "You're live — access your recording & support links"
+              "title": "You're live"
             }
           ],
           "name": "Go-Live",
@@ -1343,39 +1454,42 @@
           "id": "post-launch",
           "milestones": [
             {
-              "bookingUrl": "https://calendar.google.com/calendar/appointments/schedules/AcZssZ1zFdYaXgf5lDqGZ8rLV9KPdB1nNec8ZbfcHcmXT7Bj51LstiAWeQvjG-26D1PxlPcvQ9-lxgdP",
-              "detail": "A quick check-in to make sure everything's running smoothly. Pick a time that suits you below.",
+              "detail": "A quick check-in to make sure everything's running smoothly. Jesse will message you to lock in a time.",
+              "doneLabel": "Done",
               "id": "pl-1",
               "status": "upcoming",
-              "title": "Book your Week 1 check-in call"
+              "title": "Your week 1 check-in call"
             },
             {
-              "bookingUrl": "https://calendar.google.com/calendar/appointments/schedules/AcZssZ1zFdYaXgf5lDqGZ8rLV9KPdB1nNec8ZbfcHcmXT7Bj51LstiAWeQvjG-26D1PxlPcvQ9-lxgdP",
-              "detail": "Another check-in before we move to monthly calls. Pick a time that suits you below.",
+              "detail": "A second check-in. After this you get a report every Monday, and you can message Jesse any time. Jesse will message you to lock in a time.",
+              "doneLabel": "Done",
               "id": "pl-2",
               "status": "upcoming",
-              "title": "Book your Week 2 check-in call"
+              "title": "Your week 2 check-in call"
             },
             {
               "detail": "Open your CRM once a week. For each new enquiry, mark three things: a new customer or not, won or not, and the job value. About a minute. It keeps your weekly report true.",
+              "doneLabel": "Done",
               "id": "frf-leads",
+              "notePlaceholder": "e.g. one caller wanted a deck painted",
               "notePrompt": "Anything that didn't fit? (optional)",
               "status": "upcoming",
               "title": "Mark your leads every Monday"
             },
             {
-              "bookingUrl": "https://calendar.google.com/calendar/appointments/schedules/AcZssZ1zFdYaXgf5lDqGZ8rLV9KPdB1nNec8ZbfcHcmXT7Bj51LstiAWeQvjG-26D1PxlPcvQ9-lxgdP",
-              "detail": "A short call with the numbers: what the ads cost, the calls and forms they brought, and the jobs you won. Then we decide together what's next.",
+              "detail": "A short call with the numbers: what the ads cost, the calls and forms they brought, and the jobs you won. Then we decide together what's next. Jesse will message you to lock in a time.",
+              "doneLabel": "Done",
               "id": "frf-review",
               "status": "upcoming",
               "title": "Your day 90 review"
             },
             {
-              "detail": "We'd love to hear how it's going — this helps us and future clients like you.",
-              "embedNote": "Two minutes, means the world — written or video, whatever suits you.",
-              "embedTitle": "Leave your testimonial",
-              "embedUrl": "https://senja.io/p/tradeai/r/ssh63o",
+              "detail": "We'd love to hear how it's going. A couple of lines is plenty.",
+              "doneLabel": "Send",
               "id": "pl-3",
+              "notePlaceholder": "What was it like before, and what's changed?",
+              "notePrompt": "Your testimonial, in your own words",
+              "noteRequired": true,
               "status": "upcoming",
               "title": "Send us a testimonial"
             }
@@ -1389,124 +1503,127 @@
       ]
     },
     "renders": {
-      "all@day1": "cd21e76c422504b77fe9fb3e9d40785d5ec0f710394559a4fe45da009fb26870",
-      "all@day12": "cd21e76c422504b77fe9fb3e9d40785d5ec0f710394559a4fe45da009fb26870",
-      "all@day30": "cd21e76c422504b77fe9fb3e9d40785d5ec0f710394559a4fe45da009fb26870",
-      "alternate@day1": "0d4a745922acdf9cdb8061dfbd90c9c99eeda5af177304213cdf70ccf6875039",
-      "alternate@day12": "0d4a745922acdf9cdb8061dfbd90c9c99eeda5af177304213cdf70ccf6875039",
-      "alternate@day30": "0d4a745922acdf9cdb8061dfbd90c9c99eeda5af177304213cdf70ccf6875039",
-      "first-10@day1": "db241a15cc6de06fddf88f75ab78cb60834220c30dedfb7092f5bf1f750a9e83",
-      "first-10@day12": "db241a15cc6de06fddf88f75ab78cb60834220c30dedfb7092f5bf1f750a9e83",
-      "first-10@day30": "db241a15cc6de06fddf88f75ab78cb60834220c30dedfb7092f5bf1f750a9e83",
-      "first-11@day1": "acbbde639cbcd98467ccd7be3487fc27f09cf007df18aff9631040ae8428354f",
-      "first-11@day12": "acbbde639cbcd98467ccd7be3487fc27f09cf007df18aff9631040ae8428354f",
-      "first-11@day30": "acbbde639cbcd98467ccd7be3487fc27f09cf007df18aff9631040ae8428354f",
-      "first-12@day1": "0f49eaae145709dd7c993d419ad18e3fd75d41edd6ea3309b651bb1c1b615201",
-      "first-12@day12": "0f49eaae145709dd7c993d419ad18e3fd75d41edd6ea3309b651bb1c1b615201",
-      "first-12@day30": "0f49eaae145709dd7c993d419ad18e3fd75d41edd6ea3309b651bb1c1b615201",
-      "first-13@day1": "c114a11bb40acb76ac7e27dd73d9949ab6635db1057e57f34369de7c7e69a7af",
-      "first-13@day12": "c114a11bb40acb76ac7e27dd73d9949ab6635db1057e57f34369de7c7e69a7af",
-      "first-13@day30": "c114a11bb40acb76ac7e27dd73d9949ab6635db1057e57f34369de7c7e69a7af",
-      "first-14@day1": "7f7a3d5b872d733a0e32aa6a3988e52e3b261ee9324b0b13a528dee5f1af5681",
-      "first-14@day12": "7f7a3d5b872d733a0e32aa6a3988e52e3b261ee9324b0b13a528dee5f1af5681",
-      "first-14@day30": "7f7a3d5b872d733a0e32aa6a3988e52e3b261ee9324b0b13a528dee5f1af5681",
-      "first-15@day1": "4e6d60bf8a888189c8fe6f311e7e82209f6c80572bfc2c7e7bd61c1e15efe98e",
-      "first-15@day12": "4e6d60bf8a888189c8fe6f311e7e82209f6c80572bfc2c7e7bd61c1e15efe98e",
-      "first-15@day30": "4e6d60bf8a888189c8fe6f311e7e82209f6c80572bfc2c7e7bd61c1e15efe98e",
-      "first-16@day1": "3dc746df43d26e4bb3e5391e170e66976d81531e86716ee6dadf3dc41760a0ff",
-      "first-16@day12": "3dc746df43d26e4bb3e5391e170e66976d81531e86716ee6dadf3dc41760a0ff",
-      "first-16@day30": "3dc746df43d26e4bb3e5391e170e66976d81531e86716ee6dadf3dc41760a0ff",
-      "first-17@day1": "f939d1a3e7842070c7d24f80d6a5e543a7730dd7ebf6d7d6503fe49f11ea354a",
-      "first-17@day12": "f939d1a3e7842070c7d24f80d6a5e543a7730dd7ebf6d7d6503fe49f11ea354a",
-      "first-17@day30": "f939d1a3e7842070c7d24f80d6a5e543a7730dd7ebf6d7d6503fe49f11ea354a",
-      "first-18@day1": "e0f42b6863b9a5ff58a9fe7e7e63cbc080fd342ae50bd45ec18df6b2b0b46ca9",
-      "first-18@day12": "e0f42b6863b9a5ff58a9fe7e7e63cbc080fd342ae50bd45ec18df6b2b0b46ca9",
-      "first-18@day30": "e0f42b6863b9a5ff58a9fe7e7e63cbc080fd342ae50bd45ec18df6b2b0b46ca9",
-      "first-19@day1": "2e94ffa7da884502ea84f9217577ffdb42a7e8be4059a9e0990d03dd866df2ff",
-      "first-19@day12": "2e94ffa7da884502ea84f9217577ffdb42a7e8be4059a9e0990d03dd866df2ff",
-      "first-19@day30": "2e94ffa7da884502ea84f9217577ffdb42a7e8be4059a9e0990d03dd866df2ff",
-      "first-1@day1": "f6a45fba40f113c17300459d576fc22543c99afbe9c8466da2174a9e96042b87",
-      "first-1@day12": "f6a45fba40f113c17300459d576fc22543c99afbe9c8466da2174a9e96042b87",
-      "first-1@day30": "f6a45fba40f113c17300459d576fc22543c99afbe9c8466da2174a9e96042b87",
-      "first-20@day1": "4a6270959984d6939f80d37cd582bd69dd9711797b4dfaf51e96b499401bb37e",
-      "first-20@day12": "4a6270959984d6939f80d37cd582bd69dd9711797b4dfaf51e96b499401bb37e",
-      "first-20@day30": "4a6270959984d6939f80d37cd582bd69dd9711797b4dfaf51e96b499401bb37e",
-      "first-21@day1": "7d17f9d41197c331a21e5b8537c5c80e21ae11af84fc9f0694a13afdecbd7f70",
-      "first-21@day12": "7d17f9d41197c331a21e5b8537c5c80e21ae11af84fc9f0694a13afdecbd7f70",
-      "first-21@day30": "7d17f9d41197c331a21e5b8537c5c80e21ae11af84fc9f0694a13afdecbd7f70",
-      "first-22@day1": "fd913c55dcaa1e64abfad59ec9a3c5aedf908c0d719b952b9360b76515b96705",
-      "first-22@day12": "fd913c55dcaa1e64abfad59ec9a3c5aedf908c0d719b952b9360b76515b96705",
-      "first-22@day30": "fd913c55dcaa1e64abfad59ec9a3c5aedf908c0d719b952b9360b76515b96705",
-      "first-23@day1": "081cff670a6ca090687a3cff8d6f937066f84376f59017776604d93d026fb443",
-      "first-23@day12": "081cff670a6ca090687a3cff8d6f937066f84376f59017776604d93d026fb443",
-      "first-23@day30": "081cff670a6ca090687a3cff8d6f937066f84376f59017776604d93d026fb443",
-      "first-24@day1": "947c996b07cdc6a6677b18d88c10d1c4047936031eaf2964ef13045d4513a49e",
-      "first-24@day12": "947c996b07cdc6a6677b18d88c10d1c4047936031eaf2964ef13045d4513a49e",
-      "first-24@day30": "947c996b07cdc6a6677b18d88c10d1c4047936031eaf2964ef13045d4513a49e",
-      "first-25@day1": "014bc14a47ea1302e0f0e3dffd6a5eeafca277f546a6327be9195c32c068446f",
-      "first-25@day12": "014bc14a47ea1302e0f0e3dffd6a5eeafca277f546a6327be9195c32c068446f",
-      "first-25@day30": "014bc14a47ea1302e0f0e3dffd6a5eeafca277f546a6327be9195c32c068446f",
-      "first-26@day1": "d53641808ad0c0b0945f86308350989616566cb2c5d5be1285a8e80117e2aaf8",
-      "first-26@day12": "d53641808ad0c0b0945f86308350989616566cb2c5d5be1285a8e80117e2aaf8",
-      "first-26@day30": "d53641808ad0c0b0945f86308350989616566cb2c5d5be1285a8e80117e2aaf8",
-      "first-27@day1": "201e2c77d8f80de15ad26433db5867a4e1cbcbfae33eb9ec1ee29e86338f8dd3",
-      "first-27@day12": "201e2c77d8f80de15ad26433db5867a4e1cbcbfae33eb9ec1ee29e86338f8dd3",
-      "first-27@day30": "201e2c77d8f80de15ad26433db5867a4e1cbcbfae33eb9ec1ee29e86338f8dd3",
-      "first-28@day1": "b210736cc56f0b97cd0811d9c288cecd2c525998e071b697e7f32d29f9387a57",
-      "first-28@day12": "b210736cc56f0b97cd0811d9c288cecd2c525998e071b697e7f32d29f9387a57",
-      "first-28@day30": "b210736cc56f0b97cd0811d9c288cecd2c525998e071b697e7f32d29f9387a57",
-      "first-29@day1": "2afdf1ce2e8c0a160b7be1dbd5b137e44767bd85c95f4b2c92447b5d2bd27ebd",
-      "first-29@day12": "2afdf1ce2e8c0a160b7be1dbd5b137e44767bd85c95f4b2c92447b5d2bd27ebd",
-      "first-29@day30": "2afdf1ce2e8c0a160b7be1dbd5b137e44767bd85c95f4b2c92447b5d2bd27ebd",
-      "first-2@day1": "b90313bd23dfe1892df7870ab732da26843ed46ee7d1338d6aa5114d06d0ae00",
-      "first-2@day12": "b90313bd23dfe1892df7870ab732da26843ed46ee7d1338d6aa5114d06d0ae00",
-      "first-2@day30": "b90313bd23dfe1892df7870ab732da26843ed46ee7d1338d6aa5114d06d0ae00",
-      "first-30@day1": "7a526f2ac43558cfe5bed214d18849c556b1da6df883e6a7dd8496534a153de3",
-      "first-30@day12": "7a526f2ac43558cfe5bed214d18849c556b1da6df883e6a7dd8496534a153de3",
-      "first-30@day30": "7a526f2ac43558cfe5bed214d18849c556b1da6df883e6a7dd8496534a153de3",
-      "first-31@day1": "1245c62993d3c0f90873715187f004b8a970a68886b16134c7e459640889bc30",
-      "first-31@day12": "1245c62993d3c0f90873715187f004b8a970a68886b16134c7e459640889bc30",
-      "first-31@day30": "1245c62993d3c0f90873715187f004b8a970a68886b16134c7e459640889bc30",
-      "first-32@day1": "cd21e76c422504b77fe9fb3e9d40785d5ec0f710394559a4fe45da009fb26870",
-      "first-32@day12": "cd21e76c422504b77fe9fb3e9d40785d5ec0f710394559a4fe45da009fb26870",
-      "first-32@day30": "cd21e76c422504b77fe9fb3e9d40785d5ec0f710394559a4fe45da009fb26870",
-      "first-3@day1": "8fbf4047c76c994a9b6de54fd8c82df3d769b9625b1d52b5193f2addca72e6f7",
-      "first-3@day12": "8fbf4047c76c994a9b6de54fd8c82df3d769b9625b1d52b5193f2addca72e6f7",
-      "first-3@day30": "8fbf4047c76c994a9b6de54fd8c82df3d769b9625b1d52b5193f2addca72e6f7",
-      "first-4@day1": "83e198b68a58885d28add01cbe76276699718437f9746df57c01f324e8baf7a7",
-      "first-4@day12": "83e198b68a58885d28add01cbe76276699718437f9746df57c01f324e8baf7a7",
-      "first-4@day30": "83e198b68a58885d28add01cbe76276699718437f9746df57c01f324e8baf7a7",
-      "first-5@day1": "f5141ac07197d9288fc33aa623c5eb797ea4ee5e4fc9549c1365ab6411ad4229",
-      "first-5@day12": "f5141ac07197d9288fc33aa623c5eb797ea4ee5e4fc9549c1365ab6411ad4229",
-      "first-5@day30": "f5141ac07197d9288fc33aa623c5eb797ea4ee5e4fc9549c1365ab6411ad4229",
-      "first-6@day1": "b7d1e75267764a60c59323e93101572343b62c487adbd88ae4d3d41a05538697",
-      "first-6@day12": "b7d1e75267764a60c59323e93101572343b62c487adbd88ae4d3d41a05538697",
-      "first-6@day30": "b7d1e75267764a60c59323e93101572343b62c487adbd88ae4d3d41a05538697",
-      "first-7@day1": "b5553268683e25d91c7536b3ab45bb881ce18a22fc8f0b70283cfc19b2fcaeb3",
-      "first-7@day12": "b5553268683e25d91c7536b3ab45bb881ce18a22fc8f0b70283cfc19b2fcaeb3",
-      "first-7@day30": "b5553268683e25d91c7536b3ab45bb881ce18a22fc8f0b70283cfc19b2fcaeb3",
-      "first-8@day1": "460dc121f9407c2d8dc0759c1315cfb976758736e11e3c8689389f126a7edcb3",
-      "first-8@day12": "460dc121f9407c2d8dc0759c1315cfb976758736e11e3c8689389f126a7edcb3",
-      "first-8@day30": "460dc121f9407c2d8dc0759c1315cfb976758736e11e3c8689389f126a7edcb3",
-      "first-9@day1": "a91b9a00128b010005afe8e1d9b8754d9cf0df61e4c7e7ca748ffd59af5a2c7f",
-      "first-9@day12": "a91b9a00128b010005afe8e1d9b8754d9cf0df61e4c7e7ca748ffd59af5a2c7f",
-      "first-9@day30": "a91b9a00128b010005afe8e1d9b8754d9cf0df61e4c7e7ca748ffd59af5a2c7f",
-      "last@day1": "150c39d16344470ba08907799ae79e28dae9fea26a5831b6407e6aefd7ffbdc6",
-      "last@day12": "150c39d16344470ba08907799ae79e28dae9fea26a5831b6407e6aefd7ffbdc6",
-      "last@day30": "150c39d16344470ba08907799ae79e28dae9fea26a5831b6407e6aefd7ffbdc6",
-      "none@day1": "6c2c38d107fedaa77d87db44f30fe985e4ec862c730e273d9bec04506f739d12",
-      "none@day12": "6c2c38d107fedaa77d87db44f30fe985e4ec862c730e273d9bec04506f739d12",
-      "none@day30": "6c2c38d107fedaa77d87db44f30fe985e4ec862c730e273d9bec04506f739d12"
+      "all@day1": "2c4aeead73af7f087d82b0c800299f44b7ee556aee43479a0986ce0e2308762c",
+      "all@day12": "2c4aeead73af7f087d82b0c800299f44b7ee556aee43479a0986ce0e2308762c",
+      "all@day30": "2c4aeead73af7f087d82b0c800299f44b7ee556aee43479a0986ce0e2308762c",
+      "alternate@day1": "bfbb09348b00f6032d9d2ab9b060b3049204eeca0d0f3c344a5248a16f8b7b66",
+      "alternate@day12": "bfbb09348b00f6032d9d2ab9b060b3049204eeca0d0f3c344a5248a16f8b7b66",
+      "alternate@day30": "bfbb09348b00f6032d9d2ab9b060b3049204eeca0d0f3c344a5248a16f8b7b66",
+      "first-10@day1": "f1c4ee7ad3d304ddc410094c55eae59666ab32718467017d717deb8a3c59308d",
+      "first-10@day12": "f1c4ee7ad3d304ddc410094c55eae59666ab32718467017d717deb8a3c59308d",
+      "first-10@day30": "f1c4ee7ad3d304ddc410094c55eae59666ab32718467017d717deb8a3c59308d",
+      "first-11@day1": "071923083ee9a835248ee3dbc7d7c91329b8496001168a59e21173dc6b452647",
+      "first-11@day12": "071923083ee9a835248ee3dbc7d7c91329b8496001168a59e21173dc6b452647",
+      "first-11@day30": "071923083ee9a835248ee3dbc7d7c91329b8496001168a59e21173dc6b452647",
+      "first-12@day1": "a2b8190dd37b846bbeb4a4756a0e7553ab0bd1e5fc41c8b08ada0ee9961915a1",
+      "first-12@day12": "a2b8190dd37b846bbeb4a4756a0e7553ab0bd1e5fc41c8b08ada0ee9961915a1",
+      "first-12@day30": "a2b8190dd37b846bbeb4a4756a0e7553ab0bd1e5fc41c8b08ada0ee9961915a1",
+      "first-13@day1": "3c0d32c9c38912433d101cc8e0de3059a6f362604b994feffc320806e7e3dba5",
+      "first-13@day12": "3c0d32c9c38912433d101cc8e0de3059a6f362604b994feffc320806e7e3dba5",
+      "first-13@day30": "3c0d32c9c38912433d101cc8e0de3059a6f362604b994feffc320806e7e3dba5",
+      "first-14@day1": "4b7ab7537f6933cf6bcbe7159b10127686fbba1ad62ff95f8799f614663075b6",
+      "first-14@day12": "4b7ab7537f6933cf6bcbe7159b10127686fbba1ad62ff95f8799f614663075b6",
+      "first-14@day30": "4b7ab7537f6933cf6bcbe7159b10127686fbba1ad62ff95f8799f614663075b6",
+      "first-15@day1": "f31113b104b21a44b411f45095da8015b7e6cc4d50b9a8879e65bf9d512a69bf",
+      "first-15@day12": "f31113b104b21a44b411f45095da8015b7e6cc4d50b9a8879e65bf9d512a69bf",
+      "first-15@day30": "f31113b104b21a44b411f45095da8015b7e6cc4d50b9a8879e65bf9d512a69bf",
+      "first-16@day1": "ec42c7e273414a4dd45dcc0683740bc517484815497e3b328f35f501e895bf6e",
+      "first-16@day12": "ec42c7e273414a4dd45dcc0683740bc517484815497e3b328f35f501e895bf6e",
+      "first-16@day30": "ec42c7e273414a4dd45dcc0683740bc517484815497e3b328f35f501e895bf6e",
+      "first-17@day1": "58ca6be9654b5c31a4b1fb48b1e278d7e2a5ccc379ae3e1f0e0760db9521a6a0",
+      "first-17@day12": "58ca6be9654b5c31a4b1fb48b1e278d7e2a5ccc379ae3e1f0e0760db9521a6a0",
+      "first-17@day30": "58ca6be9654b5c31a4b1fb48b1e278d7e2a5ccc379ae3e1f0e0760db9521a6a0",
+      "first-18@day1": "b7481c114c847967abdd23f556682d1dde39aa8c26a90e3a7c8a00ed88bcb328",
+      "first-18@day12": "b7481c114c847967abdd23f556682d1dde39aa8c26a90e3a7c8a00ed88bcb328",
+      "first-18@day30": "b7481c114c847967abdd23f556682d1dde39aa8c26a90e3a7c8a00ed88bcb328",
+      "first-19@day1": "913c2a330862ee32bd6cdd2b3d3ce7818c16cf6aed73bdaf5551bf07abdb4df7",
+      "first-19@day12": "913c2a330862ee32bd6cdd2b3d3ce7818c16cf6aed73bdaf5551bf07abdb4df7",
+      "first-19@day30": "913c2a330862ee32bd6cdd2b3d3ce7818c16cf6aed73bdaf5551bf07abdb4df7",
+      "first-1@day1": "5dbe27ba8704e76aa5525515ec86e2005bc4207405e385e545b90f349e99127e",
+      "first-1@day12": "5dbe27ba8704e76aa5525515ec86e2005bc4207405e385e545b90f349e99127e",
+      "first-1@day30": "5dbe27ba8704e76aa5525515ec86e2005bc4207405e385e545b90f349e99127e",
+      "first-20@day1": "b1c1c823fa4de6184a21b11be9a0e962412205eecc049a4f4db7d7773afcf8f7",
+      "first-20@day12": "b1c1c823fa4de6184a21b11be9a0e962412205eecc049a4f4db7d7773afcf8f7",
+      "first-20@day30": "b1c1c823fa4de6184a21b11be9a0e962412205eecc049a4f4db7d7773afcf8f7",
+      "first-21@day1": "f5ec1674afcfa56847ceb43fcc62f8d7192c94211c0f1a44a42269efadcac6f1",
+      "first-21@day12": "f5ec1674afcfa56847ceb43fcc62f8d7192c94211c0f1a44a42269efadcac6f1",
+      "first-21@day30": "f5ec1674afcfa56847ceb43fcc62f8d7192c94211c0f1a44a42269efadcac6f1",
+      "first-22@day1": "52421d025fd342b60961d20ee7cda1e4fcb39fcf1176ac9fc9cceae42454feb1",
+      "first-22@day12": "52421d025fd342b60961d20ee7cda1e4fcb39fcf1176ac9fc9cceae42454feb1",
+      "first-22@day30": "52421d025fd342b60961d20ee7cda1e4fcb39fcf1176ac9fc9cceae42454feb1",
+      "first-23@day1": "bd2bbe3bc049b052e930530e8e7b8bbd8cf65b81c447cabcc5d5dab4936ab7da",
+      "first-23@day12": "bd2bbe3bc049b052e930530e8e7b8bbd8cf65b81c447cabcc5d5dab4936ab7da",
+      "first-23@day30": "bd2bbe3bc049b052e930530e8e7b8bbd8cf65b81c447cabcc5d5dab4936ab7da",
+      "first-24@day1": "59e7ecbfe40aad1ba28b606e67a1aabb9ea71f155ec7827786be5e768d9b6d6c",
+      "first-24@day12": "59e7ecbfe40aad1ba28b606e67a1aabb9ea71f155ec7827786be5e768d9b6d6c",
+      "first-24@day30": "59e7ecbfe40aad1ba28b606e67a1aabb9ea71f155ec7827786be5e768d9b6d6c",
+      "first-25@day1": "46cb9aa0bde49cf4d0816b93c1c0ee8ae11559e4ae6e1493fa0ad4195627c61f",
+      "first-25@day12": "46cb9aa0bde49cf4d0816b93c1c0ee8ae11559e4ae6e1493fa0ad4195627c61f",
+      "first-25@day30": "46cb9aa0bde49cf4d0816b93c1c0ee8ae11559e4ae6e1493fa0ad4195627c61f",
+      "first-26@day1": "7393d3b1c2231b56045e7e3dec73926f80a49adf19f042c2dc82a02b79e0d798",
+      "first-26@day12": "7393d3b1c2231b56045e7e3dec73926f80a49adf19f042c2dc82a02b79e0d798",
+      "first-26@day30": "7393d3b1c2231b56045e7e3dec73926f80a49adf19f042c2dc82a02b79e0d798",
+      "first-27@day1": "027622432554f8fc638d30ff46410a87dd18c4f4cc50b702b185925a6f9daf89",
+      "first-27@day12": "027622432554f8fc638d30ff46410a87dd18c4f4cc50b702b185925a6f9daf89",
+      "first-27@day30": "027622432554f8fc638d30ff46410a87dd18c4f4cc50b702b185925a6f9daf89",
+      "first-28@day1": "d7cc71ff0b416262a147d10725844d837b2ca92a6f89392573582fde9d43d806",
+      "first-28@day12": "d7cc71ff0b416262a147d10725844d837b2ca92a6f89392573582fde9d43d806",
+      "first-28@day30": "d7cc71ff0b416262a147d10725844d837b2ca92a6f89392573582fde9d43d806",
+      "first-29@day1": "4693b8ebeafa4bdabba900f8f266a0a17d5761351bc7552777a02da29bbb651d",
+      "first-29@day12": "4693b8ebeafa4bdabba900f8f266a0a17d5761351bc7552777a02da29bbb651d",
+      "first-29@day30": "4693b8ebeafa4bdabba900f8f266a0a17d5761351bc7552777a02da29bbb651d",
+      "first-2@day1": "6c77501d8424a8b5e2f589ebdfe257ac72f53cba75afe7933058ab12bd48a585",
+      "first-2@day12": "6c77501d8424a8b5e2f589ebdfe257ac72f53cba75afe7933058ab12bd48a585",
+      "first-2@day30": "6c77501d8424a8b5e2f589ebdfe257ac72f53cba75afe7933058ab12bd48a585",
+      "first-30@day1": "0d981460f57636d98a56af58c2f276245283d2b0f2bb64a90acb66a40f1001a1",
+      "first-30@day12": "0d981460f57636d98a56af58c2f276245283d2b0f2bb64a90acb66a40f1001a1",
+      "first-30@day30": "0d981460f57636d98a56af58c2f276245283d2b0f2bb64a90acb66a40f1001a1",
+      "first-31@day1": "2c4aeead73af7f087d82b0c800299f44b7ee556aee43479a0986ce0e2308762c",
+      "first-31@day12": "2c4aeead73af7f087d82b0c800299f44b7ee556aee43479a0986ce0e2308762c",
+      "first-31@day30": "2c4aeead73af7f087d82b0c800299f44b7ee556aee43479a0986ce0e2308762c",
+      "first-3@day1": "1a2d5cd37ba04f0240e2acc42c1ad114f47036efe30bff8d3641f7727c48cd73",
+      "first-3@day12": "1a2d5cd37ba04f0240e2acc42c1ad114f47036efe30bff8d3641f7727c48cd73",
+      "first-3@day30": "1a2d5cd37ba04f0240e2acc42c1ad114f47036efe30bff8d3641f7727c48cd73",
+      "first-4@day1": "910224cec728ab0f9351abb3278a45f27950c16319fd10c098954c956ec2cd29",
+      "first-4@day12": "910224cec728ab0f9351abb3278a45f27950c16319fd10c098954c956ec2cd29",
+      "first-4@day30": "910224cec728ab0f9351abb3278a45f27950c16319fd10c098954c956ec2cd29",
+      "first-5@day1": "e82613d44ea2c70bfa6b617634b8f338ccd4b2d1be10f3a147ccc4c1085d2ef8",
+      "first-5@day12": "e82613d44ea2c70bfa6b617634b8f338ccd4b2d1be10f3a147ccc4c1085d2ef8",
+      "first-5@day30": "e82613d44ea2c70bfa6b617634b8f338ccd4b2d1be10f3a147ccc4c1085d2ef8",
+      "first-6@day1": "bec58849d671a4d28db5384e62cd3bc88ba5c8e80fb751c175c6af4229dead47",
+      "first-6@day12": "bec58849d671a4d28db5384e62cd3bc88ba5c8e80fb751c175c6af4229dead47",
+      "first-6@day30": "bec58849d671a4d28db5384e62cd3bc88ba5c8e80fb751c175c6af4229dead47",
+      "first-7@day1": "1188ba1f15bcff12d3c2cd34dc61bd99a2596e8c67fdeb48e7ba0dbabb60e784",
+      "first-7@day12": "1188ba1f15bcff12d3c2cd34dc61bd99a2596e8c67fdeb48e7ba0dbabb60e784",
+      "first-7@day30": "1188ba1f15bcff12d3c2cd34dc61bd99a2596e8c67fdeb48e7ba0dbabb60e784",
+      "first-8@day1": "438cb093717379c98fdefde894ce839f4816c0b0eee10a0f4644c5a746150a8c",
+      "first-8@day12": "438cb093717379c98fdefde894ce839f4816c0b0eee10a0f4644c5a746150a8c",
+      "first-8@day30": "438cb093717379c98fdefde894ce839f4816c0b0eee10a0f4644c5a746150a8c",
+      "first-9@day1": "783c478c746ce6433679d19c86efae713665bfdefc76d1bef2a317a292b9e01c",
+      "first-9@day12": "783c478c746ce6433679d19c86efae713665bfdefc76d1bef2a317a292b9e01c",
+      "first-9@day30": "783c478c746ce6433679d19c86efae713665bfdefc76d1bef2a317a292b9e01c",
+      "last@day1": "0ed1ed9ed56bcbc0b6dea19829424fd81167e775de72f812d4885554f95f2b2e",
+      "last@day12": "0ed1ed9ed56bcbc0b6dea19829424fd81167e775de72f812d4885554f95f2b2e",
+      "last@day30": "0ed1ed9ed56bcbc0b6dea19829424fd81167e775de72f812d4885554f95f2b2e",
+      "none@day1": "6b183c217d6c15b4386c7e2f5f2111738664a12cb157848787d0b50837ff03da",
+      "none@day12": "6b183c217d6c15b4386c7e2f5f2111738664a12cb157848787d0b50837ff03da",
+      "none@day30": "6b183c217d6c15b4386c7e2f5f2111738664a12cb157848787d0b50837ff03da"
     },
     "stageCompletedBy": {
       "half": {
-        "bd-g1": null,
-        "bd-g2": null,
-        "bd-g3": null,
+        "bd-g2": "build",
+        "bd-g3": "build",
+        "frf-ads": "onboarding",
+        "frf-app": "onboarding",
+        "frf-bookmark": "onboarding",
+        "frf-customers": "onboarding",
+        "frf-form": "onboarding",
         "frf-gbp": "onboarding",
         "frf-go": null,
         "frf-leads": null,
+        "frf-messages": "build",
         "frf-photos": "onboarding",
+        "frf-questions": "build",
         "frf-review": null,
         "frf-site": "build",
         "frf-test": null,
@@ -1516,15 +1633,8 @@
         "gl-3": null,
         "gl-4": null,
         "gl-5": null,
-        "ob-0": "onboarding",
-        "ob-1": "onboarding",
         "ob-2": "onboarding",
-        "ob-3": "onboarding",
-        "ob-4": "onboarding",
-        "ob-5": "onboarding",
         "ob-6": "onboarding",
-        "ob-6c": "onboarding",
-        "ob-7": "onboarding",
         "ob-crm": "onboarding",
         "pl-1": null,
         "pl-2": null,
@@ -1534,13 +1644,19 @@
         "ts-3": null
       },
       "none": {
-        "bd-g1": null,
         "bd-g2": null,
         "bd-g3": null,
+        "frf-ads": null,
+        "frf-app": null,
+        "frf-bookmark": null,
+        "frf-customers": null,
+        "frf-form": null,
         "frf-gbp": null,
         "frf-go": null,
         "frf-leads": null,
+        "frf-messages": null,
         "frf-photos": null,
+        "frf-questions": null,
         "frf-review": null,
         "frf-site": null,
         "frf-test": null,
@@ -1550,15 +1666,8 @@
         "gl-3": null,
         "gl-4": null,
         "gl-5": null,
-        "ob-0": null,
-        "ob-1": null,
         "ob-2": null,
-        "ob-3": null,
-        "ob-4": null,
-        "ob-5": null,
         "ob-6": null,
-        "ob-6c": null,
-        "ob-7": null,
         "ob-crm": null,
         "pl-1": null,
         "pl-2": null,
@@ -1576,16 +1685,6 @@
       "testing": null
     },
     "steps": {
-      "bd-g1": {
-        "detail": "We connect your Google Ads account to our manager account so we can build and run your campaigns — no passwords needed. Share your Google Ads Customer ID below (you'll find it in the top-right corner of your Google Ads account) and we'll send the link request. Don't have a Google Ads account yet? Just tell us in the same box and we'll set one up with you.",
-        "interviewAudioBase": null,
-        "note": "Make the account with your own Google login and put your own card on it. Google bills you directly; we never hold your ad money.",
-        "showsBooking": false,
-        "showsImportant": true,
-        "showsLandingPreview": false,
-        "showsPlayground": false,
-        "showsVideo": false
-      },
       "bd-g2": {
         "detail": "We've drafted the landing page your Google ads will send visitors to. Read it through below and approve, or leave a note if you'd like anything changed before we build the page.",
         "interviewAudioBase": null,
@@ -1606,8 +1705,58 @@
         "showsPlayground": false,
         "showsVideo": false
       },
+      "frf-ads": {
+        "detail": "We connect your Google Ads account to our manager account so we can build and run your ads. No passwords needed. Put your Google Ads Customer ID below and we'll send the link request. No account yet? Say so in the same box.",
+        "interviewAudioBase": null,
+        "note": "No account yet? Don't make one on your own. We'll do it together on the kickoff call, under your own Google login. Google bills you directly for the ads; we never hold your ad money.",
+        "showsBooking": false,
+        "showsImportant": true,
+        "showsLandingPreview": false,
+        "showsPlayground": false,
+        "showsVideo": false
+      },
+      "frf-app": {
+        "detail": "LeadConnector is the phone app for your CRM. It tells you the moment a call or quote request comes in.",
+        "interviewAudioBase": null,
+        "note": null,
+        "showsBooking": false,
+        "showsImportant": false,
+        "showsLandingPreview": false,
+        "showsPlayground": false,
+        "showsVideo": false
+      },
+      "frf-bookmark": {
+        "detail": "This is where your to-do list lives. Save it so you can always get back here.",
+        "interviewAudioBase": null,
+        "note": null,
+        "showsBooking": false,
+        "showsImportant": false,
+        "showsLandingPreview": false,
+        "showsPlayground": false,
+        "showsVideo": false
+      },
+      "frf-customers": {
+        "detail": "A list of your past customers and old quotes from the last 12 months: name, phone or email, and the date if you have it. Your CRM uses it to tell a brand-new enquiry from someone you already know.",
+        "interviewAudioBase": null,
+        "note": null,
+        "showsBooking": false,
+        "showsImportant": false,
+        "showsLandingPreview": false,
+        "showsPlayground": false,
+        "showsVideo": false
+      },
+      "frf-form": {
+        "detail": "Your details, access and branding. About 15 minutes, best done in one sitting.",
+        "interviewAudioBase": null,
+        "note": null,
+        "showsBooking": false,
+        "showsImportant": false,
+        "showsLandingPreview": false,
+        "showsPlayground": false,
+        "showsVideo": false
+      },
       "frf-gbp": {
-        "detail": "We tidy your Business Profile (photos, services, service area, review link) and link it to your ads, so your stars and suburb show under every ad. You stay the owner.",
+        "detail": "We tidy your Business Profile (photos, services, service area, review link) and link it to your ads, so Google can show your location and reviews with them. You stay the owner.",
         "interviewAudioBase": null,
         "note": null,
         "showsBooking": false,
@@ -1617,7 +1766,7 @@
         "showsVideo": false
       },
       "frf-go": {
-        "detail": "Your ads are built and waiting. Read them below. When you're happy, tick this and we switch them on.",
+        "detail": "Your ads are built and waiting. Read them below. When you're happy, tick this. We switch them on at your go-live call.",
         "interviewAudioBase": null,
         "note": null,
         "showsBooking": false,
@@ -1636,6 +1785,16 @@
         "showsPlayground": false,
         "showsVideo": false
       },
+      "frf-messages": {
+        "detail": "The texts and emails your CRM sends for you: the instant reply to a new enquiry, quote reminders and follow-ups, and the review request after a job. Read them below and approve, or leave a note with anything you'd say differently.",
+        "interviewAudioBase": null,
+        "note": null,
+        "showsBooking": false,
+        "showsImportant": false,
+        "showsLandingPreview": false,
+        "showsPlayground": false,
+        "showsVideo": false
+      },
       "frf-photos": {
         "detail": "About 20 of your best jobs, before and after if you have them. They go on your quote landing page and your ads. Phone photos are fine.",
         "interviewAudioBase": null,
@@ -1646,11 +1805,21 @@
         "showsPlayground": false,
         "showsVideo": false
       },
-      "frf-review": {
-        "detail": "A short call with the numbers: what the ads cost, the calls and forms they brought, and the jobs you won. Then we decide together what's next.",
+      "frf-questions": {
+        "detail": "When you can't pick up, your AI receptionist answers, asks a few questions and passes the details to you. Read what it says below and approve, or tell us what to change.",
         "interviewAudioBase": null,
         "note": null,
-        "showsBooking": true,
+        "showsBooking": false,
+        "showsImportant": false,
+        "showsLandingPreview": false,
+        "showsPlayground": false,
+        "showsVideo": false
+      },
+      "frf-review": {
+        "detail": "A short call with the numbers: what the ads cost, the calls and forms they brought, and the jobs you won. Then we decide together what's next. Jesse will message you to lock in a time.",
+        "interviewAudioBase": null,
+        "note": null,
+        "showsBooking": false,
         "showsImportant": false,
         "showsLandingPreview": false,
         "showsPlayground": false,
@@ -1677,7 +1846,7 @@
         "showsVideo": false
       },
       "frf-tracking": {
-        "detail": "Tag Manager and Google Analytics (GA4) let us see every call and quote request from your ads, and which ones turned into jobs. We set both up with you on the kickoff call, under your own Google account, so you own them. You just need to be signed in.",
+        "detail": "Tag Manager and Google Analytics (GA4) let us see every call and quote request from your ads, and which ones turned into jobs. Nothing to do now: tap Done and keep going. We set both up with you on the kickoff call, under your own Google account, so you own them.",
         "interviewAudioBase": null,
         "note": null,
         "showsBooking": false,
@@ -1687,7 +1856,7 @@
         "showsVideo": false
       },
       "gl-1": {
-        "detail": "Your booking details are below — they're also in your calendar invite. We'll get your team confident using the live system before we finish.",
+        "detail": "Jesse will message you the time and the call link. We'll get you confident using the live system before we finish.",
         "interviewAudioBase": null,
         "note": null,
         "showsBooking": false,
@@ -1707,7 +1876,7 @@
         "showsVideo": false
       },
       "gl-3": {
-        "detail": "Live call summaries, coaching notes, and real lead handling, demoed live.",
+        "detail": "Watch a real enquiry come in: the call summary, the instant text, and your AI receptionist picking up a missed call.",
         "interviewAudioBase": null,
         "note": null,
         "showsBooking": false,
@@ -1717,7 +1886,7 @@
         "showsVideo": false
       },
       "gl-4": {
-        "detail": "How your team should use the app day-to-day, so nothing falls through the cracks.",
+        "detail": "How you'll use the app day to day, so no enquiry slips through.",
         "interviewAudioBase": null,
         "note": null,
         "showsBooking": false,
@@ -1727,27 +1896,7 @@
         "showsVideo": false
       },
       "gl-5": {
-        "detail": "Everything you need in one message: call recording, user manual, and support contact.",
-        "interviewAudioBase": null,
-        "note": null,
-        "showsBooking": false,
-        "showsImportant": false,
-        "showsLandingPreview": false,
-        "showsPlayground": false,
-        "showsVideo": false
-      },
-      "ob-0": {
-        "detail": "Tell us about your business in your own words. Answer out loud or type — about 5 minutes.",
-        "interviewAudioBase": "/portal/voice/interview-ob-0",
-        "note": null,
-        "showsBooking": false,
-        "showsImportant": false,
-        "showsLandingPreview": false,
-        "showsPlayground": false,
-        "showsVideo": false
-      },
-      "ob-1": {
-        "detail": "Your details, access and branding — about 15 minutes, best done in one sitting.",
+        "detail": "Jesse will message you the recording of your call and a short how-to. Any question, message Jesse.",
         "interviewAudioBase": null,
         "note": null,
         "showsBooking": false,
@@ -1757,37 +1906,7 @@
         "showsVideo": false
       },
       "ob-2": {
-        "detail": "A 30-minute call to get everything connected: your Google Ads, your Business Profile, Tag Manager and Google Analytics, all through this portal. Then we build in December and switch the ads on in January.",
-        "interviewAudioBase": null,
-        "note": null,
-        "showsBooking": true,
-        "showsImportant": false,
-        "showsLandingPreview": false,
-        "showsPlayground": false,
-        "showsVideo": false
-      },
-      "ob-3": {
-        "detail": "Our team has drafted the qualification questions your AI will ask incoming leads, based on how you'd train a new team member. Take a look below and approve, or leave a note if you'd like anything adjusted.",
-        "interviewAudioBase": null,
-        "note": null,
-        "showsBooking": false,
-        "showsImportant": false,
-        "showsLandingPreview": false,
-        "showsPlayground": false,
-        "showsVideo": false
-      },
-      "ob-4": {
-        "detail": "Get the LeadConnector app so you never miss a lead. Available for iOS and Android — search \"LeadConnector\" in your app store.",
-        "interviewAudioBase": null,
-        "note": null,
-        "showsBooking": false,
-        "showsImportant": false,
-        "showsLandingPreview": false,
-        "showsPlayground": false,
-        "showsVideo": true
-      },
-      "ob-5": {
-        "detail": "We've drafted the texts and emails your CRM sends for you: the instant reply to a new enquiry, what your AI receptionist says when you can't pick up, quote reminders and follow-ups, and the review request after a job. Read them below and approve, or leave a note with anything you'd say differently.",
+        "detail": "A 30-minute call to get everything connected: your Google Ads, your Business Profile, Tag Manager and Google Analytics, all through this portal. Jesse will message you to lock in a time. You don't have to wait for the call: tap Done and keep going with the next steps. Then we build, and your ads go live in mid January.",
         "interviewAudioBase": null,
         "note": null,
         "showsBooking": false,
@@ -1797,17 +1916,7 @@
         "showsVideo": false
       },
       "ob-6": {
-        "detail": "Connect your calendar so quote visits book straight into it, around the jobs you already have. Follow the step-by-step guide below.",
-        "interviewAudioBase": null,
-        "note": null,
-        "showsBooking": false,
-        "showsImportant": false,
-        "showsLandingPreview": false,
-        "showsPlayground": false,
-        "showsVideo": true
-      },
-      "ob-6c": {
-        "detail": "Go to Settings → Billing to connect your preferred payment mechanism for seamless transactions.",
+        "detail": "Connect your calendar so quote visits book straight into it, around the jobs you already have.",
         "interviewAudioBase": null,
         "note": null,
         "showsBooking": false,
@@ -1816,18 +1925,8 @@
         "showsPlayground": false,
         "showsVideo": false
       },
-      "ob-7": {
-        "detail": "A list of your past customers and old quotes from the last 12 months: name, phone or email, and the date if you have it. Your CRM uses it to tell a brand-new enquiry from someone you already know.",
-        "interviewAudioBase": null,
-        "note": null,
-        "showsBooking": false,
-        "showsImportant": false,
-        "showsLandingPreview": false,
-        "showsPlayground": false,
-        "showsVideo": false
-      },
       "ob-crm": {
-        "detail": "Before you can complete your Build-Phase action steps, you need to successfully log into your new CRM dashboard.",
+        "detail": "Your CRM is where every call and quote request lands. Log in once so it's ready to use.",
         "interviewAudioBase": null,
         "note": null,
         "showsBooking": false,
@@ -1837,27 +1936,27 @@
         "showsVideo": false
       },
       "pl-1": {
-        "detail": "A quick check-in to make sure everything's running smoothly. Pick a time that suits you below.",
+        "detail": "A quick check-in to make sure everything's running smoothly. Jesse will message you to lock in a time.",
         "interviewAudioBase": null,
         "note": null,
-        "showsBooking": true,
+        "showsBooking": false,
         "showsImportant": false,
         "showsLandingPreview": false,
         "showsPlayground": false,
         "showsVideo": false
       },
       "pl-2": {
-        "detail": "Another check-in before we move to monthly calls. Pick a time that suits you below.",
+        "detail": "A second check-in. After this you get a report every Monday, and you can message Jesse any time. Jesse will message you to lock in a time.",
         "interviewAudioBase": null,
         "note": null,
-        "showsBooking": true,
+        "showsBooking": false,
         "showsImportant": false,
         "showsLandingPreview": false,
         "showsPlayground": false,
         "showsVideo": false
       },
       "pl-3": {
-        "detail": "We'd love to hear how it's going — this helps us and future clients like you.",
+        "detail": "We'd love to hear how it's going. A couple of lines is plenty.",
         "interviewAudioBase": null,
         "note": null,
         "showsBooking": false,
@@ -1887,10 +1986,10 @@
         "showsVideo": false
       },
       "ts-3": {
-        "detail": "Testing looks good — time to lock in your go-live walkthrough. Pick a time that suits you below and we'll send a calendar invite with everything you need to join.",
+        "detail": "Testing looks good. Next is your go-live walkthrough: Jesse will message you to lock in a time.",
         "interviewAudioBase": null,
         "note": null,
-        "showsBooking": true,
+        "showsBooking": false,
         "showsImportant": false,
         "showsLandingPreview": false,
         "showsPlayground": false,
@@ -1901,29 +2000,28 @@
     "tabTitle": "Fence Refresh",
     "tagline": null,
     "totalDays": 30,
-    "totalMilestoneCount": 32,
+    "totalMilestoneCount": 31,
     "visibleIds": [
-      "ob-0",
-      "ob-1",
+      "frf-bookmark",
+      "frf-form",
       "ob-2",
-      "ob-3",
-      "ob-5",
-      "ob-4",
-      "ob-crm",
-      "ob-6",
-      "ob-6c",
-      "ob-7",
+      "frf-ads",
       "frf-gbp",
       "frf-photos",
+      "frf-customers",
       "frf-tracking",
-      "bd-g1",
+      "ob-crm",
+      "frf-app",
+      "ob-6",
       "bd-g3",
       "bd-g2",
+      "frf-questions",
+      "frf-messages",
       "frf-site",
       "ts-1",
       "frf-test",
-      "frf-go",
       "ts-2",
+      "frf-go",
       "ts-3",
       "gl-1",
       "gl-2",
@@ -1939,60 +2037,60 @@
     "wordmark": "Scale"
   },
   "ssr": {
-    "aurora|all|day1": "37800d2f422b98bbf53c8fa3d16b572b567792d8534ba1142f6ddc44e5685ba3",
-    "aurora|all|day30": "fa589d1045bba11e4f15ebbe51fc906b360f4b0c34f5fd856a60e6d7807bc989",
-    "aurora|half|day1": "cc0cc9febb7b9d3877c95c2b1bdc5873a9c9e767bbbed1a96b5b6b37c7f0ec35",
-    "aurora|half|day30": "5a67130543281cc28a201d43b5251b178ccfb80c254656c53fc60b07148ec0b3",
-    "aurora|none|day1": "7c9bc4937c5a78cd38ad4645689ce7365b6427641a3444449bd8e4e480774e37",
-    "aurora|none|day30": "77bebeafb26c750a016e36279fb590d58c3cae2e0aa187d89655e4aaa268be7d",
-    "calm|all|day1": "a9a502fd46cc0ee3628a8a47f9927b94efcf9085034044786c6d794560445e46",
-    "calm|all|day30": "774a96a05468895c3dfa4d7dc8658e1653c319276080c9420556dfa8405d1284",
-    "calm|half|day1": "d965cb1019e65cb54717077d3bfe3ed422a302ee9838bcd5085e2dc766d9cd79",
-    "calm|half|day30": "cfed3702c1187dcabc6e0397d2508e4d72adc3b13b863d5eae0418e4b7c84bc8",
-    "calm|none|day1": "2577fe36e8a7286c64e459c9880eb9c01da69929b37b2b2fc5a7b7df41e599e3",
-    "calm|none|day30": "9fd7e92e58cae95aaf6464567448498a291d3d658399d0005bd2f82f49b39736",
-    "cobalt|all|day1": "f909f836c5ad20b51d711e167a3cfebc0d142f28ac9add75f470548d0847a97f",
-    "cobalt|all|day30": "5b36185571cec3256f46a5763dff63d2950e0125eb61082634f70db579f65230",
-    "cobalt|half|day1": "2e1ab2522ca47029eee675cdef6243dc32ba2c08ab7e2ffdc0981ccbdc2f01a3",
-    "cobalt|half|day30": "09aadcd5c927428a90ac900e3153ef310e25012471f824996e6a1195ddddb625",
-    "cobalt|none|day1": "28938a1eb7fa6ec193abb0de974fdd5c2e747f0e2f37c256e6401c134acac339",
-    "cobalt|none|day30": "0c087f66817c26e9eaf8448415e41dd9e1deb7b6d698fa59a3d7bd3af3fc2aba",
-    "cool|all|day1": "1db1077506d6887ad5e438c6ac5d3bcc45e5bb0c27ad70bfce853e8231a619f2",
-    "cool|all|day30": "c45565d664e0015cb84d28d9ce362df5c9e215201facf72afa714ad16c5ce6db",
-    "cool|half|day1": "fb011899fcf125ddbf78dd5da7e1d254d339510cee984bf2aaa96066c99c5e97",
-    "cool|half|day30": "666591d8b341ee922cbcca506847017ba473d5f13f0a3f608fd007f4b55ae5f6",
-    "cool|none|day1": "45d02f229941ccdfce61c65fa2c53f073aae855f5399964f25761a1634bdc85f",
-    "cool|none|day30": "1b872caefee855e43aa6a5ef566df34c4a22264f4fe41d4eaa3f2b1797d08ad2",
-    "groveaurora|all|day1": "6e4272d0854e4425b7be71756c3635c778d173b804230c0f3346e5ca49fb3e7e",
-    "groveaurora|all|day30": "4224017c87a672cd33f5908ee78aefa3d7c3286630ff265e75c5d313824fd51b",
-    "groveaurora|half|day1": "3f31dfb1a56166b927f1269d5912262b5e74b9970d8454c7e51710aaa0b88ac4",
-    "groveaurora|half|day30": "a07bab5e6132f4de3116973f0308bbdd098ee5293fb15e6c10cbe12e11bcec1c",
-    "groveaurora|none|day1": "0511a9066be58903cc2bd65dba9cd57709050dcf5cf63b2163ac6188f0c306bd",
-    "groveaurora|none|day30": "083d13a1934f2182d47c77693f19a7480ac752fc750ca27338d3d31cd47b8928",
-    "grove|all|day1": "7761fd18e39114830c782f9dbb923561ed6f73d0135a03761fb6acdd46d91465",
-    "grove|all|day30": "64968ba8eec5b5633362f1f57be28af7bdd07dd62e42e2c8a1fd60f1b28643a7",
-    "grove|half|day1": "ca1958ede397008d4361a120a27800688e0d877870c38efd41dcb29b3c50aaf2",
-    "grove|half|day30": "22d02ee52826427ef6f8fa14800c194f1fa345fc54b121123967a86c31ca7e93",
-    "grove|none|day1": "baa4a9795c62f601294d49849e24fad43838fc9d655b6709ce8e095b56922373",
-    "grove|none|day30": "804696030f5fd712ec3b7f4205ccff5901ade320f7a28e9d7937c02a7a1d406d",
-    "handoff|all|day1": "e1dc63a322ad9c382c564f0495d68e9ac45f5141b9b4faf221f11941606a50e8",
-    "handoff|all|day30": "5c7efaad3f0b3d2355f60a8bd3389a0ad94014a7964a42806f26485fd1c3c758",
-    "handoff|half|day1": "00d8b99bba78800669efac5441ad5a5c3587754fb278a6da0655dfd4cafbf392",
-    "handoff|half|day30": "a283d79110406c14db90865521a59a33cbe91356d120051c589cb4e43d961b3c",
-    "handoff|none|day1": "411866f26c2e3d0fea5e7f475726c2591f06cb2883615b9682f16e334f882bcb",
-    "handoff|none|day30": "65db98284197b351cea79ab64933ab41b347dcc417c184aaf2f5460af8710e4f",
-    "neutral|all|day1": "bae5d4afa6aeb8fe07b4a67b82d8a8337e9145debe76e8eda9e922d3cfb7378c",
-    "neutral|all|day30": "ce8ad06dbf0d28ce6cce148f42f9f87a7a35877f9cd7e7cb32e960b0313ba780",
-    "neutral|half|day1": "10370f75f1d8b1c2dbc9a4ce4909087943ada9b26d8f36fac30cb67da5838d8e",
-    "neutral|half|day30": "c9c4d3cdd52ee67279ac148c061666828274aef7a87923a9839b5723ec57bf72",
-    "neutral|none|day1": "fb4e08c0acde0ceb310bd27c1b22d24951c74abd11f373eee1b97e6570e0396a",
-    "neutral|none|day30": "08c465890d35354af19fd1644cb19a2f2ba82d05a245318505a429fa57d9d75b",
-    "warm|all|day1": "130f071cc18eab21f9f97341919ed31b9bd5f72e4c40f4495c06a0726e01db54",
-    "warm|all|day30": "e1d512dae580ac0db847ffa2ff74400329f16f12ffe701c951af7604c3f5806d",
-    "warm|half|day1": "6c7185764d2f78ad6e829a2eeb7ab6b09aace7e9f7696df46df6bc5a4299485a",
-    "warm|half|day30": "25bc8ebdec5b899edde7bcab56d54d042634c688681d0a9a4f372011b598fec7",
-    "warm|none|day1": "14dbadbf089c750847a3dd2dc9fc7b2c68e4b25506a44b167a38bd2eaf5a8f73",
-    "warm|none|day30": "c6a9920d1eae4ca06d54de50d31c1784c456fb3cf3f7ebcc43a6775d3e62ee48"
+    "aurora|all|day1": "07499330080b8d0480cf8741f61db5854b2e6490dc579fbc37e61e361ca89ade",
+    "aurora|all|day30": "1e35850b33a4b522e9439d2d49c3ba858aae05d8d132cd2453a5d00683756100",
+    "aurora|half|day1": "e02c4eeb4b20bf5d782255cf65d5d27322aa6b56a97c041efbdcbdcf609d1863",
+    "aurora|half|day30": "c642e05c1cb3ed96ba85604cfa75e9e30556fc4ac2add33f9a30010b5070aee3",
+    "aurora|none|day1": "06031e60403586a6bf16e3136ad57a3e91660d61b2daee6a412cd39ebc4b7b96",
+    "aurora|none|day30": "14bf2e4bb1793954a7e2254cb74d9b81e46885d64c8387330ae67f5f6a080ae0",
+    "calm|all|day1": "727c2409d5f340211ea795f89be82037f1be5904a226283cbf83a5ffc0d301b3",
+    "calm|all|day30": "c87f51b355caad1b309e94a67dd98465457c48e8dd0b91f766c0ece68d6cf1c6",
+    "calm|half|day1": "c71a0e50cb0e5e5cec4a04431e03398d28ea3cc1aded2e534d35e0d561a33fa3",
+    "calm|half|day30": "ea2f703e2c803aa0ecda7c3ccfa5c445fdbc28591cc7f35fe3dbdf4745d1cbe1",
+    "calm|none|day1": "32cbd9936b777512236c528d3b40a002fc6ab703092e03fadd0471d8bab75b6c",
+    "calm|none|day30": "49fa81ceb3fde6a1695e0a920c661c7c1ce65178d7c785c5162d0fd80301417b",
+    "cobalt|all|day1": "a74eaebe8cf87d427b2fce54c3b256d70d928920046fa5706bfa343401f69b1e",
+    "cobalt|all|day30": "8eea068018c0e95fb51c8be56192d0a8055bbde351fcb6e12ee9d2bc076ae85c",
+    "cobalt|half|day1": "80d7f84e4d24da7663929caa1a082fe2a75b0d1286899ce7e6559fabf9cf0c24",
+    "cobalt|half|day30": "583f0d626e3335c32bebef1b80258c72ea1e522288a8b9fe584171bbc34cf88e",
+    "cobalt|none|day1": "3a7acdd504018ba4426fa2fb4b7d893f01e79bb8b175ea057ee1dd67f7e4e17d",
+    "cobalt|none|day30": "1bed879f121ebe9693bd948842f3f6bda79cefa5945018d60a37ac56f9393b94",
+    "cool|all|day1": "31d12d4ec5f9b1f2339c4fe8b45c5590d03cdbe2bd3186ebab6e21a456e499c5",
+    "cool|all|day30": "31d12d4ec5f9b1f2339c4fe8b45c5590d03cdbe2bd3186ebab6e21a456e499c5",
+    "cool|half|day1": "bff38d3f227b9035ef6b981498647da8c308dfd82824917e0285fa6ac48389f7",
+    "cool|half|day30": "bff38d3f227b9035ef6b981498647da8c308dfd82824917e0285fa6ac48389f7",
+    "cool|none|day1": "cb9c720a9caba3e5f7d3b0b3e30fc8d84424044df433632ec45819f26413b2a9",
+    "cool|none|day30": "cb9c720a9caba3e5f7d3b0b3e30fc8d84424044df433632ec45819f26413b2a9",
+    "groveaurora|all|day1": "a7cec58aaae3e55a6e1ba4e2ea283f3c7285330361507233319df8c57fcc92e7",
+    "groveaurora|all|day30": "a7cec58aaae3e55a6e1ba4e2ea283f3c7285330361507233319df8c57fcc92e7",
+    "groveaurora|half|day1": "a2ba7574567ab4265a00535ac554a4ad5d4f579600833b04d147913e05049e30",
+    "groveaurora|half|day30": "a2ba7574567ab4265a00535ac554a4ad5d4f579600833b04d147913e05049e30",
+    "groveaurora|none|day1": "dd7ec1737862de18106211edb2c4941b04556a58c75ec5257971e0b0bd112948",
+    "groveaurora|none|day30": "dd7ec1737862de18106211edb2c4941b04556a58c75ec5257971e0b0bd112948",
+    "grove|all|day1": "5a31ded9c6790c540c9d7a87b35efc7d4f51fc900aaf3c9339b9eab1233cd12d",
+    "grove|all|day30": "5a31ded9c6790c540c9d7a87b35efc7d4f51fc900aaf3c9339b9eab1233cd12d",
+    "grove|half|day1": "3429c76e92e76ea3f6096b8de100f36c12b6476604a4594ed5bfda3f6ec25dfd",
+    "grove|half|day30": "3429c76e92e76ea3f6096b8de100f36c12b6476604a4594ed5bfda3f6ec25dfd",
+    "grove|none|day1": "5d900a79ea5047bf71e8141e980c4dae76553dde0df81e71ddf80cd088234c4a",
+    "grove|none|day30": "5d900a79ea5047bf71e8141e980c4dae76553dde0df81e71ddf80cd088234c4a",
+    "handoff|all|day1": "6f26c138817be6b91c2391463b94411fd982b6516e1cf25b0d70ae457e7b77cf",
+    "handoff|all|day30": "8043a5bd93191993ddb8345371409f5a16f90fc2629afbc7dc903640b95d1f32",
+    "handoff|half|day1": "792c71a27276ffe264087a6b60431c48aa8091c32cf455e122d9fef5d0f2d85b",
+    "handoff|half|day30": "20149a76b90e3f7dfd7dcaca4064e3930e05bdc899d8a98022d4f7437950573d",
+    "handoff|none|day1": "be5702999179bd7207b56720bee06c156cb666d1e11977cc676f86aae5932834",
+    "handoff|none|day30": "e40a587c880d8b70d9b008315994dbbd9ae04608624013e8975e69c78d33065e",
+    "neutral|all|day1": "58cb56fee62d5edd39fbf7cd7ee0ce2499509c013d7926cd01268bf62891d30e",
+    "neutral|all|day30": "58cb56fee62d5edd39fbf7cd7ee0ce2499509c013d7926cd01268bf62891d30e",
+    "neutral|half|day1": "5e25470e4b0ea8eab7bd48910675aa1c63ddbf7b317f79f5aa936439e5e764c7",
+    "neutral|half|day30": "5e25470e4b0ea8eab7bd48910675aa1c63ddbf7b317f79f5aa936439e5e764c7",
+    "neutral|none|day1": "1c4003dfb80da64f6f8d8e12e1c25b839e6367dec02e09027dd948aa6d1dad71",
+    "neutral|none|day30": "1c4003dfb80da64f6f8d8e12e1c25b839e6367dec02e09027dd948aa6d1dad71",
+    "warm|all|day1": "223e242934639ea6750e0ad1a9527150fa7ae16b50651344e04d0b4d76673949",
+    "warm|all|day30": "223e242934639ea6750e0ad1a9527150fa7ae16b50651344e04d0b4d76673949",
+    "warm|half|day1": "dcba02529d3a2f5ec9c6e4581abe516ca56c77c2248658bb6c3393c61c98aea1",
+    "warm|half|day30": "dcba02529d3a2f5ec9c6e4581abe516ca56c77c2248658bb6c3393c61c98aea1",
+    "warm|none|day1": "068d3e749d518bc7e8b27dd96da411210041c7bdc81aac34e0638f6235fb633c",
+    "warm|none|day30": "068d3e749d518bc7e8b27dd96da411210041c7bdc81aac34e0638f6235fb633c"
   },
   "welcome": {
     "aurora": "604051f38bb78a6f5f711b517cb91716832935928a119a9858dc86c72b54056d",

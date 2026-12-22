@@ -163,6 +163,7 @@ export function createRegistry(products: readonly Product[]) {
     };
     if (features.assistant) journey.assistant = true;
     if (features.comms) journey.comms = true;
+    if (features.hideDayCount) journey.hideDayCount = true;
     if (features.approvalSteps?.length) journey.approvalSteps = features.approvalSteps.filter((id) => visible.has(id));
     if (features.people?.length) journey.people = features.people;
     if (features.appIcon) journey.appIcon = features.appIcon;
