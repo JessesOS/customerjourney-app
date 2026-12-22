@@ -59,13 +59,20 @@ export const fenceRefreshAddedSteps: { stage: StageId; after?: string; step: Cli
     after: "ob-2",
     step: {
       id: "frf-ads",
-      title: "Link your Google Ads account to ours",
-      detail: "We connect your Google Ads account to our manager account so we can build and run your ads. No passwords needed. Put your Google Ads Customer ID below and we'll send the link request. No account yet? Say so in the same box.",
-      notePrompt: "Your Google Ads Customer ID",
-      notePlaceholder: "e.g. 123-456-7890, from the top-right of your Google Ads account",
+      // Jesse's wording, 22 Dec 2026: no manager account, so Aaron invites him straight in.
+      title: "Invite us to your Google Ads account",
+      detail: "This lets us build and run your ads. You keep ownership of the account, and there are no passwords to share.",
+      steps: [
+        "Sign in to Google Ads on a computer. Click Admin, then Access and security.",
+        "On the Users tab, click the plus button.",
+        `Type ${INVITE}, choose Admin, and send the invitation.`,
+        "Put your Google Ads account number in the box below. It's at the top right of Google Ads.",
+      ],
+      notePrompt: "Your Google Ads account number",
+      notePlaceholder: "e.g. 123-456-7890",
       noteRequired: true,
-      doneLabel: "Send",
-      important: "After we send the request, Google will email you to approve it. Keep an eye on your inbox and click Accept. No email? In Google Ads, click Admin, then Access and security, then Managers, and click Accept next to our request. We can't start building until it's approved.",
+      doneLabel: "Done",
+      important: "Can't find it, or no account yet? Say so in the box and we'll sort it out together on the kickoff call.",
     },
   },
   {

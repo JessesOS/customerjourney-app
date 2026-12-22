@@ -556,3 +556,9 @@ runs past the card on a phone (`ClientPortalExperience.tsx`).
 One form question added ("Where do you want your ads to show?", required) and two team-task wordings. Aaron King was added on prod the same
 day by Jesse (start 22 Dec), board started on .6 (71 tasks). Previous b63ffb92; bookmark `0000027e-00000000-00005149-13db32ae0b61e65170fc15cb1cc64b67`;
 rollback `npx wrangler rollback b63ffb92-90fb-46fd-913a-0c79074fd022 --name scale-onboarding-portal`.
+
+## 2026-12-22: Fence Refresh 2026-12-22.10 (prod b011b5e0, Jesse approved the wording and the deploy)
+
+`frf-ads` is now "Invite us to your Google Ads account": Aaron invites jesse@allconvos.ai as an Admin user, because Jesse has no manager account.
+Team tasks scl-132 and scl-309 changed to match, in the product and on Aaron's live board (2 rows in `team_tasks`). Previous 3ed2677f;
+bookmark `00000280-00000000-00005149-003c964a947fc58f0064325bc631911e`; rollback `npx wrangler rollback 3ed2677f-557f-460f-a57c-a0f435134a4a --name scale-onboarding-portal`.

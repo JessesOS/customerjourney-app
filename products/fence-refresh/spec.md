@@ -56,7 +56,7 @@ clicks. For every brand-new job the ads bring in, Aaron pays Jesse a small thank
 ## 4. Who owns what
 - **Aaron owns** his Google Ads account, his Google Business Profile, his domain (fencerefresh.au), his phone
   number, every ad, keyword and result, and the leads.
-- **Jesse gets access**, not ownership: Aaron adds Jesse's agency manager account to his Google Ads, and Jesse as a
+- **Jesse gets access**, not ownership: Aaron invites jesse@allconvos.ai as an Admin user on his Google Ads (Jesse has no manager account, 22 Dec 2026), and Jesse as a
   manager on the Business Profile. Aaron can remove access any time.
 - **The landing page:** Jesse builds and hosts it during the trial on Aaron's domain (e.g. a quote page).
   Proposed: if Aaron goes on to a paid plan, it's his. If the trial ends and he doesn't, it stays up until the trial
@@ -115,7 +115,7 @@ What "that" is, from the same conversation (plan page https://fencerefresh-trial
 - A$20 a day (no "card" wording to Aaron). A$250 + GST per brand-new job (later the same day: the tiers in section 1), but no charge if there were no leads, or if the jobs didn't leave Aaron ahead once the ad spend is covered.
 - Search ads only, exact and phrase match, max CPC about A$6 to A$8, his suburbs only, keyword review then weekly optimisation, Business Profile linked, switch to leads after 15 to 30.
 
-## Portal audit, 22 Dec 2026 (version 2026-12-22.9; Jesse, 22 Dec: "you can make all the fixes")
+## Portal audit, 22 Dec 2026 (version 2026-12-22.10; Jesse, 22 Dec: "you can make all the fixes")
 
 Jesse: "make sure Aaron's portal is good to go ... double check, triple check everything."
 - The form no longer carries Scale's 12-month program terms (`frf-form` replaces `ob-1`).
