@@ -543,10 +543,10 @@ Product `fence-refresh` (`products/fence-refresh/`): Scale's Google journey (ads
 - **Prod 2026-12-11: d5533722** (version 2026-12-11.3, commit e1376e7; previous 5e00c14d; D1 bookmark 00000270-00000000-0000513e-4e3ddd428560b072c41b7c841c07a9b5; rollback `npx wrangler rollback 5e00c14d-9734-472a-aab3-46a75f0b5d2b --name scale-onboarding-portal`). Staging 9ad72f2f. No migration.
 - Still to do (Jesse): add Aaron in prod admin (start date = kickoff), send the link, Start board; set up GoHighLevel; a new Google booking page for him.
 
-## 2026-12-22: Fence Refresh 2026-12-22.6 (staging ef8f7b6c, NOT on prod)
+## 2026-12-22: Fence Refresh 2026-12-22.6 (prod b63ffb92, Jesse: "Yes, deploy")
 
 Full audit of Aaron's portal: 6 checking agents, then every step opened at phone size. Details in `products/fence-refresh/spec.md`.
 Matched to Tiny ROR and AT Network: no voice interview, `groveaurora` look, bookmark first. New opt-in feature `hideDayCount`
-(Fence Refresh only; every other client type's fixture is unchanged). Prod was still d5533722 (2026-12-11.3), with no fence-refresh client on it.
+(Fence Refresh only; every other client type's fixture is unchanged). Rollback: d5533722 (2026-12-11.3). No fence-refresh client on prod at deploy time.
 Shared by all portals, not changed, needs Jesse's OK: the page doesn't scroll to the top between steps, and "Approve & continue"
 runs past the card on a phone (`ClientPortalExperience.tsx`).
