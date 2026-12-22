@@ -640,9 +640,17 @@
           "description": "This helps us shape the assistant, ads, follow-up, and conversion strategy.",
           "fields": [
             {
+              "helper": "Tell us the suburb you start from, how far you'll drive in km, and anywhere you won't go. Your ads only show in this area. Do you want north Brisbane jobs too, or just the Sunshine Coast?",
+              "id": "service_area",
+              "label": "What area do you want to cover?",
+              "placeholder": "e.g. from Maroochydore, up to 40 km. Noosa down to Caloundra. Not Gympie.",
+              "required": true,
+              "type": "textarea"
+            },
+            {
               "id": "wanted_jobs",
-              "label": "Which jobs do you most want more of, and in which suburbs?",
-              "placeholder": "e.g. Colorbond fences around Buderim and Maroochydore",
+              "label": "Which jobs do you most want more of?",
+              "placeholder": "e.g. Colorbond fences, timber fence restoration",
               "type": "textarea"
             },
             {
