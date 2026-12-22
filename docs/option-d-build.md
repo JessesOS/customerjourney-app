@@ -562,3 +562,10 @@ rollback `npx wrangler rollback b63ffb92-90fb-46fd-913a-0c79074fd022 --name scal
 `frf-ads` is now "Invite us to your Google Ads account": Aaron invites jesse@allconvos.ai as an Admin user, because Jesse has no manager account.
 Team tasks scl-132 and scl-309 changed to match, in the product and on Aaron's live board (2 rows in `team_tasks`). Previous 3ed2677f;
 bookmark `00000280-00000000-00005149-003c964a947fc58f0064325bc631911e`; rollback `npx wrangler rollback 3ed2677f-557f-460f-a57c-a0f435134a4a --name scale-onboarding-portal`.
+
+## 2026-12-22: Fence Refresh 2026-12-22.11 (prod 183459ef, Jesse approved the wording and the deploy)
+
+`frf-ads` is back to the .9 link request, because Jesse now has a manager account (Cat Reflexes, 274-081-1593, under jesse@allconvos.ai).
+One line added: "Already sent it to Jesse by email? Just pop it in again here." Tasks scl-132 (now with the manager account in its note) and
+scl-309 put back too, in the product and on Aaron's live board (2 rows). Previous b011b5e0; bookmark
+`00000283-00000000-00005149-d06130b4f3a7367a30a19938877a2c91`; rollback `npx wrangler rollback b011b5e0-7f16-48ed-9a31-3803dc8c9994 --name scale-onboarding-portal`.

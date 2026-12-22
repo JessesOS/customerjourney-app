@@ -6,7 +6,7 @@
 
 | | |
 |---|---|
-| Version | `2026-12-22.10` |
+| Version | `2026-12-22.11` |
 | Status | live: new clients start on it |
 | Journey | 30 days to go-live |
 | Client steps | 32 (2 client only, 1 hidden in the portal) |
@@ -149,23 +149,23 @@ Ads live mid January, then a 90-day trial from that day. No program or software 
 
 </details>
 
-### `frf-ads` Invite us to your Google Ads account
+### `frf-ads` Link your Google Ads account to ours
 
-> This lets us build and run your ads. You keep ownership of the account, and there are no passwords to share.
+> We connect your Google Ads account to our manager account so we can build and run your ads. No passwords needed. Put your Google Ads Customer ID below and we'll send the link request. No account yet? Say so in the same box. Already sent it to Jesse by email? Just pop it in again here.
 
-Portal: note (required) · 4 numbered steps · "Important" box
+Portal: note (required) · "Important" box
 
 | Team task | Role | Due | Priority | After |
 |---|---|---|---|---|
-| `scl-309` Chase Aaron to invite jesse@allconvos.ai to his Google Ads account | Jesse Allan | Days 1-3 | high |  |
-| `scl-132` Accept Aaron's Google Ads invite in the jesse@allconvos.ai inbox, then check you can open his account | Jesse Allan | Days 1-3 | high |  |
+| `scl-309` Chase Aaron for his Google Ads Customer ID, then to accept the link request | Jesse Allan | Days 1-3 | high |  |
+| `scl-132` Send the link request from the allconvos.ai manager account, then WhatsApp Aaron to accept it | Jesse Allan | Days 1-3 | high |  |
 | `frf-t20` Check Google's promo credit for new accounts on the day the account opens _(team stage: build)_ | Jesse Allan | Days 3-5 | normal |  |
 
 <details><summary>Guidance for the team (2 tasks)</summary>
 
-**`scl-132` Accept Aaron's Google Ads invite in the jesse@allconvos.ai inbox, then check you can open his account**
+**`scl-132` Send the link request from the allconvos.ai manager account, then WhatsApp Aaron to accept it**
 
-His account number is in his frf-ads step. The account stays his.
+Use the Customer ID in his frf-ads step. The account stays his: never create one from the manager account. Manager account: Cat Reflexes, 274-081-1593 (sign in as jesse@allconvos.ai).
 
 **`frf-t20` Check Google's promo credit for new accounts on the day the account opens**
 

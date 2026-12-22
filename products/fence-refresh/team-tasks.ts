@@ -36,10 +36,10 @@ export const changedTasks: Record<string, Partial<Omit<TeamTask, "id">>> = {
   "scl-041": { step: "frf-customers", title: "Chase Aaron for his list of past customers and old quotes" },
   "scl-047": { step: "frf-gbp", title: "Chase Aaron to add you as a manager on his Google Business Profile" },
   "scl-048": { step: "frf-form", title: "Chase Aaron for domain (fencerefresh.au) access, for the quote page address" },
-  "scl-309": { step: "frf-ads", stage: "onboarding", due: "Days 1-3", title: "Chase Aaron to invite jesse@allconvos.ai to his Google Ads account" },
+  "scl-309": { step: "frf-ads", stage: "onboarding", due: "Days 1-3", title: "Chase Aaron for his Google Ads Customer ID, then to accept the link request" },
   "scl-132": {
-    step: "frf-ads", stage: "onboarding", due: "Days 1-3", title: "Accept Aaron's Google Ads invite in the jesse@allconvos.ai inbox, then check you can open his account",
-    notes: "His account number is in his frf-ads step. The account stays his.",
+    step: "frf-ads", stage: "onboarding", due: "Days 1-3", title: "Send the link request from the allconvos.ai manager account, then WhatsApp Aaron to accept it",
+    notes: "Use the Customer ID in his frf-ads step. The account stays his: never create one from the manager account. Manager account: Cat Reflexes, 274-081-1593 (sign in as jesse@allconvos.ai).",
   },
   "scl-144": { due: "Days 3-10", title: "Write the keyword list, paste it into Aaron's bd-g3 step, then message him", notes: "First draft ready to paste: products/fence-refresh/keywords-step.md (from the two lists he emailed on 13 Dec 2026)." },
   "scl-211": { title: "Weekly update to Aaron during the build (WhatsApp or a call)" },

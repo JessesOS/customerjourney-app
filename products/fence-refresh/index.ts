@@ -63,7 +63,7 @@ const taskChanges = Object.fromEntries(
 export const fenceRefresh = defineCustomProduct({
   id: "fence-refresh",
   name: "Fence Refresh (Aaron King)",
-  version: "2026-12-22.10",
+  version: "2026-12-22.11",
   status: "live",
   clientType: "fence-refresh",
   label: "Fence Refresh",
