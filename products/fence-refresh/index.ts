@@ -63,7 +63,7 @@ const taskChanges = Object.fromEntries(
 export const fenceRefresh = defineCustomProduct({
   id: "fence-refresh",
   name: "Fence Refresh (Aaron King)",
-  version: "2026-12-22.8",
+  version: "2026-12-22.9",
   status: "live",
   clientType: "fence-refresh",
   label: "Fence Refresh",
@@ -74,15 +74,15 @@ export const fenceRefresh = defineCustomProduct({
   stages: {
     onboarding: {
       dayStart: 1, dayEnd: 3,
-      statusNotes: ["Your timeline: a kickoff call in early January, then your ads go live in mid January. You can get a head start on these steps any time over the break.", "Stuck on a step, or reached the end of Onboarding? That's fine. Message Jesse and we'll take it from there."],
+      statusNotes: ["Your timeline: a kickoff call in early January, then your ads go live in mid January. You can get a head start on these steps any time over the break."],
     },
     build: {
       dayStart: 3, dayEnd: 26,
       blurb: "We're building your ads, your quote landing page, your tracking and your CRM. A few approvals needed along the way.",
       statusNotes: [
-        "Don't worry too much about this part. Jesse is working on the build over the break: your ads, your quote landing page, your AI receptionist and your CRM.",
-        "Nothing needed from you until Jesse messages you. Then there are a few things to read and approve.",
-        "The days shown are the longer side. We're aiming to launch in mid January.",
+        "Your quote landing page is being built. No action needed from you yet.",
+        "Your AI receptionist is being configured. No action needed from you yet.",
+        "We're finishing your CRM set-up. No action needed from you yet.",
       ],
     },
     testing: {

@@ -640,10 +640,10 @@
           "description": "This helps us shape the assistant, ads, follow-up, and conversion strategy.",
           "fields": [
             {
-              "helper": "Tell us the suburb you start from, how far you'll drive in km, and anywhere you won't go. Your ads only show in this area. Do you want north Brisbane jobs too, or just the Sunshine Coast?",
+              "helper": "We set your ads to show only in the area you'll work in, so you're not paying for clicks from places you won't drive to. Tell us the suburb you start from, how far you'll drive, and anywhere you won't go. Do you want north Brisbane too, or just the Sunshine Coast?",
               "id": "service_area",
-              "label": "What area do you want to cover?",
-              "placeholder": "e.g. from Maroochydore, up to 40 km. Noosa down to Caloundra. Not Gympie.",
+              "label": "Where do you want your ads to show?",
+              "placeholder": "e.g. I start from Maroochydore and will drive about 40 km. Noosa down to Caloundra, not Gympie.",
               "required": true,
               "type": "textarea"
             },

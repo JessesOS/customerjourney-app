@@ -115,7 +115,7 @@ What "that" is, from the same conversation (plan page https://fencerefresh-trial
 - A$20 a day (no "card" wording to Aaron). A$250 + GST per brand-new job (later the same day: the tiers in section 1), but no charge if there were no leads, or if the jobs didn't leave Aaron ahead once the ad spend is covered.
 - Search ads only, exact and phrase match, max CPC about A$6 to A$8, his suburbs only, keyword review then weekly optimisation, Business Profile linked, switch to leads after 15 to 30.
 
-## Portal audit, 22 Dec 2026 (version 2026-12-22.8; Jesse, 22 Dec: "you can make all the fixes")
+## Portal audit, 22 Dec 2026 (version 2026-12-22.9; Jesse, 22 Dec: "you can make all the fixes")
 
 Jesse: "make sure Aaron's portal is good to go ... double check, triple check everything."
 - The form no longer carries Scale's 12-month program terms (`frf-form` replaces `ob-1`).
@@ -128,4 +128,4 @@ Jesse: "make sure Aaron's portal is good to go ... double check, triple check ev
 - Matched to the current set-up (Tiny ROR, AT Network): no voice interview, the `groveaurora` look and opening screen, bookmark step first.
 - Six checking agents, 22 Dec: CRM login before the app; the AI receptionist and message reviews moved to Build so they never block him; ads approval after the receptionist test; automations switched on before Aaron's test; a task for every "Jesse will message you"; Scale's agency notes, cloned funnel and chat bot dropped from the team list.
 - Dates: kickoff early January, ads mid January. Start him on 22 Dec so day 30 is 20 Jan.
-- .7: the form asks for his area (base suburb, km, places he won't go, north Brisbane or not); Build says Jesse is working on it over the break.
+- .7: the form asks for his area (base suburb, km, places he won't go, north Brisbane or not). Jesse, 22 Dec: no "working on the build over the break" line in the portal, he'll say that himself.

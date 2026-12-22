@@ -6,7 +6,7 @@
 
 | | |
 |---|---|
-| Version | `2026-12-22.8` |
+| Version | `2026-12-22.9` |
 | Status | live: new clients start on it |
 | Journey | 30 days to go-live |
 | Client steps | 32 (2 client only, 1 hidden in the portal) |
@@ -47,11 +47,11 @@ Worked out by `defineCustomProduct` from `products/fence-refresh/index.ts`. This
 | Stage | Field | Scale | This product |
 |---|---|---|---|
 | `onboarding` | dayEnd | 2 | 3 |
-| `onboarding` | statusNotes | "Your project timeline: Days 2-13 Build, Day 14 AI Test, Day 30 Go-Live." · "Your subscription fees begin 14-30 days from purchase." | "Your timeline: a kickoff call in early January, then your ads go live in mid January. You can get a head start on these steps any time over the break." · "Stuck on a step, or reached the end of Onboarding? That's fine. Message Jesse and we'll take it from there." |
+| `onboarding` | statusNotes | "Your project timeline: Days 2-13 Build, Day 14 AI Test, Day 30 Go-Live." · "Your subscription fees begin 14-30 days from purchase." | "Your timeline: a kickoff call in early January, then your ads go live in mid January. You can get a head start on these steps any time over the break." |
 | `build` | dayStart | 2 | 3 |
 | `build` | dayEnd | 13 | 26 |
 | `build` | blurb | "We're building your campaigns, assets, and AI receptionist — a few approvals needed along the way." | "We're building your ads, your quote landing page, your tracking and your CRM. A few approvals needed along the way." |
-| `build` | statusNotes | "Your AI receptionist is being configured — no action needed from you yet." · "Your CRM access is being set up — you'll get a login once it's ready." | "Don't worry too much about this part. Jesse is working on the build over the break: your ads, your quote landing page, your AI receptionist and your CRM." · "Nothing needed from you until Jesse messages you. Then there are a few things to read and approve." · "The days shown are the longer side. We're aiming to launch in mid January." |
+| `build` | statusNotes | "Your AI receptionist is being configured — no action needed from you yet." · "Your CRM access is being set up — you'll get a login once it's ready." | "Your quote landing page is being built. No action needed from you yet." · "Your AI receptionist is being configured. No action needed from you yet." · "We're finishing your CRM set-up. No action needed from you yet." |
 | `testing` | dayStart | 14 | 27 |
 | `testing` | dayEnd | 14 | 29 |
 | `testing` | blurb | "A live test of your AI receptionist before we go live." | "A live test of your AI receptionist and a real test enquiry before your ads go live." |
@@ -111,7 +111,7 @@ Each stage lists the client's steps in portal order, with the team tasks behind 
 
 ## 1. Onboarding · days 1–3
 
-Status notes the client sees: "Your timeline: a kickoff call in early January, then your ads go live in mid January. You can get a head start on these steps any time over the break." · "Stuck on a step, or reached the end of Onboarding? That's fine. Message Jesse and we'll take it from there."
+Status notes the client sees: "Your timeline: a kickoff call in early January, then your ads go live in mid January. You can get a head start on these steps any time over the break."
 
 ### `frf-bookmark` Bookmark your portal _(client only)_
 
@@ -295,7 +295,7 @@ No team task behind this step.
 
 _We're building your ads, your quote landing page, your tracking and your CRM. A few approvals needed along the way._
 
-Status notes the client sees: "Don't worry too much about this part. Jesse is working on the build over the break: your ads, your quote landing page, your AI receptionist and your CRM." · "Nothing needed from you until Jesse messages you. Then there are a few things to read and approve." · "The days shown are the longer side. We're aiming to launch in mid January."
+Status notes the client sees: "Your quote landing page is being built. No action needed from you yet." · "Your AI receptionist is being configured. No action needed from you yet." · "We're finishing your CRM set-up. No action needed from you yet."
 
 ### `bd-g3` Review & approve your Google Ads keywords
 

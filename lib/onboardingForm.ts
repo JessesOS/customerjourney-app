@@ -255,7 +255,7 @@ export const fenceRefreshIntakeForm: PortalFormDefinition = {
         .flatMap((field): PortalFormField[] => (field.id === "ideal_customer_profile"
           ? [
               // Sets the ads' location targeting (Jesse, 22 Dec 2026: "the area that he wants to cover, is that in there as a question").
-              { id: "service_area", label: "What area do you want to cover?", type: "textarea", required: true, helper: "Tell us the suburb you start from, how far you'll drive in km, and anywhere you won't go. Your ads only show in this area. Do you want north Brisbane jobs too, or just the Sunshine Coast?", placeholder: "e.g. from Maroochydore, up to 40 km. Noosa down to Caloundra. Not Gympie." },
+              { id: "service_area", label: "Where do you want your ads to show?", type: "textarea", required: true, helper: "We set your ads to show only in the area you'll work in, so you're not paying for clicks from places you won't drive to. Tell us the suburb you start from, how far you'll drive, and anywhere you won't go. Do you want north Brisbane too, or just the Sunshine Coast?", placeholder: "e.g. I start from Maroochydore and will drive about 40 km. Noosa down to Caloundra, not Gympie." },
               { id: "wanted_jobs", label: "Which jobs do you most want more of?", type: "textarea", placeholder: "e.g. Colorbond fences, timber fence restoration" },
               field,
             ]
