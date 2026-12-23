@@ -138,7 +138,7 @@ export const addedTasks: TeamTask[] = [
   t("frf-t60", "Monday: search terms report, add negatives, check spend, calls and forms", "post-launch", "Google Ads", undefined, "Post Go-Live / Weekly"),
   t("frf-t61", "Check Aaron marked last week's leads; chase if not", "post-launch", "CRM", "frf-leads", "Post Go-Live / Weekly"),
   t("frf-t62", "Monthly: count new jobs won from the ads and send the invoice", "post-launch", "Trial", undefined, "Post Go-Live / Weekly",
-    "What counts: spec.md section 1. Per job by its value (Jesse's email, 11 Dec 2026): under A$1,000 is A$20; A$1,000 to 2,000 is A$50; A$2,000 to 3,500 is A$100; over A$3,500 is A$200. No charge if there were no leads, or if the jobs didn't leave Aaron ahead once the ad spend is covered (Jesse, 11 Dec 2026)."),
+    "What counts: spec.md section 1. Per job by its value (Jesse's email, 11 Dec 2026): under A$1,000 is A$20; A$1,000 to 2,000 is A$50; A$2,000 to 3,500 is A$100; over A$3,500 is A$150 (agreed by email, 22 Dec 2026). No charge if there were no leads, or if the jobs didn't leave Aaron ahead once the ad spend is covered (Jesse, 11 Dec 2026)."),
   t("frf-t63", "Switch bidding to Maximise Conversions after 15 to 30 recorded leads; review the budget at day 30", "post-launch", "Google Ads", undefined, "Post Go-Live / Weekly"),
   t("frf-t64", "Send won jobs back to Google Ads (Data Manager) after month one", "post-launch", "Google Ads", undefined, "Post Go-Live / Weekly"),
   t("frf-t65", "Day 30 and day 60 check-ins with Aaron (either side can stop)", "post-launch", "Trial", undefined, "Post Go-Live / Weekly"),

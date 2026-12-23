@@ -6,7 +6,7 @@
 
 | | |
 |---|---|
-| Version | `2026-12-22.11` |
+| Version | `2026-12-23.1` |
 | Status | live: new clients start on it |
 | Journey | 30 days to go-live |
 | Client steps | 32 (2 client only, 1 hidden in the portal) |
@@ -712,7 +712,7 @@ Portal: note (required)
 
 **`frf-t62` Monthly: count new jobs won from the ads and send the invoice**
 
-What counts: spec.md section 1. Per job by its value (Jesse's email, 11 Dec 2026): under A$1,000 is A$20; A$1,000 to 2,000 is A$50; A$2,000 to 3,500 is A$100; over A$3,500 is A$200. No charge if there were no leads, or if the jobs didn't leave Aaron ahead once the ad spend is covered (Jesse, 11 Dec 2026).
+What counts: spec.md section 1. Per job by its value (Jesse's email, 11 Dec 2026): under A$1,000 is A$20; A$1,000 to 2,000 is A$50; A$2,000 to 3,500 is A$100; over A$3,500 is A$150 (agreed by email, 22 Dec 2026). No charge if there were no leads, or if the jobs didn't leave Aaron ahead once the ad spend is covered (Jesse, 11 Dec 2026).
 
 </details>
 

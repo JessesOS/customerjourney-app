@@ -810,3 +810,4 @@ try to do both halves from one session.
 - 2026-12-11 (fence-refresh): set live in code (2026-12-11.2, Jesse: "happy for you to build it out"), fixture frozen, CRM step logs in at GoHighLevel. On staging 1a4ddc63. Prod deploy waits for Jesse's OK on the package.
 
 - 2026-12-22, Fence Refresh 2026-12-22.6: voice interview out, bookmark step in; waiting-on-Jesse reviews moved from Onboarding to Build; CRM login before the app; no day counter; the shared Scale terms, agency links and notes removed. Jesse, 22 Dec: "you can make all the fixes".
+- 2026-12-23, Fence Refresh 2026-12-23.1 (staging): Aaron's automatic emails and reminders (`products/fence-refresh/emails.ts`, `docs/client-emails.md`), and the top job fee in the team's notes is A$150. Wording waits for Jesse's OK; not on prod.

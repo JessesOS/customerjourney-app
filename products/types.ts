@@ -136,6 +136,20 @@ export type ClientEmails = {
   to: string[];
   /** Sent once, when every step in the stage is done: keyed by stage id. */
   stageDone?: Record<string, { subject: string; text: string }>;
+  /**
+   * For a client who never signed in the portal (Fence Refresh first, Jesse 2026-12-23): the one client record
+   * these emails may go to on prod, signed or not. Any other client of this type gets nothing, so a demo never
+   * emails the real person.
+   */
+  clientId?: string;
+  /** Sender, on allconvos.ai only. Default: portal@allconvos.ai. */
+  from?: string;
+  /** Sent once, when every listed step is done (a stopping point that isn't the end of a stage). */
+  stepsDone?: { ref: string; steps: string[]; subject: string; text: string }[];
+  /** Email the team the first time the client finishes each step. */
+  teamOnStep?: boolean;
+  /** Reminders when they go quiet: one per text, then it stops. {steps} becomes the list of listed steps still open. */
+  nudge?: { from: string; quietDays: number; steps: string[]; subject: string; texts: string[] };
 };
 
 export type ProductFeatures = {

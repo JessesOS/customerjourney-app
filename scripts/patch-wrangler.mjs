@@ -48,6 +48,9 @@ cfg.services = [...(cfg.services ?? []).filter((s) => !bindings.has(s.binding) &
 
 if (Object.keys(env.vars).length) cfg.vars = { ...(cfg.vars ?? {}), ...env.vars };
 
+// Always written, so an environment without a timer has any old one removed.
+cfg.triggers = { crons: env.crons ?? [] };
+
 const out = new URL(`../${env.out}`, import.meta.url);
 writeFileSync(out, JSON.stringify(cfg, null, 2));
 const services = env.services.map((s) => s.binding).join(", ") || "none";

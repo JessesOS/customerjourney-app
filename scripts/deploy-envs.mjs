@@ -24,6 +24,8 @@ export const ENVS = {
       TEAM_BOARD: "1",
       OWNER_EMAIL: "jesse@allconvos.ai",
     },
+    // Client reminders (lib/clientEmails.ts, sendNudges): weekdays, 10 am Brisbane.
+    crons: ["0 0 * * MON-FRI"],
     out: "dist/server/wrangler.json",
   },
   staging: {
@@ -46,6 +48,8 @@ export const ENVS = {
       ACCESS_AUD: "",
       OWNER_EMAIL: "",
     },
+    // No timer: its demo clients would all email Jesse reminders. Test by calling /api/hooks/nudges (docs/client-emails.md).
+    crons: [],
     out: "dist/server/wrangler.staging.json",
   },
 };

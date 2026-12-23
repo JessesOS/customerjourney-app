@@ -5,6 +5,8 @@ import handler from "vinext/server/app-router-entry";
 interface Env {
   ASSETS: Fetcher;
   DB: D1Database;
+  PORTAL_HOOK_SECRET?: string;
+  PUBLIC_PORTAL_BASE?: string;
   IMAGES: {
     input(stream: ReadableStream): {
       transform(options: Record<string, unknown>): {
@@ -41,6 +43,18 @@ const worker = {
     }
 
     return handler.fetch(request, env, ctx);
+  },
+
+  // The daily reminder run (cron set per environment in scripts/deploy-envs.mjs).
+  async scheduled(_event: unknown, env: Env, ctx: ExecutionContext): Promise<void> {
+    if (!env.PORTAL_HOOK_SECRET) { console.error("nudges: PORTAL_HOOK_SECRET is not set, nothing sent"); return; }
+    const base = env.PUBLIC_PORTAL_BASE || "https://scale-onboarding-portal.jesse-b4e.workers.dev";
+    try {
+      const res = await handler.fetch(new Request(`${base}/api/hooks/nudges`, { method: "POST", headers: { "x-portal-hook-secret": env.PORTAL_HOOK_SECRET } }), env, ctx);
+      console.log("nudges:", res.status, await res.text());
+    } catch (error) {
+      console.error("nudges: the run failed:", error);
+    }
   },
 };
 

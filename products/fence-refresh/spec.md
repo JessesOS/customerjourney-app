@@ -25,7 +25,7 @@ clicks. For every brand-new job the ads bring in, Aaron pays Jesse a small thank
 
 ## 1. The per-job incentive
 > Superseded 11 Dec 2026: the rate is now by job value (Jesse's email to Aaron): under A$1,000 is A$20; A$1,000 to 2,000 is A$50;
-> A$2,000 to 3,500 is A$100; over A$3,500 is A$200. GST on the tiers is still Jesse's call.
+> A$2,000 to 3,500 is A$100; over A$3,500 is A$150 (agreed by email 22 Dec 2026; was A$200). GST on the tiers is still Jesse's call.
 
 - **Agreed (Jesse):** A$250 + GST per job (4 Dec; three jobs in a month = A$750 + GST). All Convos AI invoices.
 - **What counts as a "new job from the ads":** all four must be true.
@@ -115,7 +115,7 @@ What "that" is, from the same conversation (plan page https://fencerefresh-trial
 - A$20 a day (no "card" wording to Aaron). A$250 + GST per brand-new job (later the same day: the tiers in section 1), but no charge if there were no leads, or if the jobs didn't leave Aaron ahead once the ad spend is covered.
 - Search ads only, exact and phrase match, max CPC about A$6 to A$8, his suburbs only, keyword review then weekly optimisation, Business Profile linked, switch to leads after 15 to 30.
 
-## Portal audit, 22 Dec 2026 (version 2026-12-22.11; Jesse, 22 Dec: "you can make all the fixes")
+## Portal audit, 22 Dec 2026 (version 2026-12-23.1; Jesse, 22 Dec: "you can make all the fixes")
 
 Jesse: "make sure Aaron's portal is good to go ... double check, triple check everything."
 - The form no longer carries Scale's 12-month program terms (`frf-form` replaces `ob-1`).

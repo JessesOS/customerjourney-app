@@ -21,6 +21,7 @@
 // 11 Dec 2026 (Jesse, "happy for you to build it out"): ob-crm logs in at GoHighLevel's own page,
 // not Scale's RT Digital one. 30 days, not 14: Christmas and New Year fall in the build (Jesse, 11 Dec).
 
+import { fenceRefreshEmails } from "./emails";
 import { defineCustomProduct } from "../custom";
 import { parseDueDays } from "../helpers";
 import { scale } from "../scale";
@@ -63,7 +64,7 @@ const taskChanges = Object.fromEntries(
 export const fenceRefresh = defineCustomProduct({
   id: "fence-refresh",
   name: "Fence Refresh (Aaron King)",
-  version: "2026-12-22.11",
+  version: "2026-12-23.1",
   status: "live",
   clientType: "fence-refresh",
   label: "Fence Refresh",
@@ -116,7 +117,7 @@ export const fenceRefresh = defineCustomProduct({
   portal: {
     brandName: "Fence Refresh",
     lockedLook: "groveaurora", // the current look: AT Network and Tiny ROR
-    features: { hideDayCount: true }, // Jesse, 11 Dec 2026: no day counter, Christmas is in the middle
+    features: { hideDayCount: true, clientEmails: fenceRefreshEmails }, // Jesse, 11 Dec 2026: no day counter, Christmas is in the middle
     taskNotes: {
       "frf-ads": "No account yet? Don't make one on your own. We'll do it together on the kickoff call, under your own Google login. Google bills you directly for the ads; we never hold your ad money.",
     },
