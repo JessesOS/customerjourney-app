@@ -1,7 +1,7 @@
 import type { ClientEmails } from "../types";
 
 // Aaron's automatic emails (Jesse, 23 Dec 2026: "Build Aaron's automatic portal emails on staging").
-// Claude's draft wording: Jesse to approve before prod. {portal} becomes the portal link, {steps} the steps still open.
+// Wording approved by Jesse, 23 Dec 2026 ("Yes, deploy"). {portal} becomes the portal link, {steps} the steps still open.
 const SIGN = "\n\nYour portal: {portal}\n\nCheers,\nJesse";
 
 /** What Aaron can do on his own before the CRM login arrives in January. */
